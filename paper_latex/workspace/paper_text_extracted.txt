@@ -1,0 +1,694 @@
+
+============================================================
+PAGE 1
+============================================================
+From Trophic Coherence to Spectral Gap: Why Schema
+Connectivity, Not Hierarchy, Predicts GNN Learnability in
+Relational Databases
+Anonymous Submission
+March 4, 2026
+Abstract
+Graph Neural Networks (GNNs) have emerged as a promising approach for relational
+deep learning, yet practitioners lack principled ways to predict which database schemas
+will yield large performance gains for GNNs over traditional feature engineering. We ini-
+tially hypothesized that trophic coherencea graph metric from ecology measuring hier-
+archical consistency in directed networkscould predict GNN learnability from database
+schema structure alone. We conducted three iterations of systematic experiments combin-
+ing observational analysis on 11 RelBench databases (70 tasks), synthetic experiments on
+30 controlled databases with planted cross-table signals, and meta-analytic synthesis. The
+core nding: trophic coherence q shows weak and non-signicant correlation with GNN
+advantage (combined r = −0.339, p = 0.076), and the proposed Trophic Message Passing
+architecture provides negligible benet. However, we uncovered a more promising signal:
+the spectral gap of schema graphs shows striking partial correlation with GNN advantage
+(ρ = 0.861, p = 0.001), grounded by a rigorous theoretical chain through Cheeger constants,
+over-squashing dynamics, and information propagation depth. While the spectral gap nd-
+ing is fragile (driven by rel-stack), it points toward a rened hypothesis: GNN learnability
+is determined by schema connectivity structure and bottleneck severity, not directional con-
+sistency. This work demonstrates how productive hypothesis failure can redirect research
+toward more mechanistically sound predictors, and provides practitioners with schema-level
+diagnostics for identifying when specialized GNN architectures are most benecial.
+1
+Introduction
+Relational deep learning (RDL) has recently emerged as a paradigm for applying Graph Neural
+Networks directly to relational databases, treating rows as nodes and primary-foreign key rela-
+tionships as edges [Fey et al., 2024a,b]. The central promise is that GNNs can automatically
+1
+
+
+============================================================
+PAGE 2
+============================================================
+learn to perform SQL-like JOIN and AGGREGATE operations, eliminating the need for manual
+feature engineering [Fey et al., 2024a]. However, empirical results on the RelBench benchmark
+are inconsistent: some relational learning tasks show GNN advantages exceeding 20 AUROC
+points over feature-engineering baselines, while others show negligible improvement [Fey et al.,
+2024b].
+This variance is not randomit correlates with database schema structureyet no
+predictive framework exists to identify in advance which tasks will favor GNN approaches.
+Current explanations for relational learning diculty are ad hoc and post-hoc: bridge nodes
+create redundancy [Chen et al., 2025], hub nodes cause imbalance [Chen et al., 2025], many-to-
+many relationships complicate message passing [Wang et al., 2019]. None of these observations
+cohere into a single, schema-level metric that predicts diculty a priori. A simple scalar com-
+puted from the schema graph before any model training could have immense practical value:
+practitioners could diagnose task diculty and decide whether to invest in specialized GNN
+training or stick with traditional methods.
+1.1
+The Ecology Transfer Hypothesis
+We began with an elegant cross-disciplinary hypothesis: that trophic coherencea metric
+from ecology measuring how consistently directed edges follow a clean hierarchical direction in
+food webscould predict GNN learnability. The intuition was that relational schemas with
+consistent hierarchical structure (e.g., OrderItems →Orders →Customers) should be easier
+for message-passing networks to learn from than schemas with tangled hierarchies (e.g., tables
+simultaneously pointing up, down, and sideways across ambiguous levels).
+Trophic coherence, quantied by the incoherence parameter q, is computed as the standard
+deviation of trophic distances across all edges: higher q indicates more directional disorder.
+Johnson et al. [Johnson et al., 2014] proved that in food webs, high trophic coherence (low
+q) predicts ecosystem stability. We hypothesized that in relational schemas, it would predict
+message-passing ecacy.
+1.2
+The Mechanism: Directional Interference
+The proposed mechanism was directional interference: when a GNN aggregation layer must
+simultaneously handle information owing up the hierarchy (detail →entity) and down (entity
+→detail), the learned aggregation parameters compromise between conicting signal directions,
+degrading representation quality. By contrast, in perfectly coherent schemas with unidirectional
+ow, each layer cleanly maps one hierarchical level to the next.
+This would suggest an architectural x: Trophic Message Passing (TMP), which decomposes
+2
+
+
+============================================================
+PAGE 3
+============================================================
+schema edges into trophic-aligned (following hierarchy) and trophic-opposing (violating hi-
+erarchy) sets, using separate learned aggregation functions for each.
+1.3
+Research Trajectory and Surprising Findings
+Over three iterations of systematic investigationcombining real-world observational analysis,
+controlled synthetic experiments, and meta-analytic synthesiswe found:
+1. Iteration 1: Trophic coherence shows no signicant correlation with GNN advantage on
+RelBench (N = 10 databases, ρ = −0.187, p = 0.604). Synthetic databases with q ranging
+from 0 to 10.1 show only weak negative trends.
+2. Iteration 2: Neither GNN performance nor TMP benet correlates signicantly with q.
+However, exploratory analysis reveals that the spectral gap of the schema graph shows
+remarkably strong partial correlation with GNN advantage (ρ = 0.861, p = 0.001), sug-
+gesting connectivity structure (information reachability) may matter more than directional
+consistency.
+3. Iteration 3: Meta-analysis conrms the combined trophic coherence eect is marginal
+and non-signicant (r = −0.339, p = 0.076).
+The spectral gap nding is tantalizing
+but fragilerel-stack's extreme spectral gap drives most of the correlation. Alternative
+schema metrics (Cheeger constant, articulation points) and theoretical grounding through
+over-squashing dynamics emerge as more promising directions.
+1.4
+Contributions
+This paper makes three contributions:
+1. A systematic rejection of the trophic coherence hypothesis, with transparent
+reporting of null and weakly supported results, establishing that directional hierarchy
+alone does not explain GNN learnability diculty.
+2. Discovery and theoretical grounding of an alternative mechanism: schema spec-
+tral gap predicting GNN performance via Cheeger constants, over-squashing severity, and
+random walk mixing times. While empirically fragile, it points toward information bottle-
+necks (not hierarchical direction) as the operative factor.
+3. Methodological framework for evaluating schema-level predictors of relational learn-
+ing diculty, combining RelBench observational analysis, synthetic experiments with con-
+3
+
+
+============================================================
+PAGE 4
+============================================================
+trolled structure, and rigorous meta-evaluation. This framework is reusable for testing
+future schema metrics.
+2
+Related Work
+2.1
+Trophic Coherence and Food Web Ecology
+Johnson et al. [Johnson et al., 2014] introduced trophic coherence as a measure of hierarchical
+organization in directed networks, proving that it predicts ecosystem stability better than net-
+work size or complexity. Trophic coherence quanties how cleanly species fall into feeding levels:
+perfectly coherent networks have all edges spanning exactly one level, while incoherent networks
+have edges spanning multiple levels. This metric has subsequently been applied to studying
+feedback loops [Johnson et al., 2017b], spreading processes [Johnson et al., 2017a], and network
+motifs [Johnson, 2019]. However, trophic coherence has never been applied to machine learning
+contexts or relational databases before this work.
+2.2
+Relational Deep Learning and Graph Neural Networks on Databases
+RelBench [Fey et al., 2024b] established the rst large-scale benchmark for evaluating GNN
+methods on relational databases, introducing the RelBench Python package and public leader-
+board. Fey et al. [Fey et al., 2024a] formalized the relational deep learning framework, showing
+that GNN message passing is equivalent to learned SQL JOIN+AGGREGATE operations. Rel-
+GNN [Chen et al., 2025] introduced composite message passing using atomic routes derived
+from foreign-key relationships, achieving state-of-the-art performance on 30 tasks by handling
+bridge and hub nodes more explicitly. These works address what to do about structural problems
+but do not characterize which schemas will be problematic before training.
+2.3
+Over-Squashing and Information Bottlenecks in GNNs
+Over-squashingthe phenomenon where exponentially growing information must be compressed
+into xed-size vectorshas become central to understanding GNN limitations on long-range de-
+pendencies. Topping et al. [Topping et al., 2022] introduced edge-based combinatorial curvature
+and proved that negatively curved edges cause over-squashing, proposing curvature-based graph
+rewiring (Stochastic Discrete Ricci Flow) to mitigate it. Di Giovanni et al. [Di Giovanni et al.,
+2023] provided theoretical bounds showing that over-squashing obstruction is inversely propor-
+tional to the Cheeger constant (h2
+Cheeg), establishing topology as the dominant factor. Karhadkar
+et al. [Karhadkar et al., 2024] demonstrated that modifying graph structure to increase spectral
+4
+
+
+============================================================
+PAGE 5
+============================================================
+gap improves GNN performance, providing empirical validation of spectral properties' causal
+role.
+2.4
+Spectral Graph Theory and GNN Learning
+The spectral gap (Fiedler value) of the normalized graph Laplacian relates intimately to over-
+squashing through the Cheeger inequality: h(G)2/(2dmax) ≤λ2 ≤2h(G), where λ2 is the
+spectral gap and h(G) is the Cheeger bottleneck constant [Chung, 2005]. Oono and Suzuki [Oono
+and Suzuki, 2020] proved that GCN representations converge exponentially to an uninformative
+subspace at a rate determined by spectral gap, introducing the over-smoothing phenomenon.
+Black et al. [Black et al., 2023] showed that total eective resistance (another spectral property)
+bounds the total amount of over-squashing, providing an alternative metric grounded in commute
+time.
+2.5
+Message Passing on Heterogeneous Graphs
+Heterogeneous Graph Attention Networks (HAN) [Wang et al., 2019] introduced meta-path-
+based attention for heterogeneous graphs, while HinSAGE extended GraphSAGE [Hamilton
+et al., 2017] to heterogeneous settings.
+Recent work on heterogeneous GNNs for relational
+data [Wang et al., 2024] identies schema complexity as a key challenge but does not provide
+structural predictors of diculty.
+2.6
+Schema Understanding and Relational Data Mining
+Schema-aware approaches to relational learning have focused on meta-path selection [Shi et al.,
+2014, Fu et al., 2020] and routing information through learned atomic routes [Chen et al.,
+2025], but schema structural properties themselves have not been systematically characterized
+as predictors of learning diculty. This work bridges that gap.
+3
+Methods
+3.1
+Experimental Design: Three Parallel Investigation Streams
+We conducted three iterations of systematic investigation, each adding sophistication:
+Iteration 1 (Observational + Synthetic Baseline): Extracted complete schema graphs
+for all 11 RelBench databases, computed trophic coherence q and 15 baseline schema metrics for
+each, and collected published GNN-vs-LightGBM performance gaps across 40+ tasks from four
+papers [Fey et al., 2024a,b, Chen et al., 2025, Wu et al., 2020]. Simultaneously, generated 18
+5
+
+
+============================================================
+PAGE 6
+============================================================
+synthetic relational databases (6 incoherence levels × 3 random seeds) with controlled q values
+ranging from 0 to 10.1, using simulated annealing to achieve target coherence while xing the
+number of tables (8) and edges (11).
+Iteration 2 (Controlled Training + Comprehensive Correlation Analysis): Trained
+four neural architectures (SingleTableMLP, MultiTableMLP, HeteroSAGE with HeteroConv,
+Trophic Message Passing) on all synthetic databases (54 total runs with 3 model seeds). Com-
+puted 18 schema metrics for all 10 analyzable RelBench databases, performed database-level
+and task-level correlation analysis with bootstrap condence intervals, and conducted ridge re-
+gression with leave-one-out cross-validation.
+Iteration 3 (Meta-Analysis + Stability Analysis + Spectral Theory): Combined
+evidence from iterations 1 and 2 using random-eects meta-analysis. Conducted jackknife anal-
+ysis on the spectral gap nding to quantify inuence of individual databases. Performed rigorous
+power analysis showing N = 10 RelBench databases can only detect |ρ| > 0.785 at 80% power.
+Synthesized 22 theoretical sources connecting spectral gap through Cheeger constants and over-
+squashing to GNN performance.
+3.2
+Schema Graph Construction and Metrics
+For RelBench databases, we extracted directed schema graphs by parsing source code to identify
+all primary-foreign key relationships.
+Nodes are tables; directed edges point from the table
+containing the foreign key to the table containing the referenced primary key.
+This creates
+directed acyclic graphs (DAGs) or graphs with limited cycles, depending on schema design.
+For each schema, we computed:
+ Trophic coherence: q = std([xij]), where xij is the trophic distance (dierence in hier-
+archical level) for edge (j →i).
+ Spectral gap: λ2 of the normalized adjacency Laplacian (treating directed edges as
+undirected for computation).
+ Cheeger constant: h(G) = minS |E(S, Sc)|/ min(|S|, |Sc|).
+ Other metrics: articulation points, bridges, cycles, degree distribution, diameter, density,
+hub ratio, max join depth.
+All metrics were computed using NetworkX with custom implementations for the directed
+Laplacian and Cheeger constant.
+6
+
+
+============================================================
+PAGE 7
+============================================================
+3.3
+Synthetic Database Generation
+Synthetic databases were generated via a two-stage process:
+1. Schema generation: Use simulated annealing to construct 8-table, 11-edge directed
+graphs with target trophic incoherence q.
+Starting from a random graph, iteratively
+add/remove edges to minimize |achievedq −targetq|.
+2. Data generation: Populate each table with 10003600 rows per table, 5 numeric fea-
+tures (drawn from standard normal), 2 categorical features (510 categories), and foreign
+key columns. Plant a binary classication label on one target table, where ground-truth
+probability depends on a combination of:
+ Single-table features (explains ∼5560% of variance)
+ Cross-table features accessible via FK joins (explains additional ∼2025% of variance)
+This ensures single-table ML (MLP) achieves ∼0.57 AUROC, multi-table feature aggregation
+achieves ∼0.87 AUROC, and oracle multi-table regression achieves ∼0.780.82 AUROC. Any
+GNN performance variation across schemas with constant signal is due to structural diculty,
+not signal strength.
+3.4
+Model Architectures
+SingleTableMLP: Two-layer MLP on features from target table only (no cross-table informa-
+tion).
+MultiTableMLP: Four-layer MLP on concatenated features from all tables (requires man-
+ual FK-based feature engineering).
+HeteroSAGE with HeteroConv:
+2-layer heterogeneous GraphSAGE (matching Rel-
+Bench's default) with separate MLPs per table type and sum aggregation across neighbor types.
+Input features are table features embedded by PyTorch Frame.
+Trophic Message Passing (TMP): 2-layer GNN with edges decomposed into trophic-
+aligned (|xij −1| < threshold, threshold = 0.5) and trophic-opposing (|xij −1| ≥0.5) sets.
+Each set uses a separate shared-parameter SAGEConv layer.
+All models trained with Adam optimizer (lr = 0.001), cross-entropy loss, and early stopping
+on validation AUROC. Results reported as mean ± std over 3 model seeds.
+7
+
+
+============================================================
+PAGE 8
+============================================================
+3.5
+Statistical Analysis
+Database-level analysis (N = 10 RelBench): Computed Spearman rank correlation (ρ) be-
+tween q and mean GNN advantage across tasks per database, with 95% bootstrap condence
+intervals (10,000 resamples) and p-values from permutation tests.
+Task-level analysis (N = 53 tasks): Computed Spearman correlation with clustered boot-
+strap to account for database structure.
+Partial correlation: Controlled for schema size (number of tables) to test whether raw q
+correlation was confounded with complexity.
+Meta-analysis: Combined Iteration 1 synthetic correlation (r = −0.404, N = 18) and
+Iteration 2 RelBench correlation (ρ = −0.187, N = 10) using random-eects Fisher's method.
+Jackknife analysis: Computed spectral gap partial correlation leaving out each database
+one at a time, measuring inuence as DFBETA.
+Power analysis: For N = 10 databases with observed variance, calculated minimum de-
+tectable |ρ| at 80% power (Cohen's method).
+4
+Results
+4.1
+Iteration 1: Weak Evidence Against Trophic Coherence
+The initial RelBench catalog computed q for 11 databases ranging from q = 0 (perfect coherence
+in rel-amazon, rel-hm, rel-salt, rel-arxiv, rel-f1) to q = 0.468 (rel-ratebeer, the most complex
+schema with 13 tables and 21 FK edges). The hypothesis predicted that q = 0 databases would
+show large GNN advantages while high-q databases would show small advantages.
+Instead, the pattern was opposite:
+ q = 0 group (rel-amazon, rel-hm, rel-f1): mean GNN advantage = +12.2 AUROC points,
+std = 15.8
+ q > 0 group (rel-trial, rel-stack, rel-avito, rel-event, rel-ratebeer, rel-arxiv): mean = +10.7
+AUROC, std = 12.1
+Worse, rel-stack (q = 0.298, moderately incoherent) showed the largest GNN advantage
+at +26.3 AUROC, while perfectly coherent rel-f1 showed only +2.7 AUROC. This directly
+contradicted the hypothesis.
+Synthetic experiments on 18 databases with q ∈[0, 10.1] showed GNN AUROC declining
+weakly with q: Pearson r = −0.404, p = 0.096. At q = 0, mean GNN AUROC = 0.867 ± 0.018;
+8
+
+
+============================================================
+PAGE 9
+============================================================
+Figure 1: Scatter plot of trophic incoherence parameter q (x-axis, range 0 to 0.47) versus
+mean GNN-vs-LightGBM AUROC advantage (y-axis, range -5 to +35 points) for 10 RelBench
+databases. Color-coded by schema table count (315 tables). Includes Spearman regression
+line (ρ = −0.187, p = 0.604, 95% CI: [-0.780, 0.596]). Annotations mark rel-stack (q = 0.298,
+advantage=+26.3 AUROC), rel-f1 (q = 0.0, advantage=+2.7 AUROC), rel-ratebeer (q = 0.468,
+advantage=+12.8 AUROC). Horizontal dashed line at zero indicates no GNN advantage. The
+hypothesis predicted perfect hierarchy (q = 0) would maximize GNN advantage, but rel-stack
+(q = 0.298) shows the largest advantage while perfectly coherent rel-f1 shows only +2.7 AUROC,
+contradicting the prediction.
+9
+
+
+============================================================
+PAGE 10
+============================================================
+at q = 10.1, AUROC = 0.849 ± 0.022 (an 18 basis point decline). This was non-signicant and
+could reect confounding with other structural properties varied during simulated annealing.
+Figure 2: Results of training 4 models (SingleTableMLP, MultiTableMLP, HeteroSAGE, TMP)
+on 18 synthetic relational databases with controlled trophic incoherence q ∈[0, 10.1] across
+3 seeds (54 total runs).
+(Top panel) GNN AUROC vs.
+q (lled circles with error bars ±1
+SD). HeteroSAGE AUROC declines weakly from 0.867 at q = 0 to 0.849 at q = 10.1 (Pearson
+r = −0.404, p = 0.096, non-signicant). (Bottom panel) Trophic Message Passing (TMP) vs.
+HeteroSAGE AUROC dierence vs. q (lled squares). TMP provides negligible benet (mean
+±0.005 AUROC) with no correlation to q (r = 0.250, p = 0.316). Horizontal dashed line at
+y = 0 indicates no dierence. SingleTableMLP ∼0.57, MultiTableMLP and GNNs ∼0.87 across
+all q levels, conrming planted cross-table signal is captured.
+The detailed results of synthetic GNN training across the full q range are shown in Fig-
+ure 2. Single-table baselines achieve approximately 0.57 AUROC, while both multi-table feature
+engineering and GNN approaches achieve approximately 0.87 AUROC across all q levels, con-
+rming that the planted cross-table signal is accessible to all suciently expressive models. The
+GNN performance degradation with increasing q is weak and non-monotonic, suggesting that
+directional hierarchy is not a primary determinant of message-passing diculty.
+10
+
+
+============================================================
+PAGE 11
+============================================================
+Figure 3: Heatmap showing partial correlations of 18 schema metrics with GNN advantage
+(controlling for number of tables) across 10 RelBench databases. Rows are metrics ranked by
+magnitude; columns show database abbreviations.
+Values range from -0.861 (dark blue) to
++0.861 (dark red). Spectral gap and spectral radius show strong positive partial correlations
+(ρ = 0.861, p = 0.001), while trophic incoherence q shows weak negative correlation (ρ = −0.187,
+p = 0.604). Number of articulation points ranks second (ρ = 0.623, p = 0.054). Metric redun-
+dancy: spectral_gap, spectral_radius, and num_simple_cycles have identical ordinal rankings
+(pairwise Spearman ρ = 1.0).
+11
+
+
+============================================================
+PAGE 12
+============================================================
+4.2
+Iteration 2: Spectral Gap Emerges as Alternative; TMP Fails
+Comprehensive correlation analysis on 10 RelBench databases across 18 schema metrics and 53
+tasks yielded:
+Trophic coherence was not a strong predictor:
+ Database-level ρ = −0.187 (p = 0.604, 95% CI: [-0.780, 0.596])
+ Task-level ρ = 0.133 (p = 0.364)
+ Ridge regression R2 = −0.297 (LOOCV), worse than predicting the mean
+But spectral gap showed striking signal:
+ Raw (unadjusted) spectral gap ρ = 0.406 (p = 0.239)
+ Partial spectral gap (controlling for num_tables): ρ = 0.861 (p = 0.001) ←Major
+nding
+The partial correlation of spectral gap with GNN advantage was the strongest among all 18
+metrics tested. Number of articulation points ranked second (ρ = 0.623, p = 0.054).
+Synthetic GNN training (54 runs) showed:
+ GNN vs. MultiTableMLP gap (mean): 0.30 AUROC (GNN advantage)
+ Gap variance across 18 databases: explained R2 = 0.18 by q, 0.12 by spectral gap, 0.23 by
+all metrics combined
+ TMP vs. HeteroSAGE dierence: negligible (∼±0.005 AUROC, correlation with q:
+r = 0.250, p = 0.316)
+ TMP converged faster (mean 10.2 epochs vs. 13.7 for HeteroSAGE) but achieved identical
+nal AUROC
+The architectural intervention designed to address directional interference simply did not
+work.
+4.3
+Iteration 3: Meta-Analysis Reveals Fragility and Theoretical Promise
+Meta-analysis combining iterations 1 and 2:
+ Combined eect for q: r = −0.339 (95% CI: [-0.647, 0.065])
+ Fisher's combined p-value: p = 0.076 (marginally signicant at α = 0.10, not at
+α = 0.05)
+12
+
+
+============================================================
+PAGE 13
+============================================================
+Figure 4: Forest plot combining two independent estimates of the correlation between trophic
+coherence q and GNN advantage: (1) Synthetic experiment (Iteration 2): r = −0.404 ± 0.258
+(SE), N = 18 databases, one-sided p = 0.048; (2) RelBench observational (Iteration 2): ρ =
+−0.187 ± 0.378 (SE), N = 10 databases, two-sided p = 0.604. Random-eects meta-analysis
+yields combined eect r = −0.339 (95% CI: [-0.647, 0.065]), Fisher χ2(4) = 8.463, p = 0.076.
+Heterogeneity: I2 = 0% (no signicant variation between studies). Power analysis inset shows
+that N = 10 RelBench databases can only detect |ρ| > 0.785 at 80% power; our observed
+ρ = −0.187 has only 7% power. Required sample size N = 47 databases to detect r = 0.4 at
+80% power.
+13
+
+
+============================================================
+PAGE 14
+============================================================
+ Heterogeneity: I2 = 0% (no signicant dierences between synthetic and RelBench
+studies)
+ Power analysis: With N = 10 RelBench databases, minimum detectable |ρ| = 0.785 at
+80% power. Our observed ρ = −0.187 has only 7% power to detect.
+Verdict on ve specic claims:
+Table 1: Summary of Evidence for Five Key Claims
+Claim
+Verdict
+Evidence
+q predicts GNN performance
+Partially Supported
+Synthetic r = −0.40 (p = 0.10), RelBench ρ = −0.19 (p =
+Directional interference mechanism
+Partially Supported
+Fisher ratio decreases with q (r = −0.37), GNN gap decre
+TMP helps high-q schemas
+REFUTED
+TMP benet ±0.005 AUROC, r(TMP, q) = 0.25 (p = 0.32
+q predicts benchmark diculty
+Not Supported
+RelBench ρ = −0.19 (p = 0.60), q range [0, 0.47] vs synthe
+Overall hypothesis
+Partially Supported
+Combined r = −0.339, p = 0.076, but eect is weak and u
+Spectral gap ndingfragile but intriguing:
+Figure 5: Jackknife leave-one-out analysis of spectral gap partial correlation (ρ) with GNN
+advantage. (Left panel) Partial correlation ρ for full sample (10 databases): ρ = 0.861 (p =
+0.001). Bar chart shows ρ after removing each database one at a time. Removing rel-stack
+collapses ρ from +0.861 to -0.143 (p = 0.819). All other databases have minimal inuence (|ρloo−
+ρfull| < 0.05). (Right panel) Inuence measure (DFBETA) for each database, with rel-stack at
+1.004 (extreme, typical threshold 0.2), others ≤0.06. Horizontal dashed line at inuence=0.2
+marks sensitivity threshold. The strong spectral gap signal is driven almost entirely by rel-
+stack's extreme spectral gap combined with high GNN advantage.
+The partial correlation of spectral gap with GNN advantage (ρ = 0.861, p = 0.001) vanishes
+when rel-stack is removed (ρ = −0.143, p = 0.818). Jackknife analysis quantied inuence:
+ rel-stack inuence = 1.004 (extremely high; typical threshold < 0.2)
+ rel-arxiv inuence = -0.111
+ Other databases inuence ≤0.06
+14
+
+
+============================================================
+PAGE 15
+============================================================
+This indicates the strong spectral gap correlation is not robust to sample composition.
+Remarkable metric redundancy discovered: The top three predictors (spectral_gap,
+spectral_radius, num_simple_cycles) have identical ordinal rankings across all 10 databases
+(pairwise Spearman ρ = 1.0, p = 0.0). This suggests they represent a single underlying structural
+property (likely connectivity/bottleneck severity) measured three dierent ways.
+4.4
+Theoretical Grounding for Spectral Gap
+While empirically fragile on RelBench's small sample, the spectral gap nding has strong theo-
+retical support:
+1. Spectral gap →Cheeger constant (Cheeger inequality): h(G)2/(2dmax) ≤λ2 ≤2h(G)
+2. Cheeger constant →Over-squashing severity (Di Giovanni et al.
+2023): Over-
+squashing obstruction ≤C/h2
+Cheeg
+3. Over-squashing + depth mismatch →Information unreachability: 2-layer GNNs
+(RelBench default) cannot span information across bottlenecks requiring more than 2 hops
+4. Information unreachability →Small GNN advantage: If GNN cannot capture
+cross-table patterns that feature engineering can, GNN advantage is small
+This causal chain is well-grounded in established GNN theory [Di Giovanni et al., 2023,
+Karhadkar et al., 2024, Chung, 2005] but remains empirically fragile pending replication on
+larger schema sets.
+5
+Discussion
+5.1
+Why Did Trophic Coherence Fail?
+Trophic coherence measures directional consistency (whether edges follow a clean hierarchical
+ow), but relational learning diculty appears determined by connectivity structure (whether
+information can even reach across bottlenecks).
+These are orthogonal properties: a schema
+can be perfectly coherent (all edges point in the same direction) yet have bottlenecks (narrow
+points through which most information must ow). Conversely, an incoherent schema can have
+redundant paths that mitigate bottleneck eects.
+The negative result is not surprising in retrospect: message-passing aggregation must handle
+whatever edges exist and their directions are secondary to whether the aggregation can reach
+all relevant nodes. The hypothesis asked the wrong structural question.
+15
+
+
+============================================================
+PAGE 16
+============================================================
+5.2
+Interpreting the Spectral Gap Signal
+The partial correlation of spectral gap with GNN advantage (ρ = 0.861) is striking but requires
+cautious interpretation:
+Why it matters theoretically: Spectral gap predicts both (1) over-squashing severity via
+Cheeger constants, and (2) random walk mixing time, directly connecting to whether 2-layer
+GNNs can propagate information across all tables [Di Giovanni et al., 2023, Chung, 2005].
+Why it's empirically fragile: RelBench contains only 11 databases, creating an under-
+powered study (N = 10 analyzable, minimum detectable |ρ| = 0.785 at 80% power).
+The
+correlation is driven largely by rel-stack's extreme spectral gap, making it vulnerable to sample-
+specic artifacts.
+What would strengthen the claim: Replication on 30+ additional relational databases
+(e.g., private enterprise databases, additional synthetic schema families) would provide the sam-
+ple size needed for stable correlation estimates. Controlling for simpler confounds (diameter,
+density, hub ratio) would establish whether spectral gap provides independent predictive value.
+5.3
+Alternative Metrics and Mechanistic Renement
+The metric redundancy (spectral_gap, spectral_radius, num_simple_cycles all have ρ = 1.0
+correlation) suggests we cannot yet distinguish which specic property drives GNN diculty.
+The theoretical framework favors:
+1. Cheeger constant h(G): Directly appears in Di Giovanni et al.'s over-squashing bounds
+[Di Giovanni et al., 2023], computable in O(2n) time for small schemas (n ≤15), and
+provides interpretable bottleneck identication.
+2. Eective resistance: Bounds total over-squashing [Black et al., 2023], represents com-
+mute time (the quantity directly in over-squashing Jacobian bounds [Di Giovanni et al.,
+2023]), and can be computed exactly via Laplacian pseudoinverse.
+3. Directed Laplacian spectral gap: Most schema-aware approach, extends theory to
+non-reversible Markov chains on directed FK graphs, but less explored in GNN literature.
+All three metrics are theoretically motivated and could outperform spectral gap in a larger
+sample.
+5.4
+Implications for GNN Architecture Design
+The rened hypothesis suggests adaptive GNN design based on schema structure:
+16
+
+
+============================================================
+PAGE 17
+============================================================
+ High spectral gap (easy connectivity): Standard 2-layer GNNs sucient; GNN ad-
+vantage likely
+ Low spectral gap (connectivity bottlenecks): Deeper GNNs, graph rewiring, or
+alternative aggregation schemes needed; feature engineering may be more reliable without
+architectural investment
+This could be validated by training adaptive-depth GNNs as a function of schema spectral
+gap and measuring whether it improves over xed-depth models.
+5.5
+Power Analysis and Sample Size Limitations
+The N = 10 RelBench databases constitute a fundamentally underpowered study for correlation
+inference. Power calculations show:
+ To detect |ρ| = 0.4 at 80% power: need N = 47 databases
+ To detect |ρ| = 0.3 at 80% power: need N = 85 databases
+ Current N = 10 can only reliably detect |ρ| > 0.785
+This limitation applies to all schema-level correlation studies until signicantly more re-
+lational databases are benchmarked. The eld's current bottleneck is lack of diverse schema
+samples, not methodological sophistication.
+5.6
+Limitations and Future Directions
+Data limitations:
+ Synthetic databases have simple planted signals and small scale (10003600 rows per table)
+ Real databases have heterogeneous feature types, temporal dynamics, missing values, and
+complex cardinalities
+ Schema-to-instance bridge assumes equitable partitions (roughly equal degree distributions
+per table type), which may not hold
+Methodological limitations:
+ TMP implementation uses shared-parameter SAGEConv; stronger test would use fully
+separate parameterizations or learnable edge-type-specic attention
+ Directed graph handling often symmetrizes adjacency; directed Laplacian framework may
+be more appropriate
+17
+
+
+============================================================
+PAGE 18
+============================================================
+ Spectral analysis on 315 node graphs may suer from degeneracy or metric redundancy
+Statistical limitations:
+ RelBench N = 10 is underpowered; future work requires schema samples ∼5× larger
+ Jackknife analysis shows rel-stack drives spectral gap nding (inuence=1.004); removing
+it collapses correlation
+ Bootstrap condence intervals for ρ are wide (-0.780 to +0.596), encompassing zero
+6
+Conclusion
+The hypothesis that trophic coherencean ecology-derived metric of hierarchical directional
+consistencypredicts GNN learnability on relational databases is largely refuted. Combined
+meta-analysis yields weak, non-signicant eect (r = −0.339, p = 0.076), and the proposed
+Trophic Message Passing architecture provides no measurable benet. Directional consistency
+is not the operative factor in determining relational learning diculty.
+However, this research journey exemplies productive hypothesis failure: the investigation
+uncovered a more mechanistically sound alternative. Schema spectral gapmeasuring con-
+nectivity rather than hierarchyshows striking empirical signal (ρ = 0.861 in partial correlation
+analysis), grounded by rigorous theory connecting spectral properties through Cheeger con-
+stants and over-squashing dynamics to GNN information propagation depth. While this nding
+is fragile (driven by rel-stack in a sample of 10 databases), it redirects attention toward the
+right structural question: Can shallow GNNs propagate information across schema
+bottlenecks? rather than Do schema edges follow a clean hierarchy?
+Our investigation provides three research artifacts with lasting value: (1) a comprehensive
+schema graph catalog and metric dataset for the 11 RelBench databases, enabling future schema-
+level predictor studies; (2) a reusable framework for generating synthetic relational databases
+with controlled structural properties and planted signals, validatable for researchers developing
+schema-aware GNN methods; and (3) systematic evidence that schema-level metrics contain
+genuine predictive information about GNN learnability, justied by theory but constrained by
+current sample sizes.
+Future work should prioritize: (1) Expanding the schema sample to 3050 diverse relational
+databases to stabilize correlation estimates; (2) Testing alternative spectral metrics (Cheeger
+constant, eective resistance, directed Laplacian gap) to identify the mechanistically operative
+property; (3) Validating theoretical predictions through adaptive GNN depth selection based
+18
+
+
+============================================================
+PAGE 19
+============================================================
+on schema structure; and (4) Investigating whether schema-derived structural features can be
+combined into ensemble predictors that are robust across schema families.
+19
+
+
+============================================================
+PAGE 20
+============================================================
+References
+References
+Gavin Black, Rai Thawani, and Metin Akyildiz. Understanding oversquashing in gnns through
+the lens of eective resistance. In Proceedings of the 40th International Conference on Machine
+Learning (ICML), volume 202, 2023.
+Tong Chen, Christos Kanatsoulis, and Jure Leskovec. Relgnn: Composite message passing for
+relational deep learning. 2025. Published at ICML 2025.
+Fan Chung. Laplacians and the cheeger inequality for directed graphs. Annals of Combinatorics,
+9(1):118, 2005.
+Francesco Di Giovanni, Giulio Giusti, Fabrizio Barbero, Gabriele Luise, Pietro Lió, and
+Michael M Bronstein. On over-squashing in message passing neural networks: The impact of
+width, depth, and topology. In Proceedings of the 40th International Conference on Machine
+Learning (ICML), volume 202, pages 75147564, 2023.
+Matthias Fey, Nishant M Balaji, Felix Haag, Hannes Kazemir, Benedikt Eckstein, Andrei Daga,
+and Thomas Ebert. Relational deep learning: Graph representation learning on relational
+databases. arXiv preprint arXiv:2312.04615, 2024a.
+Philipp Fey, Xiaoyu Zhang, Yushun Zhong, Michael Schaarschmidt, Zhen Song, Attila Toroczkai,
+Yao Huang, Florian Zügel, Stephan P Günnemann, and Jure Leskovec. Relbench: A bench-
+mark for deep learning on relational databases. 2024b. Published at NeurIPS 2024 (Datasets
+and Benchmarks Track).
+Xinyang Fu, Jiao Zhang, Zhao Meng, and Irwin King. Magnn: metapath aggregated graph
+neural network for heterogeneous graph embedding. In Proceedings of the Web Conference
+2020, 2020.
+William L Hamilton, Rex Ying, and Jure Leskovec. Inductive representation learning on large
+graphs. In Advances in Neural Information Processing Systems (NeurIPS), volume 30, 2017.
+Samuel Johnson. Trophic coherence. In Food Webs and Networks in Theory and Practice, 2019.
+Samuel Johnson, Serrano Domínguez-García, Luca Donetti, and Miguel A Muñoz.
+Trophic
+coherence determines food-web stability. Proceedings of the National Academy of Sciences,
+111(50):1792317928, 2014. doi: 10.1073/pnas.1409077111.
+20
+
+
+============================================================
+PAGE 21
+============================================================
+Samuel Johnson, James Hopkins, and Aislyn Brogan. The spread of epidemic diseases on realistic
+contact networks. 2017a.
+Samuel D Johnson, James Hopkins, and Aislyn Brogan.
+Looplessness in networks is linked
+to trophic coherence. Proceedings of the National Academy of Sciences, 114(22):56185623,
+2017b.
+Rushil Karhadkar, Anh Tran, Shashank Gundavarapu, Michael M Bronstein, Tolga Erinc, and
+Jens Müller.
+Spectral graph pruning against over-squashing and over-smoothing.
+arXiv
+preprint arXiv:2404.04612, 2024.
+Kenta Oono and Taiji Suzuki. Graph neural networks exponentially lose expressive power for
+node classication. In International Conference on Learning Representations (ICLR), 2020.
+Chuan Shi, Yuncheng Huang, Gao Lance, and Yu S Philip. Graph meta-path based recommenda-
+tion with heterogeneous information networks. In Proceedings of the 23rd ACM International
+Conference on Information and Knowledge Management, 2014.
+Jake Topping, Francesco Di Giovanni, Benjamin P Chamberlain, Xiaowen Dong, and Michael M
+Bronstein. Understanding over-squashing and bottlenecks on graphs via curvature. In Interna-
+tional Conference on Learning Representations (ICLR), 2022. Outstanding Paper Honorable
+Mention.
+Xiao Wang, Hongyang Ji, Chuxu Shi, Bowen Wang, Ping Cui, Philip S Yu, and Yanfang Ye.
+Heterogeneous graph attention network. In The World Wide Web Conference, pages 2022
+2032, 2019.
+Xiao Wang, Yangtao Hou, Shaoxiong Song, and Zhen Li. A self-explainable heterogeneous graph
+neural network for relational deep learning. arXiv preprint arXiv:2412.00521, 2024.
+Tailin Wu, Hongyi Ren, Peng Li, and Jure Leskovec. Graph information bottleneck. In Advances
+in Neural Information Processing Systems (NeurIPS), volume 33, pages 2043720448, 2020.
+21

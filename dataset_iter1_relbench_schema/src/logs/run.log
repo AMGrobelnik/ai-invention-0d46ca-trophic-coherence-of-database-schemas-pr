@@ -1,0 +1,280 @@
+2026-03-04 03:07:17.159 | INFO     | extract_relbench:<module>:62 - Hardware: 4 CPUs, 32.0 GB RAM
+2026-03-04 03:07:17.160 | INFO     | extract_relbench:<module>:68 - RAM budget: 19.2 GB
+2026-03-04 03:07:33.899 | INFO     | extract_relbench:extract_schema:442 - Loading rel-f1...
+2026-03-04 03:07:34.057 | INFO     | extract_relbench:extract_schema:453 - Loaded rel-f1 in 0.1s
+2026-03-04 03:07:34.058 | INFO     | extract_relbench:extract_schema:492 - Computing trophic metrics for rel-f1...
+2026-03-04 03:07:34.077 | INFO     | extract_relbench:extract_schema:494 -   Trophic q=0.0000, method=networkx_direct
+2026-03-04 03:07:34.079 | INFO     | extract_relbench:extract_schema:497 - Computing structural metrics for rel-f1...
+2026-03-04 03:07:48.665 | INFO     | __main__:<module>:62 - Hardware: 4 CPUs, 32.0 GB RAM
+2026-03-04 03:07:48.667 | INFO     | __main__:<module>:68 - RAM budget: 19.2 GB
+2026-03-04 03:07:48.668 | INFO     | __main__:main:574 - ============================================================
+2026-03-04 03:07:48.669 | INFO     | __main__:main:575 - Processing rel-f1...
+2026-03-04 03:07:48.670 | INFO     | __main__:main:576 - ============================================================
+2026-03-04 03:07:54.439 | INFO     | __main__:extract_schema:442 - Loading rel-f1...
+2026-03-04 03:07:54.473 | INFO     | __main__:extract_schema:453 - Loaded rel-f1 in 0.0s
+2026-03-04 03:07:54.474 | INFO     | __main__:extract_schema:492 - Computing trophic metrics for rel-f1...
+2026-03-04 03:07:54.477 | INFO     | __main__:extract_schema:494 -   Trophic q=0.0000, method=networkx_direct
+2026-03-04 03:07:54.478 | INFO     | __main__:extract_schema:497 - Computing structural metrics for rel-f1...
+2026-03-04 03:07:54.526 | INFO     | __main__:main:582 - SUCCESS: rel-f1 — 9 tables, 13 FK edges, q=0.0
+2026-03-04 03:07:54.527 | INFO     | __main__:main:574 - ============================================================
+2026-03-04 03:07:54.528 | INFO     | __main__:main:575 - Processing rel-amazon...
+2026-03-04 03:07:54.529 | INFO     | __main__:main:576 - ============================================================
+2026-03-04 03:07:54.529 | INFO     | __main__:extract_schema:442 - Loading rel-amazon...
+2026-03-04 03:12:05.341 | INFO     | __main__:<module>:41 - RAM: 32.0 GB, budget: 16.0 GB
+2026-03-04 03:12:05.342 | INFO     | __main__:main:449 - ============================================================
+2026-03-04 03:12:05.343 | INFO     | __main__:main:450 - Processing rel-amazon...
+2026-03-04 03:12:05.343 | INFO     | __main__:main:456 -   Computing trophic metrics...
+2026-03-04 03:12:08.390 | INFO     | __main__:main:458 -   q=0.0, method=networkx_direct
+2026-03-04 03:12:08.392 | INFO     | __main__:main:532 -   SUCCESS: 3 tables, 2 edges, q=0.0, 5 tasks
+2026-03-04 03:12:08.393 | INFO     | __main__:main:449 - ============================================================
+2026-03-04 03:12:08.394 | INFO     | __main__:main:450 - Processing rel-hm...
+2026-03-04 03:12:08.399 | INFO     | __main__:main:456 -   Computing trophic metrics...
+2026-03-04 03:12:08.401 | INFO     | __main__:main:458 -   q=0.0, method=networkx_direct
+2026-03-04 03:12:08.410 | INFO     | __main__:main:532 -   SUCCESS: 3 tables, 2 edges, q=0.0, 2 tasks
+2026-03-04 03:12:08.411 | INFO     | __main__:main:449 - ============================================================
+2026-03-04 03:12:08.413 | INFO     | __main__:main:450 - Processing rel-f1...
+2026-03-04 03:12:08.414 | INFO     | __main__:main:456 -   Computing trophic metrics...
+2026-03-04 03:12:08.415 | INFO     | __main__:main:458 -   q=0.0, method=networkx_direct
+2026-03-04 03:12:08.417 | INFO     | __main__:main:532 -   SUCCESS: 9 tables, 13 edges, q=0.0, 6 tasks
+2026-03-04 03:12:08.419 | INFO     | __main__:main:449 - ============================================================
+2026-03-04 03:12:08.420 | INFO     | __main__:main:450 - Processing rel-stack...
+2026-03-04 03:12:08.421 | INFO     | __main__:main:456 -   Computing trophic metrics...
+2026-03-04 03:12:08.423 | INFO     | __main__:main:458 -   q=0.298142, method=networkx_direct
+2026-03-04 03:12:08.425 | INFO     | __main__:main:532 -   SUCCESS: 7 tables, 10 edges, q=0.298142, 4 tasks
+2026-03-04 03:12:08.426 | INFO     | __main__:main:449 - ============================================================
+2026-03-04 03:12:08.427 | INFO     | __main__:main:450 - Processing rel-trial...
+2026-03-04 03:12:08.429 | INFO     | __main__:main:456 -   Computing trophic metrics...
+2026-03-04 03:12:08.431 | INFO     | __main__:main:458 -   q=0.244949, method=networkx_direct
+2026-03-04 03:12:08.443 | INFO     | __main__:main:532 -   SUCCESS: 15 tables, 15 edges, q=0.244949, 7 tasks
+2026-03-04 03:12:08.444 | INFO     | __main__:main:449 - ============================================================
+2026-03-04 03:12:08.445 | INFO     | __main__:main:450 - Processing rel-event...
+2026-03-04 03:12:08.448 | INFO     | __main__:main:456 -   Computing trophic metrics...
+2026-03-04 03:12:08.449 | INFO     | __main__:main:458 -   q=0.353553, method=networkx_direct
+2026-03-04 03:12:08.451 | INFO     | __main__:main:532 -   SUCCESS: 5 tables, 6 edges, q=0.353553, 6 tasks
+2026-03-04 03:12:08.452 | INFO     | __main__:main:449 - ============================================================
+2026-03-04 03:12:08.453 | INFO     | __main__:main:450 - Processing rel-avito...
+2026-03-04 03:12:08.455 | INFO     | __main__:main:456 -   Computing trophic metrics...
+2026-03-04 03:12:08.457 | INFO     | __main__:main:458 -   q=0.246183, method=networkx_direct
+2026-03-04 03:12:08.458 | INFO     | __main__:main:532 -   SUCCESS: 8 tables, 11 edges, q=0.246183, 3 tasks
+2026-03-04 03:12:08.459 | INFO     | __main__:main:449 - ============================================================
+2026-03-04 03:12:08.461 | INFO     | __main__:main:450 - Processing rel-salt...
+2026-03-04 03:12:08.461 | INFO     | __main__:main:456 -   Computing trophic metrics...
+2026-03-04 03:12:08.463 | INFO     | __main__:main:458 -   q=0.0, method=networkx_direct
+2026-03-04 03:12:08.465 | INFO     | __main__:main:532 -   SUCCESS: 4 tables, 3 edges, q=0.0, 8 tasks
+2026-03-04 03:12:08.466 | INFO     | __main__:main:449 - ============================================================
+2026-03-04 03:12:08.467 | INFO     | __main__:main:450 - Processing rel-arxiv...
+2026-03-04 03:12:08.469 | INFO     | __main__:main:456 -   Computing trophic metrics...
+2026-03-04 03:12:08.470 | INFO     | __main__:main:458 -   q=0.0, method=networkx_direct
+2026-03-04 03:12:08.471 | INFO     | __main__:main:532 -   SUCCESS: 6 tables, 5 edges, q=0.0, 4 tasks
+2026-03-04 03:12:08.472 | INFO     | __main__:main:449 - ============================================================
+2026-03-04 03:12:08.474 | INFO     | __main__:main:450 - Processing rel-ratebeer...
+2026-03-04 03:12:08.476 | INFO     | __main__:main:456 -   Computing trophic metrics...
+2026-03-04 03:12:08.477 | INFO     | __main__:main:458 -   q=0.468303, method=networkx_direct
+2026-03-04 03:12:08.478 | INFO     | __main__:main:532 -   SUCCESS: 13 tables, 21 edges, q=0.468303, 8 tasks
+2026-03-04 03:12:08.512 | INFO     | __main__:main:543 - 
+Saved 10 databases to data_out.json
+2026-03-04 03:12:08.513 | INFO     | __main__:main:546 - 
+================================================================================
+2026-03-04 03:12:08.514 | INFO     | __main__:main:547 - DB              | Tables | FK Edges |        q | Method               | Tasks | GNN wins
+2026-03-04 03:12:08.515 | INFO     | __main__:main:548 - --------------------------------------------------------------------------------
+2026-03-04 03:12:08.516 | INFO     | __main__:main:553 - rel-amazon      |      3 |        2 |   0.0000 | networkx_direct      |     5 |        5
+2026-03-04 03:12:08.518 | INFO     | __main__:main:553 - rel-hm          |      3 |        2 |   0.0000 | networkx_direct      |     2 |        2
+2026-03-04 03:12:08.518 | INFO     | __main__:main:553 - rel-salt        |      4 |        3 |   0.0000 | networkx_direct      |     8 |        8
+2026-03-04 03:12:08.519 | INFO     | __main__:main:553 - rel-event       |      5 |        6 |   0.3536 | networkx_direct      |     6 |        5
+2026-03-04 03:12:08.527 | INFO     | __main__:main:553 - rel-arxiv       |      6 |        5 |   0.0000 | networkx_direct      |     4 |        4
+2026-03-04 03:12:08.527 | INFO     | __main__:main:553 - rel-stack       |      7 |       10 |   0.2981 | networkx_direct      |     4 |        4
+2026-03-04 03:12:08.528 | INFO     | __main__:main:553 - rel-avito       |      8 |       11 |   0.2462 | networkx_direct      |     3 |        3
+2026-03-04 03:12:08.529 | INFO     | __main__:main:553 - rel-f1          |      9 |       13 |   0.0000 | networkx_direct      |     6 |        5
+2026-03-04 03:12:08.531 | INFO     | __main__:main:553 - rel-ratebeer    |     13 |       21 |   0.4683 | networkx_direct      |     8 |        8
+2026-03-04 03:12:08.532 | INFO     | __main__:main:553 - rel-trial       |     15 |       15 |   0.2449 | networkx_direct      |     7 |        3
+2026-03-04 03:12:08.533 | INFO     | __main__:main:561 - 
+File size: 43.9 KB
+2026-03-04 03:16:09.824 | INFO     | __main__:<module>:41 - RAM: 32.0 GB, budget: 16.0 GB
+2026-03-04 03:16:09.825 | INFO     | __main__:main:449 - ============================================================
+2026-03-04 03:16:09.826 | INFO     | __main__:main:450 - Processing rel-amazon...
+2026-03-04 03:16:09.827 | INFO     | __main__:main:456 -   Computing trophic metrics...
+2026-03-04 03:16:12.541 | INFO     | __main__:main:458 -   q=0.0, method=networkx_direct
+2026-03-04 03:16:12.544 | INFO     | __main__:main:535 -   SUCCESS: 3 tables, 2 edges, q=0.0, 5 tasks
+2026-03-04 03:16:12.546 | INFO     | __main__:main:449 - ============================================================
+2026-03-04 03:16:12.547 | INFO     | __main__:main:450 - Processing rel-hm...
+2026-03-04 03:16:12.548 | INFO     | __main__:main:456 -   Computing trophic metrics...
+2026-03-04 03:16:12.550 | INFO     | __main__:main:458 -   q=0.0, method=networkx_direct
+2026-03-04 03:16:12.552 | INFO     | __main__:main:535 -   SUCCESS: 3 tables, 2 edges, q=0.0, 2 tasks
+2026-03-04 03:16:12.553 | INFO     | __main__:main:449 - ============================================================
+2026-03-04 03:16:12.554 | INFO     | __main__:main:450 - Processing rel-f1...
+2026-03-04 03:16:12.555 | INFO     | __main__:main:456 -   Computing trophic metrics...
+2026-03-04 03:16:12.556 | INFO     | __main__:main:458 -   q=0.0, method=networkx_direct
+2026-03-04 03:16:12.558 | INFO     | __main__:main:535 -   SUCCESS: 9 tables, 13 edges, q=0.0, 6 tasks
+2026-03-04 03:16:12.560 | INFO     | __main__:main:449 - ============================================================
+2026-03-04 03:16:12.561 | INFO     | __main__:main:450 - Processing rel-stack...
+2026-03-04 03:16:12.562 | INFO     | __main__:main:456 -   Computing trophic metrics...
+2026-03-04 03:16:12.563 | INFO     | __main__:main:458 -   q=0.298142, method=networkx_direct
+2026-03-04 03:16:12.565 | INFO     | __main__:main:535 -   SUCCESS: 7 tables, 10 edges, q=0.298142, 4 tasks
+2026-03-04 03:16:12.567 | INFO     | __main__:main:449 - ============================================================
+2026-03-04 03:16:12.568 | INFO     | __main__:main:450 - Processing rel-trial...
+2026-03-04 03:16:12.570 | INFO     | __main__:main:456 -   Computing trophic metrics...
+2026-03-04 03:16:12.572 | INFO     | __main__:main:458 -   q=0.244949, method=networkx_direct
+2026-03-04 03:16:12.573 | INFO     | __main__:main:535 -   SUCCESS: 15 tables, 15 edges, q=0.244949, 7 tasks
+2026-03-04 03:16:12.573 | INFO     | __main__:main:449 - ============================================================
+2026-03-04 03:16:12.574 | INFO     | __main__:main:450 - Processing rel-event...
+2026-03-04 03:16:12.575 | INFO     | __main__:main:456 -   Computing trophic metrics...
+2026-03-04 03:16:12.576 | INFO     | __main__:main:458 -   q=0.353553, method=networkx_direct
+2026-03-04 03:16:12.578 | INFO     | __main__:main:535 -   SUCCESS: 5 tables, 6 edges, q=0.353553, 6 tasks
+2026-03-04 03:16:12.579 | INFO     | __main__:main:449 - ============================================================
+2026-03-04 03:16:12.581 | INFO     | __main__:main:450 - Processing rel-avito...
+2026-03-04 03:16:12.582 | INFO     | __main__:main:456 -   Computing trophic metrics...
+2026-03-04 03:16:12.583 | INFO     | __main__:main:458 -   q=0.246183, method=networkx_direct
+2026-03-04 03:16:12.584 | INFO     | __main__:main:535 -   SUCCESS: 8 tables, 11 edges, q=0.246183, 3 tasks
+2026-03-04 03:16:12.585 | INFO     | __main__:main:449 - ============================================================
+2026-03-04 03:16:12.587 | INFO     | __main__:main:450 - Processing rel-salt...
+2026-03-04 03:16:12.588 | INFO     | __main__:main:456 -   Computing trophic metrics...
+2026-03-04 03:16:12.589 | INFO     | __main__:main:458 -   q=0.0, method=networkx_direct
+2026-03-04 03:16:12.591 | INFO     | __main__:main:535 -   SUCCESS: 4 tables, 3 edges, q=0.0, 8 tasks
+2026-03-04 03:16:12.596 | INFO     | __main__:main:449 - ============================================================
+2026-03-04 03:16:12.597 | INFO     | __main__:main:450 - Processing rel-arxiv...
+2026-03-04 03:16:12.599 | INFO     | __main__:main:456 -   Computing trophic metrics...
+2026-03-04 03:16:12.608 | INFO     | __main__:main:458 -   q=0.0, method=networkx_direct
+2026-03-04 03:16:12.610 | INFO     | __main__:main:535 -   SUCCESS: 6 tables, 5 edges, q=0.0, 4 tasks
+2026-03-04 03:16:12.611 | INFO     | __main__:main:449 - ============================================================
+2026-03-04 03:16:12.612 | INFO     | __main__:main:450 - Processing rel-ratebeer...
+2026-03-04 03:16:12.614 | INFO     | __main__:main:456 -   Computing trophic metrics...
+2026-03-04 03:16:12.616 | INFO     | __main__:main:458 -   q=0.468303, method=networkx_direct
+2026-03-04 03:16:12.617 | INFO     | __main__:main:535 -   SUCCESS: 13 tables, 21 edges, q=0.468303, 8 tasks
+2026-03-04 03:16:12.628 | INFO     | __main__:main:568 - 
+Saved 10 databases to data_out.json
+2026-03-04 03:16:12.629 | INFO     | __main__:main:571 - 
+================================================================================
+2026-03-04 03:16:12.631 | INFO     | __main__:main:572 - DB              | Tables | FK Edges |        q | Method               | Tasks | GNN wins
+2026-03-04 03:16:12.632 | INFO     | __main__:main:573 - --------------------------------------------------------------------------------
+2026-03-04 03:16:12.633 | INFO     | __main__:main:579 - rel-amazon      |      3 |        2 |   0.0000 | networkx_direct      |     5 |        5
+2026-03-04 03:16:12.634 | INFO     | __main__:main:579 - rel-hm          |      3 |        2 |   0.0000 | networkx_direct      |     2 |        2
+2026-03-04 03:16:12.635 | INFO     | __main__:main:579 - rel-salt        |      4 |        3 |   0.0000 | networkx_direct      |     8 |        8
+2026-03-04 03:16:12.636 | INFO     | __main__:main:579 - rel-event       |      5 |        6 |   0.3536 | networkx_direct      |     6 |        5
+2026-03-04 03:16:12.637 | INFO     | __main__:main:579 - rel-arxiv       |      6 |        5 |   0.0000 | networkx_direct      |     4 |        4
+2026-03-04 03:16:12.638 | INFO     | __main__:main:579 - rel-stack       |      7 |       10 |   0.2981 | networkx_direct      |     4 |        4
+2026-03-04 03:16:12.639 | INFO     | __main__:main:579 - rel-avito       |      8 |       11 |   0.2462 | networkx_direct      |     3 |        3
+2026-03-04 03:16:12.641 | INFO     | __main__:main:579 - rel-f1          |      9 |       13 |   0.0000 | networkx_direct      |     6 |        5
+2026-03-04 03:16:12.642 | INFO     | __main__:main:579 - rel-ratebeer    |     13 |       21 |   0.4683 | networkx_direct      |     8 |        8
+2026-03-04 03:16:12.643 | INFO     | __main__:main:579 - rel-trial       |     15 |       15 |   0.2449 | networkx_direct      |     7 |        3
+2026-03-04 03:16:12.645 | INFO     | __main__:main:587 - 
+File size: 35.0 KB
+2026-03-04 03:22:37.216 | INFO     | __main__:<module>:50 - RAM: 32.0 GB, budget: 16.0 GB
+2026-03-04 03:22:37.218 | INFO     | __main__:main:565 - Processing 10 RelBench databases...
+2026-03-04 03:22:37.219 | INFO     | __main__:main:569 - ============================================================
+2026-03-04 03:22:37.221 | INFO     | __main__:main:570 - Processing rel-amazon...
+2026-03-04 03:22:40.018 | INFO     | __main__:process_one_database:481 -   q=0.0, method=networkx_direct
+2026-03-04 03:22:40.020 | INFO     | __main__:main:575 -   SUCCESS: 3 tables, 2 edges, q=0.0, 5 tasks
+2026-03-04 03:22:40.021 | INFO     | __main__:main:569 - ============================================================
+2026-03-04 03:22:40.023 | INFO     | __main__:main:570 - Processing rel-hm...
+2026-03-04 03:22:40.024 | INFO     | __main__:process_one_database:481 -   q=0.0, method=networkx_direct
+2026-03-04 03:22:40.025 | INFO     | __main__:main:575 -   SUCCESS: 3 tables, 2 edges, q=0.0, 2 tasks
+2026-03-04 03:22:40.026 | INFO     | __main__:main:569 - ============================================================
+2026-03-04 03:22:40.027 | INFO     | __main__:main:570 - Processing rel-f1...
+2026-03-04 03:22:40.028 | INFO     | __main__:process_one_database:481 -   q=0.0, method=networkx_direct
+2026-03-04 03:22:40.029 | INFO     | __main__:main:575 -   SUCCESS: 9 tables, 13 edges, q=0.0, 6 tasks
+2026-03-04 03:22:40.030 | INFO     | __main__:main:569 - ============================================================
+2026-03-04 03:22:40.032 | INFO     | __main__:main:570 - Processing rel-stack...
+2026-03-04 03:22:40.033 | INFO     | __main__:process_one_database:481 -   q=0.298142, method=networkx_direct
+2026-03-04 03:22:40.034 | INFO     | __main__:main:575 -   SUCCESS: 7 tables, 10 edges, q=0.298142, 4 tasks
+2026-03-04 03:22:40.035 | INFO     | __main__:main:569 - ============================================================
+2026-03-04 03:22:40.036 | INFO     | __main__:main:570 - Processing rel-trial...
+2026-03-04 03:22:40.038 | INFO     | __main__:process_one_database:481 -   q=0.244949, method=networkx_direct
+2026-03-04 03:22:40.039 | INFO     | __main__:main:575 -   SUCCESS: 15 tables, 15 edges, q=0.244949, 7 tasks
+2026-03-04 03:22:40.041 | INFO     | __main__:main:569 - ============================================================
+2026-03-04 03:22:40.041 | INFO     | __main__:main:570 - Processing rel-event...
+2026-03-04 03:22:40.042 | INFO     | __main__:process_one_database:481 -   q=0.353553, method=networkx_direct
+2026-03-04 03:22:40.044 | INFO     | __main__:main:575 -   SUCCESS: 5 tables, 6 edges, q=0.353553, 6 tasks
+2026-03-04 03:22:40.045 | INFO     | __main__:main:569 - ============================================================
+2026-03-04 03:22:40.046 | INFO     | __main__:main:570 - Processing rel-avito...
+2026-03-04 03:22:40.047 | INFO     | __main__:process_one_database:481 -   q=0.246183, method=networkx_direct
+2026-03-04 03:22:40.048 | INFO     | __main__:main:575 -   SUCCESS: 8 tables, 11 edges, q=0.246183, 3 tasks
+2026-03-04 03:22:40.049 | INFO     | __main__:main:569 - ============================================================
+2026-03-04 03:22:40.050 | INFO     | __main__:main:570 - Processing rel-salt...
+2026-03-04 03:22:40.051 | INFO     | __main__:process_one_database:481 -   q=0.0, method=networkx_direct
+2026-03-04 03:22:40.053 | INFO     | __main__:main:575 -   SUCCESS: 4 tables, 3 edges, q=0.0, 8 tasks
+2026-03-04 03:22:40.054 | INFO     | __main__:main:569 - ============================================================
+2026-03-04 03:22:40.055 | INFO     | __main__:main:570 - Processing rel-arxiv...
+2026-03-04 03:22:40.056 | INFO     | __main__:process_one_database:481 -   q=0.0, method=networkx_direct
+2026-03-04 03:22:40.057 | INFO     | __main__:main:575 -   SUCCESS: 6 tables, 5 edges, q=0.0, 4 tasks
+2026-03-04 03:22:40.058 | INFO     | __main__:main:569 - ============================================================
+2026-03-04 03:22:40.059 | INFO     | __main__:main:570 - Processing rel-ratebeer...
+2026-03-04 03:22:40.061 | INFO     | __main__:process_one_database:481 -   q=0.468303, method=networkx_direct
+2026-03-04 03:22:40.062 | INFO     | __main__:main:575 -   SUCCESS: 13 tables, 21 edges, q=0.468303, 8 tasks
+2026-03-04 03:22:40.127 | INFO     | __main__:main:611 - 
+Saved 10 databases to data_out.json
+2026-03-04 03:22:40.129 | INFO     | __main__:main:614 - 
+================================================================================
+2026-03-04 03:22:40.131 | INFO     | __main__:main:615 - DB              | Tables | FK Edges |        q | Method               | Tasks | GNN wins
+2026-03-04 03:22:40.131 | INFO     | __main__:main:619 - --------------------------------------------------------------------------------
+2026-03-04 03:22:40.132 | INFO     | __main__:main:625 - rel-amazon      |      3 |        2 |   0.0000 | networkx_direct      |     5 |        5
+2026-03-04 03:22:40.133 | INFO     | __main__:main:625 - rel-hm          |      3 |        2 |   0.0000 | networkx_direct      |     2 |        2
+2026-03-04 03:22:40.134 | INFO     | __main__:main:625 - rel-salt        |      4 |        3 |   0.0000 | networkx_direct      |     8 |        8
+2026-03-04 03:22:40.134 | INFO     | __main__:main:625 - rel-event       |      5 |        6 |   0.3536 | networkx_direct      |     6 |        5
+2026-03-04 03:22:40.136 | INFO     | __main__:main:625 - rel-arxiv       |      6 |        5 |   0.0000 | networkx_direct      |     4 |        4
+2026-03-04 03:22:40.136 | INFO     | __main__:main:625 - rel-stack       |      7 |       10 |   0.2981 | networkx_direct      |     4 |        4
+2026-03-04 03:22:40.137 | INFO     | __main__:main:625 - rel-avito       |      8 |       11 |   0.2462 | networkx_direct      |     3 |        3
+2026-03-04 03:22:40.138 | INFO     | __main__:main:625 - rel-f1          |      9 |       13 |   0.0000 | networkx_direct      |     6 |        5
+2026-03-04 03:22:40.139 | INFO     | __main__:main:625 - rel-ratebeer    |     13 |       21 |   0.4683 | networkx_direct      |     8 |        8
+2026-03-04 03:22:40.140 | INFO     | __main__:main:625 - rel-trial       |     15 |       15 |   0.2449 | networkx_direct      |     7 |        3
+2026-03-04 03:22:40.141 | INFO     | __main__:main:633 - 
+File size: 35.0 KB
+2026-03-04 03:25:33.915 | INFO     | __main__:<module>:50 - RAM: 32.0 GB, budget: 16.0 GB
+2026-03-04 03:25:33.916 | INFO     | __main__:main:565 - Processing 10 RelBench databases...
+2026-03-04 03:25:33.918 | INFO     | __main__:main:569 - ============================================================
+2026-03-04 03:25:33.919 | INFO     | __main__:main:570 - Processing rel-amazon...
+2026-03-04 03:25:36.287 | INFO     | __main__:process_one_database:481 -   q=0.0, method=networkx_direct
+2026-03-04 03:25:36.289 | INFO     | __main__:main:575 -   SUCCESS: 3 tables, 2 edges, q=0.0, 5 tasks
+2026-03-04 03:25:36.290 | INFO     | __main__:main:569 - ============================================================
+2026-03-04 03:25:36.292 | INFO     | __main__:main:570 - Processing rel-hm...
+2026-03-04 03:25:36.293 | INFO     | __main__:process_one_database:481 -   q=0.0, method=networkx_direct
+2026-03-04 03:25:36.294 | INFO     | __main__:main:575 -   SUCCESS: 3 tables, 2 edges, q=0.0, 2 tasks
+2026-03-04 03:25:36.296 | INFO     | __main__:main:569 - ============================================================
+2026-03-04 03:25:36.297 | INFO     | __main__:main:570 - Processing rel-f1...
+2026-03-04 03:25:36.299 | INFO     | __main__:process_one_database:481 -   q=0.0, method=networkx_direct
+2026-03-04 03:25:36.300 | INFO     | __main__:main:575 -   SUCCESS: 9 tables, 13 edges, q=0.0, 6 tasks
+2026-03-04 03:25:36.308 | INFO     | __main__:main:569 - ============================================================
+2026-03-04 03:25:36.309 | INFO     | __main__:main:570 - Processing rel-stack...
+2026-03-04 03:25:36.311 | INFO     | __main__:process_one_database:481 -   q=0.298142, method=networkx_direct
+2026-03-04 03:25:36.313 | INFO     | __main__:main:575 -   SUCCESS: 7 tables, 10 edges, q=0.298142, 4 tasks
+2026-03-04 03:25:36.314 | INFO     | __main__:main:569 - ============================================================
+2026-03-04 03:25:36.315 | INFO     | __main__:main:570 - Processing rel-trial...
+2026-03-04 03:25:36.317 | INFO     | __main__:process_one_database:481 -   q=0.244949, method=networkx_direct
+2026-03-04 03:25:36.318 | INFO     | __main__:main:575 -   SUCCESS: 15 tables, 15 edges, q=0.244949, 7 tasks
+2026-03-04 03:25:36.319 | INFO     | __main__:main:569 - ============================================================
+2026-03-04 03:25:36.321 | INFO     | __main__:main:570 - Processing rel-event...
+2026-03-04 03:25:36.322 | INFO     | __main__:process_one_database:481 -   q=0.353553, method=networkx_direct
+2026-03-04 03:25:36.323 | INFO     | __main__:main:575 -   SUCCESS: 5 tables, 6 edges, q=0.353553, 6 tasks
+2026-03-04 03:25:36.324 | INFO     | __main__:main:569 - ============================================================
+2026-03-04 03:25:36.325 | INFO     | __main__:main:570 - Processing rel-avito...
+2026-03-04 03:25:36.327 | INFO     | __main__:process_one_database:481 -   q=0.246183, method=networkx_direct
+2026-03-04 03:25:36.328 | INFO     | __main__:main:575 -   SUCCESS: 8 tables, 11 edges, q=0.246183, 3 tasks
+2026-03-04 03:25:36.329 | INFO     | __main__:main:569 - ============================================================
+2026-03-04 03:25:36.331 | INFO     | __main__:main:570 - Processing rel-salt...
+2026-03-04 03:25:36.331 | INFO     | __main__:process_one_database:481 -   q=0.0, method=networkx_direct
+2026-03-04 03:25:36.333 | INFO     | __main__:main:575 -   SUCCESS: 4 tables, 3 edges, q=0.0, 8 tasks
+2026-03-04 03:25:36.334 | INFO     | __main__:main:569 - ============================================================
+2026-03-04 03:25:36.334 | INFO     | __main__:main:570 - Processing rel-arxiv...
+2026-03-04 03:25:36.336 | INFO     | __main__:process_one_database:481 -   q=0.0, method=networkx_direct
+2026-03-04 03:25:36.337 | INFO     | __main__:main:575 -   SUCCESS: 6 tables, 5 edges, q=0.0, 4 tasks
+2026-03-04 03:25:36.338 | INFO     | __main__:main:569 - ============================================================
+2026-03-04 03:25:36.339 | INFO     | __main__:main:570 - Processing rel-ratebeer...
+2026-03-04 03:25:36.340 | INFO     | __main__:process_one_database:481 -   q=0.468303, method=networkx_direct
+2026-03-04 03:25:36.341 | INFO     | __main__:main:575 -   SUCCESS: 13 tables, 21 edges, q=0.468303, 8 tasks
+2026-03-04 03:25:36.349 | INFO     | __main__:main:611 - 
+Saved 10 databases to full_data_out.json
+2026-03-04 03:25:36.350 | INFO     | __main__:main:614 - 
+================================================================================
+2026-03-04 03:25:36.351 | INFO     | __main__:main:615 - DB              | Tables | FK Edges |        q | Method               | Tasks | GNN wins
+2026-03-04 03:25:36.352 | INFO     | __main__:main:619 - --------------------------------------------------------------------------------
+2026-03-04 03:25:36.353 | INFO     | __main__:main:625 - rel-amazon      |      3 |        2 |   0.0000 | networkx_direct      |     5 |        5
+2026-03-04 03:25:36.354 | INFO     | __main__:main:625 - rel-hm          |      3 |        2 |   0.0000 | networkx_direct      |     2 |        2
+2026-03-04 03:25:36.355 | INFO     | __main__:main:625 - rel-salt        |      4 |        3 |   0.0000 | networkx_direct      |     8 |        8
+2026-03-04 03:25:36.356 | INFO     | __main__:main:625 - rel-event       |      5 |        6 |   0.3536 | networkx_direct      |     6 |        5
+2026-03-04 03:25:36.357 | INFO     | __main__:main:625 - rel-arxiv       |      6 |        5 |   0.0000 | networkx_direct      |     4 |        4
+2026-03-04 03:25:36.358 | INFO     | __main__:main:625 - rel-stack       |      7 |       10 |   0.2981 | networkx_direct      |     4 |        4
+2026-03-04 03:25:36.359 | INFO     | __main__:main:625 - rel-avito       |      8 |       11 |   0.2462 | networkx_direct      |     3 |        3
+2026-03-04 03:25:36.360 | INFO     | __main__:main:625 - rel-f1          |      9 |       13 |   0.0000 | networkx_direct      |     6 |        5
+2026-03-04 03:25:36.361 | INFO     | __main__:main:625 - rel-ratebeer    |     13 |       21 |   0.4683 | networkx_direct      |     8 |        8
+2026-03-04 03:25:36.362 | INFO     | __main__:main:625 - rel-trial       |     15 |       15 |   0.2449 | networkx_direct      |     7 |        3
+2026-03-04 03:25:36.363 | INFO     | __main__:main:633 - 
+File size: 35.0 KB

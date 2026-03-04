@@ -1,0 +1,271 @@
+2026-03-04 08:34:57.033 | INFO     | __main__:<module>:99 - Hardware: 11 CPUs, 62.0GB RAM, GPU=True (21.0GB VRAM)
+2026-03-04 08:34:57.177 | INFO     | __main__:<module>:111 - RAM budget: 43.4GB, VRAM budget: 17.7GB
+2026-03-04 08:34:59.373 | INFO     | __main__:main:1327 - ============================================================
+2026-03-04 08:34:59.375 | INFO     | __main__:main:1328 - STEP 1: Loading schemas from dependency
+2026-03-04 08:34:59.379 | INFO     | __main__:main:1329 - ============================================================
+2026-03-04 08:34:59.382 | INFO     | __main__:load_schemas:169 - Loading data from /workspace/runs/run__20260304_021914/3_invention_loop/iter_2/gen_art/data_id3_it2__opus/full_data_out.json
+2026-03-04 08:35:00.495 | INFO     | __main__:load_schemas:172 - Loaded 10 datasets, 20648 total examples
+2026-03-04 08:35:00.499 | INFO     | __main__:load_schemas:189 -   q0_seed1: q=0.0000, target=4, examples=2200
+2026-03-04 08:35:00.508 | INFO     | __main__:load_schemas:189 -   q0_seed3: q=0.0000, target=3, examples=2200
+2026-03-04 08:35:00.512 | INFO     | __main__:load_schemas:189 -   q0.2_seed3: q=0.2132, target=6, examples=2200
+2026-03-04 08:35:00.514 | INFO     | __main__:load_schemas:189 -   q0.25_seed0: q=0.2462, target=2, examples=1999
+2026-03-04 08:35:00.517 | INFO     | __main__:load_schemas:189 -   q0.3_seed1: q=0.3015, target=0, examples=1900
+2026-03-04 08:35:00.518 | INFO     | __main__:load_schemas:189 -   q0.3_seed4: q=0.3015, target=4, examples=1900
+2026-03-04 08:35:00.520 | INFO     | __main__:load_schemas:189 -   q0.4_seed3: q=0.3989, target=2, examples=1750
+2026-03-04 08:35:00.525 | INFO     | __main__:load_schemas:189 -   q0.4_seed0: q=0.4020, target=0, examples=1799
+2026-03-04 08:35:00.528 | INFO     | __main__:load_schemas:189 -   q0.5_seed2: q=0.5000, target=1, examples=2350
+2026-03-04 08:35:00.531 | INFO     | __main__:load_schemas:189 -   q0.5_seed3: q=0.5000, target=7, examples=2350
+2026-03-04 08:35:00.533 | INFO     | __main__:main:1338 - ============================================================
+2026-03-04 08:35:00.535 | INFO     | __main__:main:1339 - STEP 2: Computing schema metrics (q-controlled)
+2026-03-04 08:35:00.537 | INFO     | __main__:main:1340 - ============================================================
+2026-03-04 08:35:00.551 | INFO     | __main__:main:1343 -   q0_seed1: q=0.0000, spectral_gap=1.732, cycles=0
+2026-03-04 08:35:00.558 | INFO     | __main__:main:1343 -   q0_seed3: q=0.0000, spectral_gap=1.987, cycles=0
+2026-03-04 08:35:00.566 | INFO     | __main__:main:1343 -   q0.2_seed3: q=0.2132, spectral_gap=1.063, cycles=0
+2026-03-04 08:35:00.572 | INFO     | __main__:main:1343 -   q0.25_seed0: q=0.2462, spectral_gap=1.343, cycles=0
+2026-03-04 08:35:00.579 | INFO     | __main__:main:1343 -   q0.3_seed1: q=0.3015, spectral_gap=1.961, cycles=0
+2026-03-04 08:35:00.584 | INFO     | __main__:main:1343 -   q0.3_seed4: q=0.3015, spectral_gap=1.961, cycles=0
+2026-03-04 08:35:00.591 | INFO     | __main__:main:1343 -   q0.4_seed3: q=0.3989, spectral_gap=1.945, cycles=0
+2026-03-04 08:35:00.597 | INFO     | __main__:main:1343 -   q0.4_seed0: q=0.4020, spectral_gap=1.440, cycles=0
+2026-03-04 08:35:00.602 | INFO     | __main__:main:1343 -   q0.5_seed2: q=0.5000, spectral_gap=2.012, cycles=0
+2026-03-04 08:35:00.612 | INFO     | __main__:main:1343 -   q0.5_seed3: q=0.5000, spectral_gap=1.134, cycles=0
+2026-03-04 08:35:00.614 | INFO     | __main__:main:1348 - ============================================================
+2026-03-04 08:35:00.616 | INFO     | __main__:main:1349 - STEP 3: Generating 2-hop signal data (q-controlled)
+2026-03-04 08:35:00.621 | INFO     | __main__:main:1350 - ============================================================
+2026-03-04 08:35:00.625 | INFO     | __main__:main:1354 -   Generating data for q0_seed1...
+2026-03-04 08:35:00.993 | DEBUG    | __main__:calibrate_noise_sigma:468 -   Calibrated sigma=5.000 (score=0.2675)
+2026-03-04 08:35:01.032 | INFO     | __main__:validate_data_generation:519 -   Validation q0_seed1: balance=0.50, single=0.489, 1hop=0.628, 2hop=0.889
+2026-03-04 08:35:01.035 | INFO     | __main__:main:1354 -   Generating data for q0_seed3...
+2026-03-04 08:35:01.413 | DEBUG    | __main__:calibrate_noise_sigma:468 -   Calibrated sigma=5.000 (score=0.2478)
+2026-03-04 08:35:01.467 | INFO     | __main__:validate_data_generation:519 -   Validation q0_seed3: balance=0.50, single=0.527, 1hop=0.632, 2hop=0.888
+2026-03-04 08:35:01.470 | INFO     | __main__:main:1354 -   Generating data for q0.2_seed3...
+2026-03-04 08:35:01.824 | DEBUG    | __main__:calibrate_noise_sigma:468 -   Calibrated sigma=5.000 (score=0.1637)
+2026-03-04 08:35:01.860 | INFO     | __main__:validate_data_generation:519 -   Validation q0.2_seed3: balance=0.50, single=0.508, 1hop=0.621, 2hop=0.901
+2026-03-04 08:35:01.862 | INFO     | __main__:main:1354 -   Generating data for q0.25_seed0...
+2026-03-04 08:35:02.247 | DEBUG    | __main__:calibrate_noise_sigma:468 -   Calibrated sigma=4.550 (score=0.2730)
+2026-03-04 08:35:02.284 | INFO     | __main__:validate_data_generation:519 -   Validation q0.25_seed0: balance=0.50, single=0.489, 1hop=0.625, 2hop=0.910
+2026-03-04 08:35:02.286 | INFO     | __main__:main:1354 -   Generating data for q0.3_seed1...
+2026-03-04 08:35:02.646 | DEBUG    | __main__:calibrate_noise_sigma:468 -   Calibrated sigma=5.000 (score=0.0697)
+2026-03-04 08:35:02.684 | INFO     | __main__:validate_data_generation:519 -   Validation q0.3_seed1: balance=0.50, single=0.511, 1hop=0.638, 2hop=0.869
+2026-03-04 08:35:02.687 | INFO     | __main__:main:1354 -   Generating data for q0.3_seed4...
+2026-03-04 08:35:03.081 | DEBUG    | __main__:calibrate_noise_sigma:468 -   Calibrated sigma=5.000 (score=0.2735)
+2026-03-04 08:35:03.117 | INFO     | __main__:validate_data_generation:519 -   Validation q0.3_seed4: balance=0.50, single=0.498, 1hop=0.592, 2hop=0.906
+2026-03-04 08:35:03.119 | INFO     | __main__:main:1354 -   Generating data for q0.4_seed3...
+2026-03-04 08:35:03.473 | DEBUG    | __main__:calibrate_noise_sigma:468 -   Calibrated sigma=5.000 (score=0.3027)
+2026-03-04 08:35:03.508 | INFO     | __main__:validate_data_generation:519 -   Validation q0.4_seed3: balance=0.50, single=0.483, 1hop=0.623, 2hop=0.902
+2026-03-04 08:35:03.510 | INFO     | __main__:main:1354 -   Generating data for q0.4_seed0...
+2026-03-04 08:35:03.915 | DEBUG    | __main__:calibrate_noise_sigma:468 -   Calibrated sigma=4.550 (score=0.3041)
+2026-03-04 08:35:03.951 | INFO     | __main__:validate_data_generation:519 -   Validation q0.4_seed0: balance=0.50, single=0.492, 1hop=0.611, 2hop=0.924
+2026-03-04 08:35:03.953 | INFO     | __main__:main:1354 -   Generating data for q0.5_seed2...
+2026-03-04 08:35:04.297 | DEBUG    | __main__:calibrate_noise_sigma:468 -   Calibrated sigma=5.000 (score=0.2677)
+2026-03-04 08:35:04.341 | INFO     | __main__:validate_data_generation:519 -   Validation q0.5_seed2: balance=0.50, single=0.497, 1hop=0.605, 2hop=0.911
+2026-03-04 08:35:04.344 | INFO     | __main__:main:1354 -   Generating data for q0.5_seed3...
+2026-03-04 08:35:04.681 | DEBUG    | __main__:calibrate_noise_sigma:468 -   Calibrated sigma=5.000 (score=0.2688)
+2026-03-04 08:35:04.714 | INFO     | __main__:validate_data_generation:519 -   Validation q0.5_seed3: balance=0.50, single=0.520, 1hop=0.599, 2hop=0.903
+2026-03-04 08:35:04.715 | INFO     | __main__:main:1388 - ============================================================
+2026-03-04 08:35:04.717 | INFO     | __main__:main:1389 - STEP 4: Generating spectral-gap controlled schemas
+2026-03-04 08:35:04.718 | INFO     | __main__:main:1390 - ============================================================
+2026-03-04 08:35:04.720 | INFO     | __main__:main:1396 -   Generating spectral-gap schema 0: target_gap=0.50
+2026-03-04 08:35:26.083 | INFO     | __main__:main:1422 -     achieved: q=0.3371, gap=0.502
+2026-03-04 08:35:26.426 | DEBUG    | __main__:calibrate_noise_sigma:468 -   Calibrated sigma=5.000 (score=0.2179)
+2026-03-04 08:35:26.462 | INFO     | __main__:validate_data_generation:519 -   Validation sg_0_gap0.5: balance=0.50, single=0.518, 1hop=0.637, 2hop=0.894
+2026-03-04 08:35:26.467 | INFO     | __main__:main:1396 -   Generating spectral-gap schema 1: target_gap=0.78
+2026-03-04 08:35:47.798 | INFO     | __main__:main:1422 -     achieved: q=0.3015, gap=0.814
+2026-03-04 08:35:48.189 | DEBUG    | __main__:calibrate_noise_sigma:468 -   Calibrated sigma=5.000 (score=0.1835)
+2026-03-04 08:35:48.223 | INFO     | __main__:validate_data_generation:519 -   Validation sg_1_gap0.8: balance=0.50, single=0.520, 1hop=0.646, 2hop=0.847
+2026-03-04 08:35:48.225 | INFO     | __main__:main:1396 -   Generating spectral-gap schema 2: target_gap=1.06
+2026-03-04 08:36:09.160 | INFO     | __main__:main:1422 -     achieved: q=0.3015, gap=1.045
+2026-03-04 08:36:09.499 | DEBUG    | __main__:calibrate_noise_sigma:468 -   Calibrated sigma=4.550 (score=0.3178)
+2026-03-04 08:36:09.543 | INFO     | __main__:validate_data_generation:519 -   Validation sg_2_gap1.1: balance=0.50, single=0.481, 1hop=0.616, 2hop=0.895
+2026-03-04 08:36:09.546 | INFO     | __main__:main:1396 -   Generating spectral-gap schema 3: target_gap=1.33
+2026-03-04 08:36:31.482 | INFO     | __main__:main:1422 -     achieved: q=0.3015, gap=1.322
+2026-03-04 08:36:31.855 | DEBUG    | __main__:calibrate_noise_sigma:468 -   Calibrated sigma=4.100 (score=0.2197)
+2026-03-04 08:36:31.894 | INFO     | __main__:validate_data_generation:519 -   Validation sg_3_gap1.3: balance=0.50, single=0.482, 1hop=0.629, 2hop=0.896
+2026-03-04 08:36:31.896 | INFO     | __main__:main:1396 -   Generating spectral-gap schema 4: target_gap=1.61
+2026-03-04 08:36:53.362 | INFO     | __main__:main:1422 -     achieved: q=0.3015, gap=1.607
+2026-03-04 08:36:53.711 | DEBUG    | __main__:calibrate_noise_sigma:468 -   Calibrated sigma=5.000 (score=0.3343)
+2026-03-04 08:36:53.747 | INFO     | __main__:validate_data_generation:519 -   Validation sg_4_gap1.6: balance=0.50, single=0.513, 1hop=0.617, 2hop=0.912
+2026-03-04 08:36:53.749 | INFO     | __main__:main:1396 -   Generating spectral-gap schema 5: target_gap=1.89
+2026-03-04 08:37:14.543 | INFO     | __main__:main:1422 -     achieved: q=0.3015, gap=1.888
+2026-03-04 08:37:14.906 | DEBUG    | __main__:calibrate_noise_sigma:468 -   Calibrated sigma=4.550 (score=0.2706)
+2026-03-04 08:37:14.939 | INFO     | __main__:validate_data_generation:519 -   Validation sg_5_gap1.9: balance=0.50, single=0.478, 1hop=0.578, 2hop=0.891
+2026-03-04 08:37:14.941 | INFO     | __main__:main:1396 -   Generating spectral-gap schema 6: target_gap=2.17
+2026-03-04 08:37:35.611 | INFO     | __main__:main:1422 -     achieved: q=0.3015, gap=2.167
+2026-03-04 08:37:35.987 | DEBUG    | __main__:calibrate_noise_sigma:468 -   Calibrated sigma=5.000 (score=0.2647)
+2026-03-04 08:37:36.019 | INFO     | __main__:validate_data_generation:519 -   Validation sg_6_gap2.2: balance=0.50, single=0.509, 1hop=0.612, 2hop=0.905
+2026-03-04 08:37:36.021 | INFO     | __main__:main:1396 -   Generating spectral-gap schema 7: target_gap=2.44
+2026-03-04 08:37:56.441 | INFO     | __main__:main:1422 -     achieved: q=0.3015, gap=2.439
+2026-03-04 08:37:56.780 | DEBUG    | __main__:calibrate_noise_sigma:468 -   Calibrated sigma=5.000 (score=0.4271)
+2026-03-04 08:37:56.814 | INFO     | __main__:validate_data_generation:519 -   Validation sg_7_gap2.4: balance=0.50, single=0.482, 1hop=0.641, 2hop=0.918
+2026-03-04 08:37:56.816 | INFO     | __main__:main:1396 -   Generating spectral-gap schema 8: target_gap=2.72
+2026-03-04 08:38:16.927 | INFO     | __main__:main:1422 -     achieved: q=0.2959, gap=2.752
+2026-03-04 08:38:17.324 | DEBUG    | __main__:calibrate_noise_sigma:468 -   Calibrated sigma=5.000 (score=0.3343)
+2026-03-04 08:38:17.368 | INFO     | __main__:validate_data_generation:519 -   Validation sg_8_gap2.7: balance=0.50, single=0.485, 1hop=0.585, 2hop=0.935
+2026-03-04 08:38:17.376 | INFO     | __main__:main:1396 -   Generating spectral-gap schema 9: target_gap=3.00
+2026-03-04 08:38:37.377 | INFO     | __main__:main:1422 -     achieved: q=0.2820, gap=2.984
+2026-03-04 08:38:37.717 | DEBUG    | __main__:calibrate_noise_sigma:468 -   Calibrated sigma=5.000 (score=0.2039)
+2026-03-04 08:38:37.752 | INFO     | __main__:validate_data_generation:519 -   Validation sg_9_gap3.0: balance=0.50, single=0.483, 1hop=0.601, 2hop=0.883
+2026-03-04 08:38:37.757 | INFO     | __main__:main:1456 - Spectral-gap schema validation:
+2026-03-04 08:38:37.759 | INFO     | __main__:main:1459 -   q range: [0.282, 0.337]
+2026-03-04 08:38:37.760 | INFO     | __main__:main:1460 -   spectral gap range: [0.502, 2.984]
+2026-03-04 08:38:37.763 | INFO     | __main__:main:1465 - Total databases: 20
+2026-03-04 08:38:37.765 | INFO     | __main__:main:1468 - ============================================================
+2026-03-04 08:38:37.766 | INFO     | __main__:main:1469 - STEP 5: Mini-validation training (2 DBs × 4 models × 1 seed)
+2026-03-04 08:38:37.767 | INFO     | __main__:main:1470 - ============================================================
+2026-03-04 08:38:37.772 | INFO     | __main__:main:1491 -   q0_seed1 - SingleTableMLP (seed=42)
+2026-03-04 08:38:38.269 | INFO     | __main__:main:1505 -     SingleTableMLP test AUROC: 0.4527
+2026-03-04 08:38:38.272 | INFO     | __main__:main:1508 -   q0_seed1 - MultiTableMLP (seed=42)
+2026-03-04 08:38:38.612 | INFO     | __main__:main:1520 -     MultiTableMLP test AUROC: 0.5279
+2026-03-04 08:38:38.614 | INFO     | __main__:main:1523 -   q0_seed1 - HeteroSAGE (seed=42)
+2026-03-04 08:38:42.155 | INFO     | __main__:main:1528 -     HeteroSAGE test AUROC: 0.5190
+2026-03-04 08:38:42.157 | INFO     | __main__:main:1531 -   q0_seed1 - TMP (seed=42)
+2026-03-04 08:38:43.681 | INFO     | __main__:main:1535 -     TMP test AUROC: 0.4745
+2026-03-04 08:38:44.006 | INFO     | __main__:main:1491 -   q0.5_seed3 - SingleTableMLP (seed=42)
+2026-03-04 08:38:44.147 | INFO     | __main__:main:1505 -     SingleTableMLP test AUROC: 0.5498
+2026-03-04 08:38:44.150 | INFO     | __main__:main:1508 -   q0.5_seed3 - MultiTableMLP (seed=42)
+2026-03-04 08:38:44.361 | INFO     | __main__:main:1520 -     MultiTableMLP test AUROC: 0.5374
+2026-03-04 08:38:44.363 | INFO     | __main__:main:1523 -   q0.5_seed3 - HeteroSAGE (seed=42)
+2026-03-04 08:38:45.929 | INFO     | __main__:main:1528 -     HeteroSAGE test AUROC: 0.4894
+2026-03-04 08:38:45.931 | INFO     | __main__:main:1531 -   q0.5_seed3 - TMP (seed=42)
+2026-03-04 08:38:47.435 | INFO     | __main__:main:1535 -     TMP test AUROC: 0.4867
+2026-03-04 08:38:47.760 | INFO     | __main__:main:1550 - Mini-validation took 10.0s
+2026-03-04 08:38:47.762 | INFO     | __main__:main:1551 - Estimated full run: 300s
+2026-03-04 08:38:47.764 | INFO     | __main__:main:1558 -   q0_seed1: GNN-MLP gap = -0.0090
+2026-03-04 08:38:47.766 | WARNING  | __main__:main:1560 -   GNN advantage marginal for q0_seed1!
+2026-03-04 08:38:47.767 | INFO     | __main__:main:1558 -   q0.5_seed3: GNN-MLP gap = -0.0480
+2026-03-04 08:38:47.770 | WARNING  | __main__:main:1560 -   GNN advantage marginal for q0.5_seed3!
+2026-03-04 08:38:47.772 | INFO     | __main__:main:1580 - Using 3 seeds (est. 300s)
+2026-03-04 08:38:47.775 | INFO     | __main__:main:1583 - ============================================================
+2026-03-04 08:38:47.777 | INFO     | __main__:main:1584 - STEP 6: Full training (20 DBs × 4 models × 3 seeds)
+2026-03-04 08:38:47.779 | INFO     | __main__:main:1585 - ============================================================
+2026-03-04 08:38:47.781 | INFO     | __main__:main:1596 - [1/20] Training on q0_seed1 (q=0.000)
+2026-03-04 08:38:53.271 | INFO     | __main__:main:1674 -   seed=42: single=0.491, multi=0.513, sage=0.519, tmp=0.474
+2026-03-04 08:39:02.196 | INFO     | __main__:main:1674 -   seed=123: single=0.471, multi=0.541, sage=0.518, tmp=0.533
+2026-03-04 08:39:08.370 | INFO     | __main__:main:1674 -   seed=456: single=0.545, multi=0.493, sage=0.520, tmp=0.516
+2026-03-04 08:39:08.668 | INFO     | __main__:main:1684 -   Elapsed: 249s
+2026-03-04 08:39:08.671 | INFO     | __main__:main:1596 - [2/20] Training on q0_seed3 (q=0.000)
+2026-03-04 08:39:11.986 | INFO     | __main__:main:1674 -   seed=42: single=0.502, multi=0.493, sage=0.559, tmp=0.497
+2026-03-04 08:39:21.151 | INFO     | __main__:main:1674 -   seed=123: single=0.532, multi=0.549, sage=0.603, tmp=0.591
+2026-03-04 08:39:25.933 | INFO     | __main__:main:1674 -   seed=456: single=0.523, multi=0.503, sage=0.511, tmp=0.492
+2026-03-04 08:39:26.239 | INFO     | __main__:main:1684 -   Elapsed: 267s
+2026-03-04 08:39:26.241 | INFO     | __main__:main:1596 - [3/20] Training on q0.2_seed3 (q=0.213)
+2026-03-04 08:39:34.404 | INFO     | __main__:main:1674 -   seed=42: single=0.511, multi=0.525, sage=0.531, tmp=0.592
+2026-03-04 08:39:46.419 | INFO     | __main__:main:1674 -   seed=123: single=0.522, multi=0.517, sage=0.538, tmp=0.531
+2026-03-04 08:39:57.410 | INFO     | __main__:main:1674 -   seed=456: single=0.484, multi=0.491, sage=0.553, tmp=0.544
+2026-03-04 08:39:57.714 | INFO     | __main__:main:1684 -   Elapsed: 298s
+2026-03-04 08:39:57.719 | INFO     | __main__:main:1596 - [4/20] Training on q0.25_seed0 (q=0.246)
+2026-03-04 08:40:08.999 | INFO     | __main__:main:1674 -   seed=42: single=0.491, multi=0.524, sage=0.618, tmp=0.582
+2026-03-04 08:40:16.619 | INFO     | __main__:main:1674 -   seed=123: single=0.503, multi=0.525, sage=0.575, tmp=0.553
+2026-03-04 08:40:24.603 | INFO     | __main__:main:1674 -   seed=456: single=0.469, multi=0.433, sage=0.547, tmp=0.585
+2026-03-04 08:40:24.927 | INFO     | __main__:main:1684 -   Elapsed: 326s
+2026-03-04 08:40:24.933 | INFO     | __main__:main:1596 - [5/20] Training on q0.3_seed1 (q=0.302)
+2026-03-04 08:40:29.035 | INFO     | __main__:main:1674 -   seed=42: single=0.446, multi=0.525, sage=0.494, tmp=0.571
+2026-03-04 08:40:35.191 | INFO     | __main__:main:1674 -   seed=123: single=0.463, multi=0.529, sage=0.609, tmp=0.486
+2026-03-04 08:40:46.615 | INFO     | __main__:main:1674 -   seed=456: single=0.502, multi=0.493, sage=0.548, tmp=0.514
+2026-03-04 08:40:46.900 | INFO     | __main__:main:1684 -   Elapsed: 348s
+2026-03-04 08:40:46.908 | INFO     | __main__:main:1596 - [6/20] Training on q0.3_seed4 (q=0.302)
+2026-03-04 08:41:00.898 | INFO     | __main__:main:1674 -   seed=42: single=0.440, multi=0.456, sage=0.507, tmp=0.554
+2026-03-04 08:41:07.185 | INFO     | __main__:main:1674 -   seed=123: single=0.529, multi=0.490, sage=0.574, tmp=0.554
+2026-03-04 08:41:14.583 | INFO     | __main__:main:1674 -   seed=456: single=0.482, multi=0.468, sage=0.644, tmp=0.503
+2026-03-04 08:41:14.881 | INFO     | __main__:main:1684 -   Elapsed: 376s
+2026-03-04 08:41:14.883 | INFO     | __main__:main:1596 - [7/20] Training on q0.4_seed3 (q=0.399)
+2026-03-04 08:41:18.278 | INFO     | __main__:main:1674 -   seed=42: single=0.468, multi=0.485, sage=0.533, tmp=0.489
+2026-03-04 08:41:21.363 | INFO     | __main__:main:1674 -   seed=123: single=0.480, multi=0.463, sage=0.473, tmp=0.501
+2026-03-04 08:41:24.872 | INFO     | __main__:main:1674 -   seed=456: single=0.510, multi=0.526, sage=0.471, tmp=0.477
+2026-03-04 08:41:25.184 | INFO     | __main__:main:1684 -   Elapsed: 386s
+2026-03-04 08:41:25.186 | INFO     | __main__:main:1596 - [8/20] Training on q0.4_seed0 (q=0.402)
+2026-03-04 08:41:28.170 | INFO     | __main__:main:1674 -   seed=42: single=0.424, multi=0.527, sage=0.488, tmp=0.532
+2026-03-04 08:41:37.265 | INFO     | __main__:main:1674 -   seed=123: single=0.481, multi=0.500, sage=0.603, tmp=0.582
+2026-03-04 08:41:44.434 | INFO     | __main__:main:1674 -   seed=456: single=0.436, multi=0.529, sage=0.547, tmp=0.483
+2026-03-04 08:41:44.736 | INFO     | __main__:main:1684 -   Elapsed: 405s
+2026-03-04 08:41:44.738 | INFO     | __main__:main:1596 - [9/20] Training on q0.5_seed2 (q=0.500)
+2026-03-04 08:41:56.903 | INFO     | __main__:main:1674 -   seed=42: single=0.486, multi=0.514, sage=0.612, tmp=0.592
+2026-03-04 08:42:04.468 | INFO     | __main__:main:1674 -   seed=123: single=0.506, multi=0.503, sage=0.619, tmp=0.479
+2026-03-04 08:42:23.568 | INFO     | __main__:main:1674 -   seed=456: single=0.585, multi=0.592, sage=0.589, tmp=0.656
+2026-03-04 08:42:23.857 | INFO     | __main__:main:1684 -   Elapsed: 444s
+2026-03-04 08:42:23.859 | INFO     | __main__:main:1596 - [10/20] Training on q0.5_seed3 (q=0.500)
+2026-03-04 08:42:27.169 | INFO     | __main__:main:1674 -   seed=42: single=0.476, multi=0.492, sage=0.489, tmp=0.487
+2026-03-04 08:42:36.438 | INFO     | __main__:main:1674 -   seed=123: single=0.607, multi=0.581, sage=0.590, tmp=0.539
+2026-03-04 08:42:40.225 | INFO     | __main__:main:1674 -   seed=456: single=0.548, multi=0.499, sage=0.512, tmp=0.523
+2026-03-04 08:42:40.537 | INFO     | __main__:main:1684 -   Elapsed: 461s
+2026-03-04 08:42:40.540 | INFO     | __main__:main:1596 - [11/20] Training on sg_0_gap0.5 (q=0.337)
+2026-03-04 08:42:45.984 | INFO     | __main__:main:1674 -   seed=42: single=0.572, multi=0.549, sage=0.553, tmp=0.508
+2026-03-04 08:42:49.067 | INFO     | __main__:main:1674 -   seed=123: single=0.481, multi=0.491, sage=0.534, tmp=0.519
+2026-03-04 08:43:00.371 | INFO     | __main__:main:1674 -   seed=456: single=0.503, multi=0.528, sage=0.533, tmp=0.450
+2026-03-04 08:43:00.680 | INFO     | __main__:main:1684 -   Elapsed: 481s
+2026-03-04 08:43:00.682 | INFO     | __main__:main:1596 - [12/20] Training on sg_1_gap0.8 (q=0.302)
+2026-03-04 08:43:08.415 | INFO     | __main__:main:1674 -   seed=42: single=0.527, multi=0.491, sage=0.575, tmp=0.572
+2026-03-04 08:43:13.585 | INFO     | __main__:main:1674 -   seed=123: single=0.516, multi=0.553, sage=0.559, tmp=0.550
+2026-03-04 08:43:19.865 | INFO     | __main__:main:1674 -   seed=456: single=0.508, multi=0.507, sage=0.572, tmp=0.532
+2026-03-04 08:43:20.173 | INFO     | __main__:main:1684 -   Elapsed: 501s
+2026-03-04 08:43:20.176 | INFO     | __main__:main:1596 - [13/20] Training on sg_2_gap1.1 (q=0.302)
+2026-03-04 08:43:33.034 | INFO     | __main__:main:1674 -   seed=42: single=0.526, multi=0.517, sage=0.540, tmp=0.527
+2026-03-04 08:43:36.573 | INFO     | __main__:main:1674 -   seed=123: single=0.451, multi=0.503, sage=0.488, tmp=0.466
+2026-03-04 08:43:41.219 | INFO     | __main__:main:1674 -   seed=456: single=0.436, multi=0.492, sage=0.505, tmp=0.522
+2026-03-04 08:43:41.529 | INFO     | __main__:main:1684 -   Elapsed: 522s
+2026-03-04 08:43:41.532 | INFO     | __main__:main:1596 - [14/20] Training on sg_3_gap1.3 (q=0.302)
+2026-03-04 08:43:47.230 | INFO     | __main__:main:1674 -   seed=42: single=0.493, multi=0.491, sage=0.632, tmp=0.505
+2026-03-04 08:43:56.497 | INFO     | __main__:main:1674 -   seed=123: single=0.493, multi=0.486, sage=0.634, tmp=0.555
+2026-03-04 08:44:04.119 | INFO     | __main__:main:1674 -   seed=456: single=0.472, multi=0.463, sage=0.604, tmp=0.508
+2026-03-04 08:44:04.422 | INFO     | __main__:main:1684 -   Elapsed: 545s
+2026-03-04 08:44:04.425 | INFO     | __main__:main:1596 - [15/20] Training on sg_4_gap1.6 (q=0.302)
+2026-03-04 08:44:09.606 | INFO     | __main__:main:1674 -   seed=42: single=0.478, multi=0.523, sage=0.591, tmp=0.563
+2026-03-04 08:44:19.431 | INFO     | __main__:main:1674 -   seed=123: single=0.556, multi=0.533, sage=0.521, tmp=0.558
+2026-03-04 08:44:23.139 | INFO     | __main__:main:1674 -   seed=456: single=0.533, multi=0.531, sage=0.557, tmp=0.541
+2026-03-04 08:44:23.444 | INFO     | __main__:main:1684 -   Elapsed: 564s
+2026-03-04 08:44:23.448 | INFO     | __main__:main:1596 - [16/20] Training on sg_5_gap1.9 (q=0.302)
+2026-03-04 08:44:31.004 | INFO     | __main__:main:1674 -   seed=42: single=0.458, multi=0.494, sage=0.576, tmp=0.544
+2026-03-04 08:44:43.847 | INFO     | __main__:main:1674 -   seed=123: single=0.450, multi=0.398, sage=0.485, tmp=0.490
+2026-03-04 08:44:52.262 | INFO     | __main__:main:1674 -   seed=456: single=0.524, multi=0.531, sage=0.554, tmp=0.525
+2026-03-04 08:44:52.567 | INFO     | __main__:main:1684 -   Elapsed: 593s
+2026-03-04 08:44:52.569 | INFO     | __main__:main:1596 - [17/20] Training on sg_6_gap2.2 (q=0.302)
+2026-03-04 08:44:57.857 | INFO     | __main__:main:1674 -   seed=42: single=0.528, multi=0.488, sage=0.513, tmp=0.507
+2026-03-04 08:45:04.314 | INFO     | __main__:main:1674 -   seed=123: single=0.469, multi=0.526, sage=0.544, tmp=0.557
+2026-03-04 08:45:09.703 | INFO     | __main__:main:1674 -   seed=456: single=0.543, multi=0.593, sage=0.682, tmp=0.569
+2026-03-04 08:45:10.019 | INFO     | __main__:main:1684 -   Elapsed: 611s
+2026-03-04 08:45:10.022 | INFO     | __main__:main:1596 - [18/20] Training on sg_7_gap2.4 (q=0.302)
+2026-03-04 08:45:18.395 | INFO     | __main__:main:1674 -   seed=42: single=0.475, multi=0.482, sage=0.513, tmp=0.496
+2026-03-04 08:45:24.011 | INFO     | __main__:main:1674 -   seed=123: single=0.469, multi=0.476, sage=0.595, tmp=0.520
+2026-03-04 08:45:33.500 | INFO     | __main__:main:1674 -   seed=456: single=0.539, multi=0.518, sage=0.542, tmp=0.523
+2026-03-04 08:45:33.841 | INFO     | __main__:main:1684 -   Elapsed: 634s
+2026-03-04 08:45:33.843 | INFO     | __main__:main:1596 - [19/20] Training on sg_8_gap2.7 (q=0.296)
+2026-03-04 08:45:37.975 | INFO     | __main__:main:1674 -   seed=42: single=0.474, multi=0.490, sage=0.460, tmp=0.456
+2026-03-04 08:45:44.395 | INFO     | __main__:main:1674 -   seed=123: single=0.452, multi=0.462, sage=0.497, tmp=0.476
+2026-03-04 08:45:48.428 | INFO     | __main__:main:1674 -   seed=456: single=0.527, multi=0.442, sage=0.502, tmp=0.533
+2026-03-04 08:45:48.742 | INFO     | __main__:main:1684 -   Elapsed: 649s
+2026-03-04 08:45:48.744 | INFO     | __main__:main:1596 - [20/20] Training on sg_9_gap3.0 (q=0.282)
+2026-03-04 08:45:59.186 | INFO     | __main__:main:1674 -   seed=42: single=0.428, multi=0.414, sage=0.659, tmp=0.593
+2026-03-04 08:46:09.449 | INFO     | __main__:main:1674 -   seed=123: single=0.517, multi=0.515, sage=0.654, tmp=0.596
+2026-03-04 08:46:17.779 | INFO     | __main__:main:1674 -   seed=456: single=0.506, multi=0.450, sage=0.633, tmp=0.612
+2026-03-04 08:46:18.097 | INFO     | __main__:main:1684 -   Elapsed: 679s
+2026-03-04 08:46:18.098 | INFO     | __main__:main:1692 - ============================================================
+2026-03-04 08:46:18.108 | INFO     | __main__:main:1693 - STEP 7: Analysis
+2026-03-04 08:46:18.110 | INFO     | __main__:main:1694 - ============================================================
+2026-03-04 08:46:18.114 | INFO     | __main__:main:1730 - 7a: GNN AUROC vs q (q-controlled)
+2026-03-04 08:46:18.116 | INFO     | __main__:main:1735 -   Pearson r=0.145 (p=0.6904)
+2026-03-04 08:46:18.118 | INFO     | __main__:main:1736 -   Spearman r=0.037 (p=0.9198)
+2026-03-04 08:46:18.120 | INFO     | __main__:main:1739 - 7b: GNN AUROC vs spectral gap (spectral-controlled)
+2026-03-04 08:46:18.122 | INFO     | __main__:main:1745 -   Pearson r=0.238 (p=0.5087)
+2026-03-04 08:46:18.124 | INFO     | __main__:main:1750 - 7c: GNN vs MultiTableMLP gap
+2026-03-04 08:46:18.126 | INFO     | __main__:main:1755 -   Mean GNN AUROC: 0.5433
+2026-03-04 08:46:18.128 | INFO     | __main__:main:1756 -   Mean MultiMLP AUROC: 0.5036
+2026-03-04 08:46:18.131 | INFO     | __main__:main:1757 -   Mean gap: 0.0397 ± 0.0405
+2026-03-04 08:46:18.133 | INFO     | __main__:main:1760 - 7d: Multiple regression analysis
+2026-03-04 08:46:18.313 | INFO     | __main__:main:1768 -   Full R²: 0.2336
+2026-03-04 08:46:18.315 | INFO     | __main__:main:1770 -     q_only: R²=0.0033
+2026-03-04 08:46:18.317 | INFO     | __main__:main:1770 -     spectral_gap_only: R²=0.0269
+2026-03-04 08:46:18.319 | INFO     | __main__:main:1770 -     q+spectral: R²=0.0319
+2026-03-04 08:46:18.321 | INFO     | __main__:main:1770 -     topology_only: R²=0.1850
+2026-03-04 08:46:18.323 | INFO     | __main__:main:1770 -     all: R²=0.2336
+2026-03-04 08:46:18.325 | INFO     | __main__:main:1773 - 7e: Fisher ratio analysis
+2026-03-04 08:46:18.328 | INFO     | __main__:main:1778 -   Fisher vs q: r=0.042
+2026-03-04 08:46:18.330 | INFO     | __main__:main:1781 - 7f: Hypothesis tests
+2026-03-04 08:46:18.334 | INFO     | __main__:main:1810 -   H1_q_vs_gnn_auroc: NOT SUPPORTED
+2026-03-04 08:46:18.336 | INFO     | __main__:main:1810 -   H2_spectral_gap_causal: WEAK
+2026-03-04 08:46:18.338 | INFO     | __main__:main:1810 -   H3_gnn_structural_advantage: SUPPORTED
+2026-03-04 08:46:18.341 | INFO     | __main__:main:1810 -   H4_schema_metrics_predictive: N/A
+2026-03-04 08:46:18.343 | INFO     | __main__:main:1820 - ============================================================
+2026-03-04 08:46:18.345 | INFO     | __main__:main:1821 - STEP 8: Writing output
+2026-03-04 08:46:18.347 | INFO     | __main__:main:1822 - ============================================================
+2026-03-04 08:46:18.378 | INFO     | __main__:main:1925 - Output written to /workspace/runs/run__20260304_021914/3_invention_loop/iter_3/gen_art/exp_id1_it3__opus/method_out.json (0.1 MB)
+2026-03-04 08:46:18.380 | INFO     | __main__:main:1928 - Total elapsed: 679s (11.3 min)
+2026-03-04 08:46:18.382 | INFO     | __main__:main:1929 - DONE

@@ -1,0 +1,52 @@
+2026-03-04 03:13:22.223 | INFO     | __main__:<module>:64 - Hardware: 4 CPUs, 32.0 GB RAM
+2026-03-04 03:13:22.228 | INFO     | __main__:main:83 - Loading existing dataset from /workspace/runs/run__20260304_021914/3_invention_loop/iter_1/gen_art/data_id3_it1__opus/data_out.json
+2026-03-04 03:13:22.359 | INFO     | __main__:main:85 - Loaded 18 examples from dataset 'synthetic_relational_trophic_coherence'
+2026-03-04 03:13:22.361 | INFO     | __main__:main:113 - Standardizing 18 examples from 'synthetic_relational_trophic_coherence'
+2026-03-04 03:13:22.391 | DEBUG    | __main__:main:167 -   Example 0: fold=q_0.00_seed_1, q=0.0, seed=1
+2026-03-04 03:13:22.423 | DEBUG    | __main__:main:167 -   Example 1: fold=q_0.00_seed_2, q=0.0, seed=2
+2026-03-04 03:13:22.456 | DEBUG    | __main__:main:167 -   Example 2: fold=q_0.00_seed_3, q=0.0, seed=3
+2026-03-04 03:13:22.486 | DEBUG    | __main__:main:167 -   Example 3: fold=q_2.02_seed_101, q=2.0199, seed=101
+2026-03-04 03:13:22.516 | DEBUG    | __main__:main:167 -   Example 4: fold=q_2.02_seed_102, q=2.0199, seed=102
+2026-03-04 03:13:22.546 | DEBUG    | __main__:main:167 -   Example 5: fold=q_2.02_seed_103, q=2.0199, seed=103
+2026-03-04 03:13:22.576 | DEBUG    | __main__:main:167 -   Example 6: fold=q_4.04_seed_201, q=4.0398, seed=201
+2026-03-04 03:13:22.606 | DEBUG    | __main__:main:167 -   Example 7: fold=q_4.04_seed_202, q=4.0398, seed=202
+2026-03-04 03:13:22.637 | DEBUG    | __main__:main:167 -   Example 8: fold=q_4.04_seed_203, q=4.0398, seed=203
+2026-03-04 03:13:22.666 | DEBUG    | __main__:main:167 -   Example 9: fold=q_6.06_seed_301, q=6.0597, seed=301
+2026-03-04 03:13:22.696 | DEBUG    | __main__:main:167 -   Example 10: fold=q_6.06_seed_302, q=6.0597, seed=302
+2026-03-04 03:13:22.724 | DEBUG    | __main__:main:167 -   Example 11: fold=q_6.06_seed_303, q=6.0597, seed=303
+2026-03-04 03:13:22.753 | DEBUG    | __main__:main:167 -   Example 12: fold=q_8.08_seed_401, q=8.0796, seed=401
+2026-03-04 03:13:22.782 | DEBUG    | __main__:main:167 -   Example 13: fold=q_8.08_seed_402, q=8.0796, seed=402
+2026-03-04 03:13:22.811 | DEBUG    | __main__:main:167 -   Example 14: fold=q_8.08_seed_403, q=8.0796, seed=403
+2026-03-04 03:13:22.839 | DEBUG    | __main__:main:167 -   Example 15: fold=q_10.10_seed_501, q=10.0995, seed=501
+2026-03-04 03:13:22.868 | DEBUG    | __main__:main:167 -   Example 16: fold=q_10.10_seed_502, q=10.0995, seed=502
+2026-03-04 03:13:22.896 | DEBUG    | __main__:main:167 -   Example 17: fold=q_10.10_seed_503, q=10.0995, seed=503
+2026-03-04 03:13:22.897 | INFO     | __main__:main:170 - Standardized 18/18 examples
+2026-03-04 03:13:23.125 | INFO     | __main__:main:203 - Saved /workspace/runs/run__20260304_021914/3_invention_loop/iter_1/gen_art/data_id3_it1__opus/full_data_out.json (65.3 MB, 18 examples)
+2026-03-04 03:13:23.348 | INFO     | __main__:main:221 - ✓ Verification passed
+2026-03-04 03:13:23.349 | INFO     | __main__:main:222 - Total time: 1.1s
+2026-03-04 03:15:39.846 | INFO     | __main__:<module>:64 - Hardware: 4 CPUs, 32.0 GB RAM
+2026-03-04 03:15:39.856 | INFO     | __main__:main:83 - Loading existing dataset from /workspace/runs/run__20260304_021914/3_invention_loop/iter_1/gen_art/data_id3_it1__opus/data_out.json
+2026-03-04 03:15:39.990 | INFO     | __main__:main:85 - Loaded 18 examples from dataset 'synthetic_relational_trophic_coherence'
+2026-03-04 03:15:39.991 | INFO     | __main__:main:113 - Standardizing 18 examples from 'synthetic_relational_trophic_coherence'
+2026-03-04 03:15:40.022 | DEBUG    | __main__:main:167 -   Example 0: fold=q_0.00_seed_1, q=0.0, seed=1
+2026-03-04 03:15:40.063 | DEBUG    | __main__:main:167 -   Example 1: fold=q_0.00_seed_2, q=0.0, seed=2
+2026-03-04 03:15:40.097 | DEBUG    | __main__:main:167 -   Example 2: fold=q_0.00_seed_3, q=0.0, seed=3
+2026-03-04 03:15:40.127 | DEBUG    | __main__:main:167 -   Example 3: fold=q_2.02_seed_101, q=2.0199, seed=101
+2026-03-04 03:15:40.156 | DEBUG    | __main__:main:167 -   Example 4: fold=q_2.02_seed_102, q=2.0199, seed=102
+2026-03-04 03:15:40.185 | DEBUG    | __main__:main:167 -   Example 5: fold=q_2.02_seed_103, q=2.0199, seed=103
+2026-03-04 03:15:40.217 | DEBUG    | __main__:main:167 -   Example 6: fold=q_4.04_seed_201, q=4.0398, seed=201
+2026-03-04 03:15:40.246 | DEBUG    | __main__:main:167 -   Example 7: fold=q_4.04_seed_202, q=4.0398, seed=202
+2026-03-04 03:15:40.275 | DEBUG    | __main__:main:167 -   Example 8: fold=q_4.04_seed_203, q=4.0398, seed=203
+2026-03-04 03:15:40.304 | DEBUG    | __main__:main:167 -   Example 9: fold=q_6.06_seed_301, q=6.0597, seed=301
+2026-03-04 03:15:40.337 | DEBUG    | __main__:main:167 -   Example 10: fold=q_6.06_seed_302, q=6.0597, seed=302
+2026-03-04 03:15:40.366 | DEBUG    | __main__:main:167 -   Example 11: fold=q_6.06_seed_303, q=6.0597, seed=303
+2026-03-04 03:15:40.396 | DEBUG    | __main__:main:167 -   Example 12: fold=q_8.08_seed_401, q=8.0796, seed=401
+2026-03-04 03:15:40.426 | DEBUG    | __main__:main:167 -   Example 13: fold=q_8.08_seed_402, q=8.0796, seed=402
+2026-03-04 03:15:40.454 | DEBUG    | __main__:main:167 -   Example 14: fold=q_8.08_seed_403, q=8.0796, seed=403
+2026-03-04 03:15:40.485 | DEBUG    | __main__:main:167 -   Example 15: fold=q_10.10_seed_501, q=10.0995, seed=501
+2026-03-04 03:15:40.514 | DEBUG    | __main__:main:167 -   Example 16: fold=q_10.10_seed_502, q=10.0995, seed=502
+2026-03-04 03:15:40.544 | DEBUG    | __main__:main:167 -   Example 17: fold=q_10.10_seed_503, q=10.0995, seed=503
+2026-03-04 03:15:40.550 | INFO     | __main__:main:170 - Standardized 18/18 examples
+2026-03-04 03:15:40.997 | INFO     | __main__:main:203 - Saved /workspace/runs/run__20260304_021914/3_invention_loop/iter_1/gen_art/data_id3_it1__opus/full_data_out.json (65.3 MB, 18 examples)
+2026-03-04 03:15:41.165 | INFO     | __main__:main:221 - ✓ Verification passed
+2026-03-04 03:15:41.166 | INFO     | __main__:main:222 - Total time: 1.3s

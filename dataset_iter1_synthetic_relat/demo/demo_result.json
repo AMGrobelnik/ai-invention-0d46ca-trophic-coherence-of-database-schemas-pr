@@ -1,0 +1,13 @@
+{
+  "id": "data_id3_it1__opus",
+  "type": "code",
+  "title": "Synthetic Relational Databases with Controlled Trophic Coherence",
+  "summary": "Demo notebook for synthetic multi-table relational databases with controlled trophic coherence. Demonstrates data standardization pipeline: loading 5 curated examples, validating JSON input/output, standardizing to exp_sel_data_out schema, enriching metadata (num_tables, num_edges, computed_q), and visualizing prediction accuracy metrics. Shows ~23.5% accuracy gap between single-table (~55%) and cross-table (~78%) predictions when using FK joins. Optimized for speed (0.36s runtime) with GitHub URL + local fallback pattern for Colab compatibility.",
+  "original_path": "/workspace/runs/run__20260304_021914/3_invention_loop/iter_1/gen_art/data_id3_it1__opus",
+  "demo_path": "/workspace/runs/run__20260304_130505/4_gen_paper_repo/data_id3_it1__opus",
+  "out_expected_files": {
+    "notebook": "code_demo.ipynb",
+    "mini_data_file": "mini_demo_data.json"
+  },
+  "notebook_path": "/workspace/runs/run__20260304_130505/4_gen_paper_repo/data_id3_it1__opus/data_code_demo.ipynb"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "exp_id1_it2__opus",
+  "type": "code",
+  "title": "GNN Learnability vs Trophic Coherence: HeteroSAGE, TMP, and Baselines on Synthetic Relational Databases",
+  "summary": "Converted GNN learnability experiment Python script into a Jupyter demo notebook with minimal code changes. Includes 19 cells (7 markdown sections, 12 code cells) implementing all 4 models (SingleTableMLP, MultiTableMLP, HeteroSAGE, TMP) with heterograph construction, training loops, and visualization. Configuration scaled to ~250s runtime (within 300s budget): 100 epochs, 3 databases, 3 model seeds. Uses GitHub URL with local fallback pattern for Colab compatibility.",
+  "original_path": "/workspace/runs/run__20260304_021914/3_invention_loop/iter_2/gen_art/exp_id1_it2__opus",
+  "demo_path": "/workspace/runs/run__20260304_130505/4_gen_paper_repo/exp_id1_it2__opus",
+  "out_expected_files": {
+    "notebook": "code_demo.ipynb",
+    "mini_data_file": "mini_demo_data.json"
+  },
+  "notebook_path": "/workspace/runs/run__20260304_130505/4_gen_paper_repo/exp_id1_it2__opus/method_code_demo.ipynb"
+}

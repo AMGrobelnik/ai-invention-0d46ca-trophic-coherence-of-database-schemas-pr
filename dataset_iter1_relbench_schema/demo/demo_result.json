@@ -1,0 +1,13 @@
+{
+  "id": "data_id2_it1__opus",
+  "type": "code",
+  "title": "RelBench Schema Graphs: Trophic Coherence & Structural Metrics Dataset",
+  "summary": "Jupyter notebook demonstrating analysis of schema graph trophic coherence metrics from 3 RelBench databases (e-commerce, enterprise-erp, social-qa domains). The notebook loads pre-computed metrics including trophic incoherence parameter q, structural properties (density, cycles, table counts), and GNN vs. LightGBM ML task performance data. Includes 4-panel matplotlib visualization showing trophic incoherence by domain, density-q relationships, schema complexity, and GNN performance improvements. Configurable NUM_DATABASES_TO_ANALYZE parameter (1-3) for easy scaling. Uses GitHub URL with local fallback for data loading, compatible with both Colab and local Jupyter environments. Execution time: <0.15s for all examples.",
+  "original_path": "/workspace/runs/run__20260304_021914/3_invention_loop/iter_1/gen_art/data_id2_it1__opus",
+  "demo_path": "/workspace/runs/run__20260304_130505/4_gen_paper_repo/data_id2_it1__opus",
+  "out_expected_files": {
+    "notebook": "code_demo.ipynb",
+    "mini_data_file": "mini_demo_data.json"
+  },
+  "notebook_path": "/workspace/runs/run__20260304_130505/4_gen_paper_repo/data_id2_it1__opus/data_code_demo.ipynb"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "exp_id2_it2__opus",
+  "type": "code",
+  "title": "Trophic Incoherence q vs. GNN Advantage: Multi-Metric Correlation & Regression Analysis",
+  "summary": "Created an interactive Jupyter notebook demonstrating comprehensive statistical analysis of trophic incoherence q as a predictor of GNN-vs-baseline performance gaps. The notebook loads a curated 5-database subset (18 KB mini_demo_data.json) from GitHub with local fallback, executes full correlation analysis with 1000 bootstrap iterations, computes metric comparisons, and generates a 4-panel visualization. Execution time: 11.25 seconds (well within 5-minute limit). Original artifact: 1337-line Python script analyzing 10 RelBench databases (53 tasks). Key finding: hypothesis NOT supported (\u03c1=-0.187, p=0.604 at original scale; \u03c1=-0.671 at demo scale).",
+  "original_path": "/workspace/runs/run__20260304_021914/3_invention_loop/iter_2/gen_art/exp_id2_it2__opus",
+  "demo_path": "/workspace/runs/run__20260304_130505/4_gen_paper_repo/exp_id2_it2__opus",
+  "out_expected_files": {
+    "notebook": "code_demo.ipynb",
+    "mini_data_file": "mini_demo_data.json"
+  },
+  "notebook_path": "/workspace/runs/run__20260304_130505/4_gen_paper_repo/exp_id2_it2__opus/method_code_demo.ipynb"
+}

@@ -1,0 +1,238 @@
+2026-03-04 03:47:15.573 | INFO     | __main__:<module>:79 - Hardware: 11 CPUs, 62.0 GB RAM, budget 8.6 GB
+2026-03-04 03:47:15.577 | INFO     | __main__:main:1257 - ======================================================================
+2026-03-04 03:47:15.578 | INFO     | __main__:main:1258 - Starting Trophic Incoherence vs GNN Advantage Analysis
+2026-03-04 03:47:15.580 | INFO     | __main__:main:1259 - ======================================================================
+2026-03-04 03:47:15.582 | INFO     | __main__:load_data:95 - Loading data from full_data_out.json
+2026-03-04 03:47:15.593 | INFO     | __main__:load_data:104 - Loaded 10 databases: ['rel-amazon', 'rel-hm', 'rel-salt', 'rel-event', 'rel-arxiv', 'rel-stack', 'rel-avito', 'rel-f1', 'rel-ratebeer', 'rel-trial']
+2026-03-04 03:47:15.595 | INFO     | __main__:load_data:106 - Total tasks across all databases: 53
+2026-03-04 03:47:15.597 | INFO     | __main__:compute_extended_metrics:171 - Computing extended metrics for all databases
+2026-03-04 03:47:15.599 | INFO     | __main__:compute_extended_metrics:177 - Processing rel-amazon: 3 tables, 2 edges
+2026-03-04 03:47:15.670 | INFO     | __main__:compute_extended_metrics:288 -   q=0.0000, F0=0.0000, artic_pts=1, bridges=2, avg_path_mult=1.00, spectral_gap=0.000, diameter=2
+2026-03-04 03:47:15.672 | INFO     | __main__:compute_extended_metrics:177 - Processing rel-hm: 3 tables, 2 edges
+2026-03-04 03:47:15.675 | INFO     | __main__:compute_extended_metrics:288 -   q=0.0000, F0=0.0000, artic_pts=1, bridges=2, avg_path_mult=1.00, spectral_gap=0.000, diameter=2
+2026-03-04 03:47:15.677 | INFO     | __main__:compute_extended_metrics:177 - Processing rel-salt: 4 tables, 3 edges
+2026-03-04 03:47:15.680 | INFO     | __main__:compute_extended_metrics:288 -   q=0.0000, F0=0.0000, artic_pts=2, bridges=3, avg_path_mult=1.00, spectral_gap=0.000, diameter=3
+2026-03-04 03:47:15.682 | INFO     | __main__:compute_extended_metrics:177 - Processing rel-event: 5 tables, 6 edges
+2026-03-04 03:47:15.686 | INFO     | __main__:compute_extended_metrics:288 -   q=0.3536, F0=0.0833, artic_pts=1, bridges=1, avg_path_mult=1.67, spectral_gap=0.000, diameter=2
+2026-03-04 03:47:15.687 | INFO     | __main__:compute_extended_metrics:177 - Processing rel-arxiv: 6 tables, 5 edges
+2026-03-04 03:47:15.692 | INFO     | __main__:compute_extended_metrics:288 -   q=0.0000, F0=0.0000, artic_pts=3, bridges=5, avg_path_mult=1.00, spectral_gap=0.000, diameter=4
+2026-03-04 03:47:15.693 | INFO     | __main__:compute_extended_metrics:177 - Processing rel-stack: 7 tables, 10 edges
+2026-03-04 03:47:15.698 | INFO     | __main__:compute_extended_metrics:288 -   q=0.2981, F0=0.1600, artic_pts=2, bridges=2, avg_path_mult=1.60, spectral_gap=1.000, diameter=3
+2026-03-04 03:47:15.700 | INFO     | __main__:compute_extended_metrics:177 - Processing rel-avito: 8 tables, 11 edges
+2026-03-04 03:47:15.713 | INFO     | __main__:compute_extended_metrics:288 -   q=0.2462, F0=0.0341, artic_pts=0, bridges=0, avg_path_mult=1.22, spectral_gap=0.000, diameter=2
+2026-03-04 03:47:15.715 | INFO     | __main__:compute_extended_metrics:177 - Processing rel-f1: 9 tables, 13 edges
+2026-03-04 03:47:15.720 | INFO     | __main__:compute_extended_metrics:288 -   q=0.0000, F0=0.0000, artic_pts=1, bridges=1, avg_path_mult=1.00, spectral_gap=0.000, diameter=3
+2026-03-04 03:47:15.721 | INFO     | __main__:compute_extended_metrics:177 - Processing rel-ratebeer: 13 tables, 21 edges
+2026-03-04 03:47:15.729 | INFO     | __main__:compute_extended_metrics:288 -   q=0.4683, F0=0.1147, artic_pts=1, bridges=2, avg_path_mult=1.93, spectral_gap=0.000, diameter=4
+2026-03-04 03:47:15.731 | INFO     | __main__:compute_extended_metrics:177 - Processing rel-trial: 15 tables, 15 edges
+2026-03-04 03:47:15.738 | INFO     | __main__:compute_extended_metrics:288 -   q=0.2449, F0=0.0222, artic_pts=5, bridges=12, avg_path_mult=1.08, spectral_gap=0.000, diameter=4
+2026-03-04 03:47:15.751 | INFO     | __main__:compute_extended_metrics:295 - Computed metrics for 10 databases
+2026-03-04 03:47:15.752 | INFO     | __main__:extract_tasks:305 - Extracting task-level data
+2026-03-04 03:47:15.785 | INFO     | __main__:extract_tasks:328 - Extracted 53 tasks from 10 databases
+2026-03-04 03:47:15.790 | INFO     | __main__:extract_tasks:329 - Task types: {'entity_classification': np.int64(13), 'entity_regression': np.int64(11), 'autocomplete_multiclass': np.int64(9), 'autocomplete_regression': np.int64(7), 'autocomplete_binary': np.int64(7), 'recommendation': np.int64(5), 'entity_multiclass': np.int64(1)}
+2026-03-04 03:47:15.797 | INFO     | __main__:normalize_gaps:341 - Normalizing GNN advantage gaps
+2026-03-04 03:47:15.824 | INFO     | __main__:normalize_gaps:374 - Normalization complete
+2026-03-04 03:47:15.825 | INFO     | __main__:aggregate_by_database:380 - Aggregating metrics by database
+2026-03-04 03:47:15.874 | INFO     | __main__:aggregate_by_database:414 - Database-level aggregation: 10 databases
+2026-03-04 03:47:15.876 | INFO     | __main__:aggregate_by_database:416 -   rel-amazon: q=0.000, avg_raw_gap=7.755, win_rate=1.00, entity_tasks=4.0
+2026-03-04 03:47:15.878 | INFO     | __main__:aggregate_by_database:416 -   rel-hm: q=0.000, avg_raw_gap=0.564, win_rate=1.00, entity_tasks=1.0
+2026-03-04 03:47:15.880 | INFO     | __main__:aggregate_by_database:416 -   rel-salt: q=0.000, avg_raw_gap=35.992, win_rate=1.00, entity_tasks=nan
+2026-03-04 03:47:15.882 | INFO     | __main__:aggregate_by_database:416 -   rel-event: q=0.354, avg_raw_gap=2.744, win_rate=0.83, entity_tasks=3.0
+2026-03-04 03:47:15.884 | INFO     | __main__:aggregate_by_database:416 -   rel-arxiv: q=0.000, avg_raw_gap=21.215, win_rate=1.00, entity_tasks=4.0
+2026-03-04 03:47:15.885 | INFO     | __main__:aggregate_by_database:416 -   rel-stack: q=0.298, avg_raw_gap=33.276, win_rate=1.00, entity_tasks=3.0
+2026-03-04 03:47:15.887 | INFO     | __main__:aggregate_by_database:416 -   rel-avito: q=0.246, avg_raw_gap=9.679, win_rate=1.00, entity_tasks=1.0
+2026-03-04 03:47:15.889 | INFO     | __main__:aggregate_by_database:416 -   rel-f1: q=0.000, avg_raw_gap=4.643, win_rate=0.83, entity_tasks=4.0
+2026-03-04 03:47:15.891 | INFO     | __main__:aggregate_by_database:416 -   rel-ratebeer: q=0.468, avg_raw_gap=2.862, win_rate=1.00, entity_tasks=7.0
+2026-03-04 03:47:15.893 | INFO     | __main__:aggregate_by_database:416 -   rel-trial: q=0.245, avg_raw_gap=14.990, win_rate=0.43, entity_tasks=3.0
+2026-03-04 03:47:15.894 | INFO     | __main__:database_level_correlations:479 - Computing database-level Spearman correlations (N=10)
+2026-03-04 03:47:22.694 | INFO     | __main__:database_level_correlations:491 -   ** max_in_degree vs win_rate: rho=-0.689, p=0.0276 (SIGNIFICANT)
+2026-03-04 03:47:24.073 | INFO     | __main__:database_level_correlations:493 -   *  hub_in_degree_ratio vs win_rate: rho=-0.631, p=0.0503 (marginal)
+2026-03-04 03:47:24.414 | INFO     | __main__:database_level_correlations:493 -   *  num_articulation_points vs avg_raw_gap: rho=0.623, p=0.0544 (marginal)
+2026-03-04 03:47:37.750 | INFO     | __main__:database_level_correlations:491 -   ** log_total_rows vs win_rate: rho=0.719, p=0.0191 (SIGNIFICANT)
+2026-03-04 03:47:38.772 | INFO     | __main__:database_level_correlations:493 -   *  total_columns vs avg_z_gap: rho=-0.564, p=0.0897 (marginal)
+2026-03-04 03:47:39.102 | INFO     | __main__:database_level_correlations:493 -   *  total_columns vs win_rate: rho=-0.584, p=0.0761 (marginal)
+2026-03-04 03:47:39.110 | INFO     | __main__:task_level_correlations:500 - Computing task-level Spearman correlations (N=53)
+2026-03-04 03:48:42.391 | INFO     | __main__:task_level_correlations:522 -   ** num_simple_cycles vs z_gap: rho=0.304, p=0.0272 (SIGNIFICANT)
+2026-03-04 03:48:47.943 | INFO     | __main__:task_level_correlations:522 -   ** spectral_gap vs z_gap: rho=0.304, p=0.0272 (SIGNIFICANT)
+2026-03-04 03:48:53.515 | INFO     | __main__:task_level_correlations:522 -   ** spectral_radius vs z_gap: rho=0.304, p=0.0272 (SIGNIFICANT)
+2026-03-04 03:49:22.372 | INFO     | __main__:task_level_correlations:524 -   *  total_columns vs z_gap: rho=-0.251, p=0.0698 (marginal)
+2026-03-04 03:49:22.374 | INFO     | __main__:within_task_type_correlations:560 - Computing within-task-type correlations
+2026-03-04 03:49:22.377 | INFO     | __main__:within_task_type_correlations:571 -   autocomplete_binary (n=7): rho=-0.869, p=0.0110
+2026-03-04 03:49:22.378 | INFO     | __main__:within_task_type_correlations:571 -   autocomplete_multiclass (n=9): rho=0.411, p=0.2721
+2026-03-04 03:49:22.380 | INFO     | __main__:within_task_type_correlations:571 -   autocomplete_regression (n=7): rho=-0.433, p=0.3313
+2026-03-04 03:49:22.382 | INFO     | __main__:within_task_type_correlations:571 -   entity_classification (n=13): rho=-0.123, p=0.6899
+2026-03-04 03:49:22.383 | INFO     | __main__:within_task_type_correlations:566 -   Skipping entity_multiclass (n=1 < 3)
+2026-03-04 03:49:22.385 | INFO     | __main__:within_task_type_correlations:571 -   entity_regression (n=11): rho=0.100, p=0.7691
+2026-03-04 03:49:22.387 | INFO     | __main__:within_task_type_correlations:571 -   recommendation (n=5): rho=-0.866, p=0.0577
+2026-03-04 03:49:22.388 | INFO     | __main__:partial_correlation_analysis:602 - Computing partial correlations
+2026-03-04 03:49:22.394 | INFO     | __main__:partial_correlation_analysis:634 -   F0 vs avg_raw_gap (partial): rho=0.628, p=0.0517
+2026-03-04 03:49:22.398 | INFO     | __main__:partial_correlation_analysis:634 -   F0 vs win_rate (partial): rho=0.618, p=0.0566
+2026-03-04 03:49:22.401 | INFO     | __main__:partial_correlation_analysis:634 -   hub_in_degree_ratio vs avg_potm_gap (partial): rho=-0.668, p=0.0348
+2026-03-04 03:49:22.428 | INFO     | __main__:partial_correlation_analysis:634 -   spectral_gap vs avg_raw_gap (partial): rho=0.861, p=0.0014
+2026-03-04 03:49:22.430 | INFO     | __main__:partial_correlation_analysis:634 -   spectral_gap vs avg_potm_gap (partial): rho=0.724, p=0.0180
+2026-03-04 03:49:22.433 | INFO     | __main__:partial_correlation_analysis:634 -   spectral_gap vs avg_z_gap (partial): rho=0.665, p=0.0358
+2026-03-04 03:49:22.435 | INFO     | __main__:partial_correlation_analysis:634 -   spectral_gap vs win_rate (partial): rho=0.901, p=0.0004
+2026-03-04 03:49:22.440 | INFO     | __main__:partial_correlation_analysis:634 -   diameter vs avg_potm_gap (partial): rho=0.631, p=0.0502
+2026-03-04 03:49:22.443 | INFO     | __main__:partial_correlation_analysis:634 -   diameter vs avg_z_gap (partial): rho=0.618, p=0.0568
+2026-03-04 03:49:22.445 | INFO     | __main__:partial_correlation_analysis:634 -   diameter vs win_rate (partial): rho=0.617, p=0.0575
+2026-03-04 03:49:22.447 | INFO     | __main__:regression_analysis:685 - Running ridge regression with LOOCV (N=10)
+2026-03-04 03:49:22.506 | INFO     | __main__:regression_analysis:715 -   M1_q_only: LOOCV R²=-0.2974, MAE=11.7931, alpha=100.0
+2026-03-04 03:49:22.531 | INFO     | __main__:regression_analysis:715 -   M2_F0_only: LOOCV R²=-0.7654, MAE=12.9676, alpha=100.0
+2026-03-04 03:49:22.556 | INFO     | __main__:regression_analysis:715 -   M3_hub_ratio_only: LOOCV R²=-0.2745, MAE=11.7091, alpha=100.0
+2026-03-04 03:49:22.572 | INFO     | __main__:regression_analysis:715 -   M4_artic_pts_only: LOOCV R²=-0.2554, MAE=11.6445, alpha=10.0
+2026-03-04 03:49:22.589 | INFO     | __main__:regression_analysis:715 -   M5_avg_path_mult_only: LOOCV R²=-0.4063, MAE=12.1015, alpha=100.0
+2026-03-04 03:49:22.605 | INFO     | __main__:regression_analysis:715 -   M6_q_hub: LOOCV R²=-0.2939, MAE=11.8093, alpha=100.0
+2026-03-04 03:49:22.623 | INFO     | __main__:regression_analysis:715 -   M7_q_F0_hub_artic: LOOCV R²=-0.4874, MAE=12.1837, alpha=100.0
+2026-03-04 03:49:22.625 | WARNING  | __main__:regression_analysis:709 -   M8_all_key_metrics: 9 features >= N-1=9, likely overfit
+2026-03-04 03:49:22.645 | INFO     | __main__:regression_analysis:715 -   M8_all_key_metrics: LOOCV R²=-4.4348, MAE=20.7125, alpha=100.0
+2026-03-04 03:49:22.662 | INFO     | __main__:regression_analysis:726 -   M1_q_only_winrate (win_rate): LOOCV R²=-0.2974
+2026-03-04 03:49:22.663 | INFO     | __main__:robustness_checks:737 - Running robustness checks
+2026-03-04 03:49:22.664 | INFO     | __main__:robustness_checks:742 -   6a. Entity-only correlations
+2026-03-04 03:49:25.520 | INFO     | __main__:robustness_checks:758 -   6b. Sensitivity excluding rel-salt / rel-trial
+2026-03-04 03:49:28.164 | INFO     | __main__:robustness_checks:776 -   6c. Schema size sensitivity
+2026-03-04 03:49:28.843 | INFO     | __main__:robustness_checks:784 -   6d. Multi-edge handling
+2026-03-04 03:49:28.844 | INFO     | __main__:robustness_checks:794 -   Power analysis for N=10
+2026-03-04 03:49:28.846 | INFO     | __main__:main:1287 - Generating figures
+2026-03-04 03:49:29.566 | INFO     | __main__:plot_scatter_q_vs_advantage:867 - Saved figure: /workspace/runs/run__20260304_021914/3_invention_loop/iter_2/gen_art/exp_id2_it2__opus/figures/q_vs_avg_gap_all.png
+2026-03-04 03:49:29.908 | INFO     | __main__:plot_scatter_q_vs_advantage:867 - Saved figure: /workspace/runs/run__20260304_021914/3_invention_loop/iter_2/gen_art/exp_id2_it2__opus/figures/q_vs_avg_gap_entity.png
+2026-03-04 03:49:30.216 | INFO     | __main__:plot_f0_vs_advantage:986 - Saved figure: /workspace/runs/run__20260304_021914/3_invention_loop/iter_2/gen_art/exp_id2_it2__opus/figures/f0_vs_advantage.png
+2026-03-04 03:49:30.874 | INFO     | __main__:plot_correlation_heatmap:910 - Saved figure: /workspace/runs/run__20260304_021914/3_invention_loop/iter_2/gen_art/exp_id2_it2__opus/figures/correlation_heatmap.png
+2026-03-04 03:49:31.087 | INFO     | __main__:plot_loocv_bar:938 - Saved figure: /workspace/runs/run__20260304_021914/3_invention_loop/iter_2/gen_art/exp_id2_it2__opus/figures/loocv_r2_comparison.png
+2026-03-04 03:49:31.438 | INFO     | __main__:plot_task_level_scatter:962 - Saved figure: /workspace/runs/run__20260304_021914/3_invention_loop/iter_2/gen_art/exp_id2_it2__opus/figures/task_level_q_vs_zgap.png
+2026-03-04 03:49:31.440 | INFO     | __main__:main:1313 - Compiling method_out.json
+2026-03-04 03:49:31.469 | INFO     | __main__:main:1323 - Saved method_out.json (59.5 KB)
+2026-03-04 03:49:31.470 | INFO     | __main__:main:1326 - ======================================================================
+2026-03-04 03:49:31.472 | INFO     | __main__:main:1327 - KEY RESULTS SUMMARY
+2026-03-04 03:49:31.473 | INFO     | __main__:main:1328 - ======================================================================
+2026-03-04 03:49:31.474 | INFO     | __main__:main:1330 -   • Database-level Spearman correlation between trophic incoherence q and average GNN advantage: ρ = -0.187 (p = 0.6040, N = 10). 95% bootstrap CI: [-0.780, 0.596].
+2026-03-04 03:49:31.476 | INFO     | __main__:main:1330 -   • Best single schema predictor of avg GNN advantage: num_articulation_points (ρ = 0.623, p = 0.0544).
+2026-03-04 03:49:31.477 | INFO     | __main__:main:1330 -   • q vs GNN win rate: ρ = -0.120 (p = 0.7415).
+2026-03-04 03:49:31.479 | INFO     | __main__:main:1330 -   • Task-level correlation (N = 53): q vs z-score gap ρ = -0.179 (p = 0.1991). Clustered bootstrap CI: [-0.450, 0.225].
+2026-03-04 03:49:31.480 | INFO     | __main__:main:1330 -   • Partial Spearman of q vs avg GNN advantage (controlling for num_tables, log_total_rows, num_fk_edges, max_in_degree): partial ρ = 0.392 (p = 0.2630).
+2026-03-04 03:49:31.482 | INFO     | __main__:main:1330 -   • Generalized trophic incoherence F₀ vs avg GNN advantage: ρ = 0.116 (p = 0.7507). F₀ and q are different predictors.
+2026-03-04 03:49:31.483 | INFO     | __main__:main:1330 -   • Ridge regression LOOCV: q alone achieves R² = -0.297, MAE = 11.793.
+2026-03-04 03:49:31.484 | INFO     | __main__:main:1330 -   • Entity-only tasks: q vs entity avg gap ρ = -0.235 (p = 0.5427).
+2026-03-04 03:49:31.486 | INFO     | __main__:main:1330 -   • Statistical power caveat: With N = 10 databases, minimum detectable |ρ| ≈ 0.65 at α = 0.05. Many moderate effects may be undetectable.
+2026-03-04 03:49:31.487 | INFO     | __main__:main:1330 -   • Excluding rel-salt (all-autocomplete database): q vs avg gap ρ = -0.052 (p = 0.8939), vs full ρ = -0.187.
+2026-03-04 03:49:31.488 | INFO     | __main__:main:1331 -   Hypothesis verdict: not_supported
+2026-03-04 03:49:31.490 | INFO     | __main__:main:1332 - ======================================================================
+2026-03-04 03:49:31.491 | INFO     | __main__:main:1333 - Analysis complete!
+2026-03-04 03:50:44.416 | INFO     | __main__:<module>:79 - Hardware: 11 CPUs, 62.0 GB RAM, budget 8.6 GB
+2026-03-04 03:50:44.419 | INFO     | __main__:main:1257 - ======================================================================
+2026-03-04 03:50:44.421 | INFO     | __main__:main:1258 - Starting Trophic Incoherence vs GNN Advantage Analysis
+2026-03-04 03:50:44.422 | INFO     | __main__:main:1259 - ======================================================================
+2026-03-04 03:50:44.424 | INFO     | __main__:load_data:95 - Loading data from full_data_out.json
+2026-03-04 03:50:44.435 | INFO     | __main__:load_data:104 - Loaded 10 databases: ['rel-amazon', 'rel-hm', 'rel-salt', 'rel-event', 'rel-arxiv', 'rel-stack', 'rel-avito', 'rel-f1', 'rel-ratebeer', 'rel-trial']
+2026-03-04 03:50:44.437 | INFO     | __main__:load_data:106 - Total tasks across all databases: 53
+2026-03-04 03:50:44.438 | INFO     | __main__:compute_extended_metrics:171 - Computing extended metrics for all databases
+2026-03-04 03:50:44.439 | INFO     | __main__:compute_extended_metrics:177 - Processing rel-amazon: 3 tables, 2 edges
+2026-03-04 03:50:44.500 | INFO     | __main__:compute_extended_metrics:288 -   q=0.0000, F0=0.0000, artic_pts=1, bridges=2, avg_path_mult=1.00, spectral_gap=0.000, diameter=2
+2026-03-04 03:50:44.509 | INFO     | __main__:compute_extended_metrics:177 - Processing rel-hm: 3 tables, 2 edges
+2026-03-04 03:50:44.512 | INFO     | __main__:compute_extended_metrics:288 -   q=0.0000, F0=0.0000, artic_pts=1, bridges=2, avg_path_mult=1.00, spectral_gap=0.000, diameter=2
+2026-03-04 03:50:44.513 | INFO     | __main__:compute_extended_metrics:177 - Processing rel-salt: 4 tables, 3 edges
+2026-03-04 03:50:44.517 | INFO     | __main__:compute_extended_metrics:288 -   q=0.0000, F0=0.0000, artic_pts=2, bridges=3, avg_path_mult=1.00, spectral_gap=0.000, diameter=3
+2026-03-04 03:50:44.518 | INFO     | __main__:compute_extended_metrics:177 - Processing rel-event: 5 tables, 6 edges
+2026-03-04 03:50:44.521 | INFO     | __main__:compute_extended_metrics:288 -   q=0.3536, F0=0.0833, artic_pts=1, bridges=1, avg_path_mult=1.67, spectral_gap=0.000, diameter=2
+2026-03-04 03:50:44.523 | INFO     | __main__:compute_extended_metrics:177 - Processing rel-arxiv: 6 tables, 5 edges
+2026-03-04 03:50:44.527 | INFO     | __main__:compute_extended_metrics:288 -   q=0.0000, F0=0.0000, artic_pts=3, bridges=5, avg_path_mult=1.00, spectral_gap=0.000, diameter=4
+2026-03-04 03:50:44.528 | INFO     | __main__:compute_extended_metrics:177 - Processing rel-stack: 7 tables, 10 edges
+2026-03-04 03:50:44.532 | INFO     | __main__:compute_extended_metrics:288 -   q=0.2981, F0=0.1600, artic_pts=2, bridges=2, avg_path_mult=1.60, spectral_gap=1.000, diameter=3
+2026-03-04 03:50:44.533 | INFO     | __main__:compute_extended_metrics:177 - Processing rel-avito: 8 tables, 11 edges
+2026-03-04 03:50:44.538 | INFO     | __main__:compute_extended_metrics:288 -   q=0.2462, F0=0.0341, artic_pts=0, bridges=0, avg_path_mult=1.22, spectral_gap=0.000, diameter=2
+2026-03-04 03:50:44.539 | INFO     | __main__:compute_extended_metrics:177 - Processing rel-f1: 9 tables, 13 edges
+2026-03-04 03:50:44.544 | INFO     | __main__:compute_extended_metrics:288 -   q=0.0000, F0=0.0000, artic_pts=1, bridges=1, avg_path_mult=1.00, spectral_gap=0.000, diameter=3
+2026-03-04 03:50:44.546 | INFO     | __main__:compute_extended_metrics:177 - Processing rel-ratebeer: 13 tables, 21 edges
+2026-03-04 03:50:44.553 | INFO     | __main__:compute_extended_metrics:288 -   q=0.4683, F0=0.1147, artic_pts=1, bridges=2, avg_path_mult=1.93, spectral_gap=0.000, diameter=4
+2026-03-04 03:50:44.554 | INFO     | __main__:compute_extended_metrics:177 - Processing rel-trial: 15 tables, 15 edges
+2026-03-04 03:50:44.561 | INFO     | __main__:compute_extended_metrics:288 -   q=0.2449, F0=0.0222, artic_pts=5, bridges=12, avg_path_mult=1.08, spectral_gap=0.000, diameter=4
+2026-03-04 03:50:44.571 | INFO     | __main__:compute_extended_metrics:295 - Computed metrics for 10 databases
+2026-03-04 03:50:44.573 | INFO     | __main__:extract_tasks:305 - Extracting task-level data
+2026-03-04 03:50:44.603 | INFO     | __main__:extract_tasks:328 - Extracted 53 tasks from 10 databases
+2026-03-04 03:50:44.612 | INFO     | __main__:extract_tasks:329 - Task types: {'entity_classification': np.int64(13), 'entity_regression': np.int64(11), 'autocomplete_multiclass': np.int64(9), 'autocomplete_regression': np.int64(7), 'autocomplete_binary': np.int64(7), 'recommendation': np.int64(5), 'entity_multiclass': np.int64(1)}
+2026-03-04 03:50:44.618 | INFO     | __main__:normalize_gaps:341 - Normalizing GNN advantage gaps
+2026-03-04 03:50:44.642 | INFO     | __main__:normalize_gaps:374 - Normalization complete
+2026-03-04 03:50:44.644 | INFO     | __main__:aggregate_by_database:380 - Aggregating metrics by database
+2026-03-04 03:50:44.691 | INFO     | __main__:aggregate_by_database:414 - Database-level aggregation: 10 databases
+2026-03-04 03:50:44.693 | INFO     | __main__:aggregate_by_database:416 -   rel-amazon: q=0.000, avg_raw_gap=7.755, win_rate=1.00, entity_tasks=4.0
+2026-03-04 03:50:44.695 | INFO     | __main__:aggregate_by_database:416 -   rel-hm: q=0.000, avg_raw_gap=0.564, win_rate=1.00, entity_tasks=1.0
+2026-03-04 03:50:44.696 | INFO     | __main__:aggregate_by_database:416 -   rel-salt: q=0.000, avg_raw_gap=35.992, win_rate=1.00, entity_tasks=nan
+2026-03-04 03:50:44.698 | INFO     | __main__:aggregate_by_database:416 -   rel-event: q=0.354, avg_raw_gap=2.744, win_rate=0.83, entity_tasks=3.0
+2026-03-04 03:50:44.700 | INFO     | __main__:aggregate_by_database:416 -   rel-arxiv: q=0.000, avg_raw_gap=21.215, win_rate=1.00, entity_tasks=4.0
+2026-03-04 03:50:44.709 | INFO     | __main__:aggregate_by_database:416 -   rel-stack: q=0.298, avg_raw_gap=33.276, win_rate=1.00, entity_tasks=3.0
+2026-03-04 03:50:44.710 | INFO     | __main__:aggregate_by_database:416 -   rel-avito: q=0.246, avg_raw_gap=9.679, win_rate=1.00, entity_tasks=1.0
+2026-03-04 03:50:44.712 | INFO     | __main__:aggregate_by_database:416 -   rel-f1: q=0.000, avg_raw_gap=4.643, win_rate=0.83, entity_tasks=4.0
+2026-03-04 03:50:44.713 | INFO     | __main__:aggregate_by_database:416 -   rel-ratebeer: q=0.468, avg_raw_gap=2.862, win_rate=1.00, entity_tasks=7.0
+2026-03-04 03:50:44.715 | INFO     | __main__:aggregate_by_database:416 -   rel-trial: q=0.245, avg_raw_gap=14.990, win_rate=0.43, entity_tasks=3.0
+2026-03-04 03:50:44.716 | INFO     | __main__:database_level_correlations:479 - Computing database-level Spearman correlations (N=10)
+2026-03-04 03:50:51.572 | INFO     | __main__:database_level_correlations:491 -   ** max_in_degree vs win_rate: rho=-0.689, p=0.0276 (SIGNIFICANT)
+2026-03-04 03:50:52.923 | INFO     | __main__:database_level_correlations:493 -   *  hub_in_degree_ratio vs win_rate: rho=-0.631, p=0.0503 (marginal)
+2026-03-04 03:50:53.263 | INFO     | __main__:database_level_correlations:493 -   *  num_articulation_points vs avg_raw_gap: rho=0.623, p=0.0544 (marginal)
+2026-03-04 03:51:06.485 | INFO     | __main__:database_level_correlations:491 -   ** log_total_rows vs win_rate: rho=0.719, p=0.0191 (SIGNIFICANT)
+2026-03-04 03:51:07.505 | INFO     | __main__:database_level_correlations:493 -   *  total_columns vs avg_z_gap: rho=-0.564, p=0.0897 (marginal)
+2026-03-04 03:51:07.837 | INFO     | __main__:database_level_correlations:493 -   *  total_columns vs win_rate: rho=-0.584, p=0.0761 (marginal)
+2026-03-04 03:51:07.839 | INFO     | __main__:task_level_correlations:500 - Computing task-level Spearman correlations (N=53)
+2026-03-04 03:52:09.186 | INFO     | __main__:task_level_correlations:522 -   ** num_simple_cycles vs z_gap: rho=0.304, p=0.0272 (SIGNIFICANT)
+2026-03-04 03:52:14.733 | INFO     | __main__:task_level_correlations:522 -   ** spectral_gap vs z_gap: rho=0.304, p=0.0272 (SIGNIFICANT)
+2026-03-04 03:52:20.294 | INFO     | __main__:task_level_correlations:522 -   ** spectral_radius vs z_gap: rho=0.304, p=0.0272 (SIGNIFICANT)
+2026-03-04 03:52:48.554 | INFO     | __main__:task_level_correlations:524 -   *  total_columns vs z_gap: rho=-0.251, p=0.0698 (marginal)
+2026-03-04 03:52:48.557 | INFO     | __main__:within_task_type_correlations:560 - Computing within-task-type correlations
+2026-03-04 03:52:48.560 | INFO     | __main__:within_task_type_correlations:571 -   autocomplete_binary (n=7): rho=-0.869, p=0.0110
+2026-03-04 03:52:48.563 | INFO     | __main__:within_task_type_correlations:571 -   autocomplete_multiclass (n=9): rho=0.411, p=0.2721
+2026-03-04 03:52:48.566 | INFO     | __main__:within_task_type_correlations:571 -   autocomplete_regression (n=7): rho=-0.433, p=0.3313
+2026-03-04 03:52:48.568 | INFO     | __main__:within_task_type_correlations:571 -   entity_classification (n=13): rho=-0.123, p=0.6899
+2026-03-04 03:52:48.571 | INFO     | __main__:within_task_type_correlations:566 -   Skipping entity_multiclass (n=1 < 3)
+2026-03-04 03:52:48.573 | INFO     | __main__:within_task_type_correlations:571 -   entity_regression (n=11): rho=0.100, p=0.7691
+2026-03-04 03:52:48.576 | INFO     | __main__:within_task_type_correlations:571 -   recommendation (n=5): rho=-0.866, p=0.0577
+2026-03-04 03:52:48.578 | INFO     | __main__:partial_correlation_analysis:602 - Computing partial correlations
+2026-03-04 03:52:48.589 | INFO     | __main__:partial_correlation_analysis:634 -   F0 vs avg_raw_gap (partial): rho=0.628, p=0.0517
+2026-03-04 03:52:48.595 | INFO     | __main__:partial_correlation_analysis:634 -   F0 vs win_rate (partial): rho=0.618, p=0.0566
+2026-03-04 03:52:48.600 | INFO     | __main__:partial_correlation_analysis:634 -   hub_in_degree_ratio vs avg_potm_gap (partial): rho=-0.668, p=0.0348
+2026-03-04 03:52:48.624 | INFO     | __main__:partial_correlation_analysis:634 -   spectral_gap vs avg_raw_gap (partial): rho=0.861, p=0.0014
+2026-03-04 03:52:48.626 | INFO     | __main__:partial_correlation_analysis:634 -   spectral_gap vs avg_potm_gap (partial): rho=0.724, p=0.0180
+2026-03-04 03:52:48.630 | INFO     | __main__:partial_correlation_analysis:634 -   spectral_gap vs avg_z_gap (partial): rho=0.665, p=0.0358
+2026-03-04 03:52:48.633 | INFO     | __main__:partial_correlation_analysis:634 -   spectral_gap vs win_rate (partial): rho=0.901, p=0.0004
+2026-03-04 03:52:48.638 | INFO     | __main__:partial_correlation_analysis:634 -   diameter vs avg_potm_gap (partial): rho=0.631, p=0.0502
+2026-03-04 03:52:48.642 | INFO     | __main__:partial_correlation_analysis:634 -   diameter vs avg_z_gap (partial): rho=0.618, p=0.0568
+2026-03-04 03:52:48.645 | INFO     | __main__:partial_correlation_analysis:634 -   diameter vs win_rate (partial): rho=0.617, p=0.0575
+2026-03-04 03:52:48.647 | INFO     | __main__:regression_analysis:685 - Running ridge regression with LOOCV (N=10)
+2026-03-04 03:52:48.709 | INFO     | __main__:regression_analysis:715 -   M1_q_only: LOOCV R²=-0.2974, MAE=11.7931, alpha=100.0
+2026-03-04 03:52:48.737 | INFO     | __main__:regression_analysis:715 -   M2_F0_only: LOOCV R²=-0.7654, MAE=12.9676, alpha=100.0
+2026-03-04 03:52:48.760 | INFO     | __main__:regression_analysis:715 -   M3_hub_ratio_only: LOOCV R²=-0.2745, MAE=11.7091, alpha=100.0
+2026-03-04 03:52:48.781 | INFO     | __main__:regression_analysis:715 -   M4_artic_pts_only: LOOCV R²=-0.2554, MAE=11.6445, alpha=10.0
+2026-03-04 03:52:48.797 | INFO     | __main__:regression_analysis:715 -   M5_avg_path_mult_only: LOOCV R²=-0.4063, MAE=12.1015, alpha=100.0
+2026-03-04 03:52:48.813 | INFO     | __main__:regression_analysis:715 -   M6_q_hub: LOOCV R²=-0.2939, MAE=11.8093, alpha=100.0
+2026-03-04 03:52:48.829 | INFO     | __main__:regression_analysis:715 -   M7_q_F0_hub_artic: LOOCV R²=-0.4874, MAE=12.1837, alpha=100.0
+2026-03-04 03:52:48.831 | WARNING  | __main__:regression_analysis:709 -   M8_all_key_metrics: 9 features >= N-1=9, likely overfit
+2026-03-04 03:52:48.851 | INFO     | __main__:regression_analysis:715 -   M8_all_key_metrics: LOOCV R²=-4.4348, MAE=20.7125, alpha=100.0
+2026-03-04 03:52:48.866 | INFO     | __main__:regression_analysis:726 -   M1_q_only_winrate (win_rate): LOOCV R²=-0.2974
+2026-03-04 03:52:48.873 | INFO     | __main__:robustness_checks:737 - Running robustness checks
+2026-03-04 03:52:48.874 | INFO     | __main__:robustness_checks:742 -   6a. Entity-only correlations
+2026-03-04 03:52:51.700 | INFO     | __main__:robustness_checks:758 -   6b. Sensitivity excluding rel-salt / rel-trial
+2026-03-04 03:52:54.323 | INFO     | __main__:robustness_checks:776 -   6c. Schema size sensitivity
+2026-03-04 03:52:54.997 | INFO     | __main__:robustness_checks:784 -   6d. Multi-edge handling
+2026-03-04 03:52:54.999 | INFO     | __main__:robustness_checks:794 -   Power analysis for N=10
+2026-03-04 03:52:55.008 | INFO     | __main__:main:1287 - Generating figures
+2026-03-04 03:52:55.563 | INFO     | __main__:plot_scatter_q_vs_advantage:867 - Saved figure: /workspace/runs/run__20260304_021914/3_invention_loop/iter_2/gen_art/exp_id2_it2__opus/figures/q_vs_avg_gap_all.png
+2026-03-04 03:52:55.893 | INFO     | __main__:plot_scatter_q_vs_advantage:867 - Saved figure: /workspace/runs/run__20260304_021914/3_invention_loop/iter_2/gen_art/exp_id2_it2__opus/figures/q_vs_avg_gap_entity.png
+2026-03-04 03:52:56.186 | INFO     | __main__:plot_f0_vs_advantage:986 - Saved figure: /workspace/runs/run__20260304_021914/3_invention_loop/iter_2/gen_art/exp_id2_it2__opus/figures/f0_vs_advantage.png
+2026-03-04 03:52:56.909 | INFO     | __main__:plot_correlation_heatmap:910 - Saved figure: /workspace/runs/run__20260304_021914/3_invention_loop/iter_2/gen_art/exp_id2_it2__opus/figures/correlation_heatmap.png
+2026-03-04 03:52:57.112 | INFO     | __main__:plot_loocv_bar:938 - Saved figure: /workspace/runs/run__20260304_021914/3_invention_loop/iter_2/gen_art/exp_id2_it2__opus/figures/loocv_r2_comparison.png
+2026-03-04 03:52:58.285 | INFO     | __main__:plot_task_level_scatter:962 - Saved figure: /workspace/runs/run__20260304_021914/3_invention_loop/iter_2/gen_art/exp_id2_it2__opus/figures/task_level_q_vs_zgap.png
+2026-03-04 03:52:58.287 | INFO     | __main__:main:1313 - Compiling method_out.json
+2026-03-04 03:52:58.328 | INFO     | __main__:main:1323 - Saved method_out.json (59.5 KB)
+2026-03-04 03:52:58.330 | INFO     | __main__:main:1326 - ======================================================================
+2026-03-04 03:52:58.331 | INFO     | __main__:main:1327 - KEY RESULTS SUMMARY
+2026-03-04 03:52:58.333 | INFO     | __main__:main:1328 - ======================================================================
+2026-03-04 03:52:58.334 | INFO     | __main__:main:1330 -   • Database-level Spearman correlation between trophic incoherence q and average GNN advantage: ρ = -0.187 (p = 0.6040, N = 10). 95% bootstrap CI: [-0.780, 0.596].
+2026-03-04 03:52:58.336 | INFO     | __main__:main:1330 -   • Best single schema predictor of avg GNN advantage: num_articulation_points (ρ = 0.623, p = 0.0544).
+2026-03-04 03:52:58.337 | INFO     | __main__:main:1330 -   • q vs GNN win rate: ρ = -0.120 (p = 0.7415).
+2026-03-04 03:52:58.339 | INFO     | __main__:main:1330 -   • Task-level correlation (N = 53): q vs z-score gap ρ = -0.179 (p = 0.1991). Clustered bootstrap CI: [-0.450, 0.225].
+2026-03-04 03:52:58.340 | INFO     | __main__:main:1330 -   • Partial Spearman of q vs avg GNN advantage (controlling for num_tables, log_total_rows, num_fk_edges, max_in_degree): partial ρ = 0.392 (p = 0.2630).
+2026-03-04 03:52:58.342 | INFO     | __main__:main:1330 -   • Generalized trophic incoherence F₀ vs avg GNN advantage: ρ = 0.116 (p = 0.7507). F₀ and q are different predictors.
+2026-03-04 03:52:58.343 | INFO     | __main__:main:1330 -   • Ridge regression LOOCV: q alone achieves R² = -0.297, MAE = 11.793.
+2026-03-04 03:52:58.344 | INFO     | __main__:main:1330 -   • Entity-only tasks: q vs entity avg gap ρ = -0.235 (p = 0.5427).
+2026-03-04 03:52:58.346 | INFO     | __main__:main:1330 -   • Statistical power caveat: With N = 10 databases, minimum detectable |ρ| ≈ 0.65 at α = 0.05. Many moderate effects may be undetectable.
+2026-03-04 03:52:58.347 | INFO     | __main__:main:1330 -   • Excluding rel-salt (all-autocomplete database): q vs avg gap ρ = -0.052 (p = 0.8939), vs full ρ = -0.187.
+2026-03-04 03:52:58.350 | INFO     | __main__:main:1331 -   Hypothesis verdict: not_supported
+2026-03-04 03:52:58.352 | INFO     | __main__:main:1332 - ======================================================================
+2026-03-04 03:52:58.353 | INFO     | __main__:main:1333 - Analysis complete!

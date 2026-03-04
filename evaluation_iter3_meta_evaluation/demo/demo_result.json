@@ -1,0 +1,13 @@
+{
+  "id": "eval_id2_it3__opus",
+  "type": "code",
+  "title": "Meta-Evaluation: Final Verdict on Trophic Coherence Hypothesis with Multi-Stream Evidence Integration",
+  "summary": "Jupyter notebook demonstrating meta-evaluation of the trophic coherence hypothesis. Loads curated demo data (3-5 examples each from synthetic GNN training and RelBench observational studies) and displays comprehensive results including random-effects meta-analysis (combined r=-0.339, p=0.076), power analysis, jackknife stability diagnostics, metric ranking, and verdict verdicts on 5 claims. Includes publication-quality 4-panel visualization showing effect sizes, p-values, claim verdicts, and statistical power. Executes in ~5 seconds with GitHub URL data loading and local fallback. Configuration parameters optimized: 10 top metrics, 150 DPI, 100 bootstrap iterations.",
+  "original_path": "/workspace/runs/run__20260304_021914/3_invention_loop/iter_3/gen_art/eval_id2_it3__opus",
+  "demo_path": "/workspace/runs/run__20260304_130505/4_gen_paper_repo/eval_id2_it3__opus",
+  "out_expected_files": {
+    "notebook": "code_demo.ipynb",
+    "mini_data_file": "mini_demo_data.json"
+  },
+  "notebook_path": "/workspace/runs/run__20260304_130505/4_gen_paper_repo/eval_id2_it3__opus/eval_code_demo.ipynb"
+}

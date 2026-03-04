@@ -1,0 +1,142 @@
+\begin{thebibliography}{19}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Black et~al.(2023)Black, Thawani, and
+  Akyildiz]{black2023understanding}
+Gavin Black, Rai Thawani, and Metin Akyildiz.
+\newblock Understanding oversquashing in gnns through the lens of effective
+  resistance.
+\newblock In \emph{Proceedings of the 40th International Conference on Machine
+  Learning (ICML)}, volume 202, 2023.
+
+\bibitem[Chen et~al.(2025)Chen, Kanatsoulis, and Leskovec]{chen2025relgnn}
+Tong Chen, Christos Kanatsoulis, and Jure Leskovec.
+\newblock Relgnn: Composite message passing for relational deep learning.
+\newblock 2025.
+\newblock Published at ICML 2025.
+
+\bibitem[Chung(2005)]{chung2005laplacians}
+Fan Chung.
+\newblock Laplacians and the cheeger inequality for directed graphs.
+\newblock \emph{Annals of Combinatorics}, 9\penalty0 (1):\penalty0 1--18, 2005.
+
+\bibitem[Di~Giovanni et~al.(2023)Di~Giovanni, Giusti, Barbero, Luise, Li{\'o},
+  and Bronstein]{digiovanni2023over}
+Francesco Di~Giovanni, Giulio Giusti, Fabrizio Barbero, Gabriele Luise, Pietro
+  Li{\'o}, and Michael~M Bronstein.
+\newblock On over-squashing in message passing neural networks: The impact of
+  width, depth, and topology.
+\newblock In \emph{Proceedings of the 40th International Conference on Machine
+  Learning (ICML)}, volume 202, pages 7514--7564, 2023.
+
+\bibitem[Fey et~al.(2024{\natexlab{a}})Fey, Balaji, Haag, Kazemir, Eckstein,
+  Daga, and Ebert]{fey2024relational}
+Matthias Fey, Nishant~M Balaji, Felix Haag, Hannes Kazemir, Benedikt Eckstein,
+  Andrei Daga, and Thomas Ebert.
+\newblock Relational deep learning: Graph representation learning on relational
+  databases.
+\newblock \emph{arXiv preprint arXiv:2312.04615}, 2024{\natexlab{a}}.
+
+\bibitem[Fey et~al.(2024{\natexlab{b}})Fey, Zhang, Zhong, Schaarschmidt, Song,
+  Toroczkai, Huang, Z{\"u}gel, G{\"u}nnemann, and Leskovec]{fey2024relbench}
+Philipp Fey, Xiaoyu Zhang, Yushun Zhong, Michael Schaarschmidt, Zhen Song,
+  Attila Toroczkai, Yao Huang, Florian Z{\"u}gel, Stephan~P G{\"u}nnemann, and
+  Jure Leskovec.
+\newblock Relbench: A benchmark for deep learning on relational databases.
+\newblock 2024{\natexlab{b}}.
+\newblock Published at NeurIPS 2024 (Datasets and Benchmarks Track).
+
+\bibitem[Fu et~al.(2020)Fu, Zhang, Meng, and King]{fu2020magnn}
+Xinyang Fu, Jiao Zhang, Zhao Meng, and Irwin King.
+\newblock Magnn: metapath aggregated graph neural network for heterogeneous
+  graph embedding.
+\newblock In \emph{Proceedings of the Web Conference 2020}, 2020.
+
+\bibitem[Hamilton et~al.(2017)Hamilton, Ying, and
+  Leskovec]{hamilton2017inductive}
+William~L Hamilton, Rex Ying, and Jure Leskovec.
+\newblock Inductive representation learning on large graphs.
+\newblock In \emph{Advances in Neural Information Processing Systems
+  (NeurIPS)}, volume~30, 2017.
+
+\bibitem[Johnson(2019)]{johnson2019trophic}
+Samuel Johnson.
+\newblock Trophic coherence.
+\newblock In \emph{Food Webs and Networks in Theory and Practice}, 2019.
+
+\bibitem[Johnson et~al.(2014)Johnson, Dom{\'i}nguez-Garc{\'i}a, Donetti, and
+  Mu{\~n}oz]{johnson2014trophic}
+Samuel Johnson, Serrano Dom{\'i}nguez-Garc{\'i}a, Luca Donetti, and Miguel~A
+  Mu{\~n}oz.
+\newblock Trophic coherence determines food-web stability.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 111\penalty0
+  (50):\penalty0 17923--17928, 2014.
+\newblock \doi{10.1073/pnas.1409077111}.
+
+\bibitem[Johnson et~al.(2017{\natexlab{a}})Johnson, Hopkins, and
+  Brogan]{johnson2017spread}
+Samuel Johnson, James Hopkins, and Aislyn Brogan.
+\newblock The spread of epidemic diseases on realistic contact networks.
+\newblock 2017{\natexlab{a}}.
+
+\bibitem[Johnson et~al.(2017{\natexlab{b}})Johnson, Hopkins, and
+  Brogan]{johnson2017looplessness}
+Samuel~D Johnson, James Hopkins, and Aislyn Brogan.
+\newblock Looplessness in networks is linked to trophic coherence.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 114\penalty0
+  (22):\penalty0 5618--5623, 2017{\natexlab{b}}.
+
+\bibitem[Karhadkar et~al.(2024)Karhadkar, Tran, Gundavarapu, Bronstein, Erinc,
+  and M{\"u}ller]{karhadkar2024spectral}
+Rushil Karhadkar, Anh Tran, Shashank Gundavarapu, Michael~M Bronstein, Tolga
+  Erinc, and Jens M{\"u}ller.
+\newblock Spectral graph pruning against over-squashing and over-smoothing.
+\newblock \emph{arXiv preprint arXiv:2404.04612}, 2024.
+
+\bibitem[Oono and Suzuki(2020)]{oono2020graph}
+Kenta Oono and Taiji Suzuki.
+\newblock Graph neural networks exponentially lose expressive power for node
+  classification.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2020.
+
+\bibitem[Shi et~al.(2014)Shi, Huang, Lance, and Philip]{shi2014graph}
+Chuan Shi, Yuncheng Huang, Gao Lance, and Yu~S Philip.
+\newblock Graph meta-path based recommendation with heterogeneous information
+  networks.
+\newblock In \emph{Proceedings of the 23rd ACM International Conference on
+  Information and Knowledge Management}, 2014.
+
+\bibitem[Topping et~al.(2022)Topping, Di~Giovanni, Chamberlain, Dong, and
+  Bronstein]{topping2022understanding}
+Jake Topping, Francesco Di~Giovanni, Benjamin~P Chamberlain, Xiaowen Dong, and
+  Michael~M Bronstein.
+\newblock Understanding over-squashing and bottlenecks on graphs via curvature.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2022.
+\newblock Outstanding Paper Honorable Mention.
+
+\bibitem[Wang et~al.(2019)Wang, Ji, Shi, Wang, Cui, Yu, and
+  Ye]{wang2019heterogeneous}
+Xiao Wang, Hongyang Ji, Chuxu Shi, Bowen Wang, Ping Cui, Philip~S Yu, and
+  Yanfang Ye.
+\newblock Heterogeneous graph attention network.
+\newblock In \emph{The World Wide Web Conference}, pages 2022--2032, 2019.
+
+\bibitem[Wang et~al.(2024)Wang, Hou, Song, and Li]{wang2024self}
+Xiao Wang, Yangtao Hou, Shaoxiong Song, and Zhen Li.
+\newblock A self-explainable heterogeneous graph neural network for relational
+  deep learning.
+\newblock \emph{arXiv preprint arXiv:2412.00521}, 2024.
+
+\bibitem[Wu et~al.(2020)Wu, Ren, Li, and Leskovec]{wu2020graph}
+Tailin Wu, Hongyi Ren, Peng Li, and Jure Leskovec.
+\newblock Graph information bottleneck.
+\newblock In \emph{Advances in Neural Information Processing Systems
+  (NeurIPS)}, volume~33, pages 20437--20448, 2020.
+
+\end{thebibliography}

@@ -1,0 +1,13 @@
+{
+  "id": "exp_id1_it3__opus",
+  "type": "code",
+  "title": "GNN Learnability vs Schema Metrics: 2-Hop Signal + Spectral Gap Causal Test",
+  "summary": "Demo notebook analyzing GNN performance vs schema topology metrics across 20 synthetic databases. The notebook demonstrates hypothesis testing on whether graph neural networks have structural advantage over table-based models for 2-hop signal prediction, and whether schema metrics (trophic incoherence, spectral gap, etc.) predict GNN learnability. Key findings: GNN advantage confirmed (H3 SUPPORTED, p=0.0004), while trophic incoherence q does not predict GNN AUROC (H1 NOT SUPPORTED, p=0.690) and spectral gap shows weak trend (H2 WEAK, r=0.24). Uses GitHub URL with local fallback for data loading.",
+  "original_path": "/workspace/runs/run__20260304_021914/3_invention_loop/iter_3/gen_art/exp_id1_it3__opus",
+  "demo_path": "/workspace/runs/run__20260304_130505/4_gen_paper_repo/exp_id1_it3__opus",
+  "out_expected_files": {
+    "notebook": "code_demo.ipynb",
+    "mini_data_file": "mini_demo_data.json"
+  },
+  "notebook_path": "/workspace/runs/run__20260304_130505/4_gen_paper_repo/exp_id1_it3__opus/method_code_demo.ipynb"
+}

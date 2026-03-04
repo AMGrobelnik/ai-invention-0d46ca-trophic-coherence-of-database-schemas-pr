@@ -1,0 +1,71 @@
+2026-03-04 07:12:06.114 | INFO     | __main__:main:34 - Loading /workspace/runs/run__20260304_021914/3_invention_loop/iter_2/gen_art/data_id3_it2__opus/data_out.json...
+2026-03-04 07:12:06.758 | INFO     | __main__:main:36 - Loaded 30 databases
+2026-03-04 07:12:06.769 | INFO     | __main__:main:95 -   q0_seed0: 2200 examples, target_q=0.00, cross_acc=0.784
+2026-03-04 07:12:06.780 | INFO     | __main__:main:95 -   q0_seed1: 2200 examples, target_q=0.00, cross_acc=0.791
+2026-03-04 07:12:06.788 | INFO     | __main__:main:95 -   q0_seed2: 1600 examples, target_q=0.00, cross_acc=0.784
+2026-03-04 07:12:06.798 | INFO     | __main__:main:95 -   q0_seed3: 2200 examples, target_q=0.00, cross_acc=0.808
+2026-03-04 07:12:06.823 | INFO     | __main__:main:95 -   q0_seed4: 2200 examples, target_q=0.00, cross_acc=0.784
+2026-03-04 07:12:06.831 | INFO     | __main__:main:95 -   q0.2_seed0: 1600 examples, target_q=0.20, cross_acc=0.796
+2026-03-04 07:12:06.839 | INFO     | __main__:main:95 -   q0.2_seed1: 1600 examples, target_q=0.20, cross_acc=0.816
+2026-03-04 07:12:06.849 | INFO     | __main__:main:95 -   q0.2_seed2: 2200 examples, target_q=0.20, cross_acc=0.786
+2026-03-04 07:12:06.859 | INFO     | __main__:main:95 -   q0.2_seed3: 2200 examples, target_q=0.20, cross_acc=0.802
+2026-03-04 07:12:06.872 | INFO     | __main__:main:95 -   q0.2_seed4: 2200 examples, target_q=0.20, cross_acc=0.807
+2026-03-04 07:12:06.881 | INFO     | __main__:main:95 -   q0.25_seed0: 1999 examples, target_q=0.25, cross_acc=0.789
+2026-03-04 07:12:06.893 | INFO     | __main__:main:95 -   q0.25_seed1: 2400 examples, target_q=0.25, cross_acc=0.796
+2026-03-04 07:12:06.906 | INFO     | __main__:main:95 -   q0.25_seed2: 2350 examples, target_q=0.25, cross_acc=0.785
+2026-03-04 07:12:06.920 | INFO     | __main__:main:95 -   q0.25_seed3: 2400 examples, target_q=0.25, cross_acc=0.798
+2026-03-04 07:12:06.932 | INFO     | __main__:main:95 -   q0.25_seed4: 2600 examples, target_q=0.25, cross_acc=0.798
+2026-03-04 07:12:06.943 | INFO     | __main__:main:95 -   q0.3_seed0: 2333 examples, target_q=0.30, cross_acc=0.794
+2026-03-04 07:12:06.955 | INFO     | __main__:main:95 -   q0.3_seed1: 1900 examples, target_q=0.30, cross_acc=0.794
+2026-03-04 07:12:06.968 | INFO     | __main__:main:95 -   q0.3_seed2: 2500 examples, target_q=0.30, cross_acc=0.794
+2026-03-04 07:12:06.978 | INFO     | __main__:main:95 -   q0.3_seed3: 1999 examples, target_q=0.30, cross_acc=0.803
+2026-03-04 07:12:06.986 | INFO     | __main__:main:95 -   q0.3_seed4: 1900 examples, target_q=0.30, cross_acc=0.800
+2026-03-04 07:12:06.997 | INFO     | __main__:main:95 -   q0.4_seed0: 1799 examples, target_q=0.40, cross_acc=0.799
+2026-03-04 07:12:07.006 | INFO     | __main__:main:95 -   q0.4_seed1: 2099 examples, target_q=0.40, cross_acc=0.800
+2026-03-04 07:12:07.017 | INFO     | __main__:main:95 -   q0.4_seed2: 1600 examples, target_q=0.40, cross_acc=0.798
+2026-03-04 07:12:07.026 | INFO     | __main__:main:95 -   q0.4_seed3: 1750 examples, target_q=0.40, cross_acc=0.801
+2026-03-04 07:12:07.038 | INFO     | __main__:main:95 -   q0.4_seed4: 2400 examples, target_q=0.40, cross_acc=0.791
+2026-03-04 07:12:07.050 | INFO     | __main__:main:95 -   q0.5_seed0: 2762 examples, target_q=0.50, cross_acc=0.786
+2026-03-04 07:12:07.059 | INFO     | __main__:main:95 -   q0.5_seed1: 1799 examples, target_q=0.50, cross_acc=0.802
+2026-03-04 07:12:07.070 | INFO     | __main__:main:95 -   q0.5_seed2: 2350 examples, target_q=0.50, cross_acc=0.802
+2026-03-04 07:12:07.082 | INFO     | __main__:main:95 -   q0.5_seed3: 2350 examples, target_q=0.50, cross_acc=0.784
+2026-03-04 07:12:07.094 | INFO     | __main__:main:95 -   q0.5_seed4: 2600 examples, target_q=0.50, cross_acc=0.793
+2026-03-04 07:12:07.095 | INFO     | __main__:main:115 - 
+Total: 30 datasets, 64090 examples
+2026-03-04 07:12:07.097 | INFO     | __main__:main:118 - Writing /workspace/runs/run__20260304_021914/3_invention_loop/iter_2/gen_art/data_id3_it2__opus/full_data_out.json...
+2026-03-04 07:12:07.644 | INFO     | __main__:main:122 - Output size: 54.5 MB
+2026-03-04 07:12:07.646 | INFO     | __main__:main:127 - DONE
+2026-03-04 07:15:23.901 | INFO     | __main__:main:50 - Loading /workspace/runs/run__20260304_021914/3_invention_loop/iter_2/gen_art/data_id3_it2__opus/raw_data_out.json...
+2026-03-04 07:15:24.398 | INFO     | __main__:main:52 - Loaded 30 databases, selecting 10
+2026-03-04 07:15:24.410 | INFO     | __main__:main:117 -   q0_seed1: 2200 examples, target_q=0.00, achieved_q=0.0000, cross_acc=0.791
+2026-03-04 07:15:24.423 | INFO     | __main__:main:117 -   q0_seed3: 2200 examples, target_q=0.00, achieved_q=0.0000, cross_acc=0.808
+2026-03-04 07:15:24.437 | INFO     | __main__:main:117 -   q0.2_seed3: 2200 examples, target_q=0.20, achieved_q=0.2132, cross_acc=0.802
+2026-03-04 07:15:24.447 | INFO     | __main__:main:117 -   q0.25_seed0: 1999 examples, target_q=0.25, achieved_q=0.2462, cross_acc=0.789
+2026-03-04 07:15:24.474 | INFO     | __main__:main:117 -   q0.3_seed1: 1900 examples, target_q=0.30, achieved_q=0.3015, cross_acc=0.794
+2026-03-04 07:15:24.485 | INFO     | __main__:main:117 -   q0.3_seed4: 1900 examples, target_q=0.30, achieved_q=0.3015, cross_acc=0.800
+2026-03-04 07:15:24.494 | INFO     | __main__:main:117 -   q0.4_seed3: 1750 examples, target_q=0.40, achieved_q=0.3989, cross_acc=0.801
+2026-03-04 07:15:24.504 | INFO     | __main__:main:117 -   q0.4_seed0: 1799 examples, target_q=0.40, achieved_q=0.4020, cross_acc=0.799
+2026-03-04 07:15:24.519 | INFO     | __main__:main:117 -   q0.5_seed2: 2350 examples, target_q=0.50, achieved_q=0.5000, cross_acc=0.802
+2026-03-04 07:15:24.534 | INFO     | __main__:main:117 -   q0.5_seed3: 2350 examples, target_q=0.50, achieved_q=0.5000, cross_acc=0.784
+2026-03-04 07:15:24.535 | INFO     | __main__:main:139 - 
+Total: 10 datasets, 20648 examples
+2026-03-04 07:15:24.537 | INFO     | __main__:main:142 - Writing /workspace/runs/run__20260304_021914/3_invention_loop/iter_2/gen_art/data_id3_it2__opus/full_data_out.json...
+2026-03-04 07:15:24.757 | INFO     | __main__:main:146 - Output size: 17.5 MB
+2026-03-04 07:15:24.758 | INFO     | __main__:main:151 - DONE
+2026-03-04 07:16:47.686 | INFO     | __main__:main:50 - Loading /workspace/runs/run__20260304_021914/3_invention_loop/iter_2/gen_art/data_id3_it2__opus/raw_data_out.json...
+2026-03-04 07:16:48.172 | INFO     | __main__:main:52 - Loaded 30 databases, selecting 10
+2026-03-04 07:16:48.183 | INFO     | __main__:main:117 -   q0_seed1: 2200 examples, target_q=0.00, achieved_q=0.0000, cross_acc=0.791
+2026-03-04 07:16:48.195 | INFO     | __main__:main:117 -   q0_seed3: 2200 examples, target_q=0.00, achieved_q=0.0000, cross_acc=0.808
+2026-03-04 07:16:48.206 | INFO     | __main__:main:117 -   q0.2_seed3: 2200 examples, target_q=0.20, achieved_q=0.2132, cross_acc=0.802
+2026-03-04 07:16:48.217 | INFO     | __main__:main:117 -   q0.25_seed0: 1999 examples, target_q=0.25, achieved_q=0.2462, cross_acc=0.789
+2026-03-04 07:16:48.244 | INFO     | __main__:main:117 -   q0.3_seed1: 1900 examples, target_q=0.30, achieved_q=0.3015, cross_acc=0.794
+2026-03-04 07:16:48.254 | INFO     | __main__:main:117 -   q0.3_seed4: 1900 examples, target_q=0.30, achieved_q=0.3015, cross_acc=0.800
+2026-03-04 07:16:48.263 | INFO     | __main__:main:117 -   q0.4_seed3: 1750 examples, target_q=0.40, achieved_q=0.3989, cross_acc=0.801
+2026-03-04 07:16:48.272 | INFO     | __main__:main:117 -   q0.4_seed0: 1799 examples, target_q=0.40, achieved_q=0.4020, cross_acc=0.799
+2026-03-04 07:16:48.283 | INFO     | __main__:main:117 -   q0.5_seed2: 2350 examples, target_q=0.50, achieved_q=0.5000, cross_acc=0.802
+2026-03-04 07:16:48.297 | INFO     | __main__:main:117 -   q0.5_seed3: 2350 examples, target_q=0.50, achieved_q=0.5000, cross_acc=0.784
+2026-03-04 07:16:48.298 | INFO     | __main__:main:139 - 
+Total: 10 datasets, 20648 examples
+2026-03-04 07:16:48.300 | INFO     | __main__:main:142 - Writing /workspace/runs/run__20260304_021914/3_invention_loop/iter_2/gen_art/data_id3_it2__opus/full_data_out.json...
+2026-03-04 07:16:48.497 | INFO     | __main__:main:146 - Output size: 17.5 MB
+2026-03-04 07:16:48.498 | INFO     | __main__:main:151 - DONE

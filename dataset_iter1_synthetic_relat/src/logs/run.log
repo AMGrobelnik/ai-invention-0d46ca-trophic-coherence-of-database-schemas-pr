@@ -1,0 +1,562 @@
+2026-03-04 03:02:31.981 | INFO     | generate_dataset:<module>:65 - Hardware: 4 CPUs, 32.0 GB RAM
+2026-03-04 03:02:32.402 | INFO     | generate_dataset:generate_one_database:674 - Generating database: target_q=0.0000, seed=1, bucket=0
+2026-03-04 03:02:32.409 | INFO     | generate_dataset:generate_layered_dag:239 -   Layered DAG (seed=1): q=0.000000, edges=11
+2026-03-04 03:02:32.447 | INFO     | generate_dataset:plant_signal:469 -   Signal: source=table_3 → target=table_7, path=['table_3', 'table_6', 'table_7']
+2026-03-04 03:02:32.522 | INFO     | generate_dataset:verify_signal_quality:658 -   Accuracy: single-table=0.761, cross-table=0.843, gap=0.082
+2026-03-04 03:02:32.523 | INFO     | generate_dataset:generate_one_database:730 - Database complete: q=0.0000 (target=0.0000), single_acc=0.761, cross_acc=0.843
+2026-03-04 03:06:04.995 | INFO     | generate_dataset:<module>:65 - Hardware: 4 CPUs, 32.0 GB RAM
+2026-03-04 03:06:04.996 | INFO     | generate_dataset:generate_one_database:711 - Generating database: target_q=0.0000, seed=1, bucket=0
+2026-03-04 03:06:04.998 | INFO     | generate_dataset:generate_layered_dag:239 -   Layered DAG (seed=1): q=0.000000, edges=11
+2026-03-04 03:06:05.076 | INFO     | generate_dataset:plant_signal:490 -   Signal: source=table_5 → target=table_7, path=['table_5', 'table_7']
+2026-03-04 03:06:05.078 | INFO     | generate_dataset:plant_signal:542 -   FK coverage: 1175/1685 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:06:05.141 | INFO     | generate_dataset:verify_signal_quality:695 -   Accuracy: single-table=0.532, cross-table=0.788, gap=0.256
+2026-03-04 03:06:05.143 | INFO     | generate_dataset:generate_one_database:767 - Database complete: q=0.0000 (target=0.0000), single_acc=0.532, cross_acc=0.787
+2026-03-04 03:06:05.144 | INFO     | generate_dataset:generate_one_database:711 - Generating database: target_q=2.0000, seed=1, bucket=0
+2026-03-04 03:06:05.178 | DEBUG    | generate_dataset:simulated_annealing_graph:295 -   SA converged at iter 120: q=2.0063 (target=2.0000)
+2026-03-04 03:06:05.179 | INFO     | generate_dataset:simulated_annealing_graph:356 -   SA result (target_q=2.0000, seed=1): achieved q=2.0063, error=0.0063
+2026-03-04 03:06:05.247 | INFO     | generate_dataset:plant_signal:490 -   Signal: source=table_5 → target=table_7, path=['table_5', 'table_7']
+2026-03-04 03:06:05.249 | INFO     | generate_dataset:plant_signal:542 -   FK coverage: 1174/1685 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:06:05.312 | INFO     | generate_dataset:verify_signal_quality:695 -   Accuracy: single-table=0.536, cross-table=0.776, gap=0.240
+2026-03-04 03:06:05.313 | INFO     | generate_dataset:generate_one_database:767 - Database complete: q=2.0063 (target=2.0000), single_acc=0.536, cross_acc=0.776
+2026-03-04 03:06:24.958 | INFO     | generate_dataset:<module>:65 - Hardware: 4 CPUs, 32.0 GB RAM
+2026-03-04 03:06:24.964 | INFO     | generate_dataset:generate_one_database:711 - Generating database: target_q=0.0000, seed=1, bucket=0
+2026-03-04 03:06:24.968 | INFO     | generate_dataset:generate_layered_dag:239 -   Layered DAG (seed=1): q=0.000000, edges=11
+2026-03-04 03:06:25.046 | INFO     | generate_dataset:plant_signal:490 -   Signal: source=table_5 → target=table_7, path=['table_5', 'table_7']
+2026-03-04 03:06:25.049 | INFO     | generate_dataset:plant_signal:542 -   FK coverage: 1175/1685 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:06:25.111 | INFO     | generate_dataset:verify_signal_quality:695 -   Accuracy: single-table=0.543, cross-table=0.784, gap=0.241
+2026-03-04 03:06:25.112 | INFO     | generate_dataset:generate_one_database:767 - Database complete: q=0.0000 (target=0.0000), single_acc=0.543, cross_acc=0.784
+2026-03-04 03:06:25.113 | INFO     | generate_dataset:generate_one_database:711 - Generating database: target_q=2.0000, seed=1, bucket=0
+2026-03-04 03:06:25.147 | DEBUG    | generate_dataset:simulated_annealing_graph:295 -   SA converged at iter 120: q=2.0063 (target=2.0000)
+2026-03-04 03:06:25.149 | INFO     | generate_dataset:simulated_annealing_graph:356 -   SA result (target_q=2.0000, seed=1): achieved q=2.0063, error=0.0063
+2026-03-04 03:06:25.216 | INFO     | generate_dataset:plant_signal:490 -   Signal: source=table_5 → target=table_7, path=['table_5', 'table_7']
+2026-03-04 03:06:25.218 | INFO     | generate_dataset:plant_signal:542 -   FK coverage: 1174/1685 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:06:25.281 | INFO     | generate_dataset:verify_signal_quality:695 -   Accuracy: single-table=0.551, cross-table=0.785, gap=0.234
+2026-03-04 03:06:25.282 | INFO     | generate_dataset:generate_one_database:767 - Database complete: q=2.0063 (target=2.0000), single_acc=0.551, cross_acc=0.785
+2026-03-04 03:06:25.286 | INFO     | generate_dataset:generate_one_database:711 - Generating database: target_q=5.0000, seed=1, bucket=0
+2026-03-04 03:06:25.328 | DEBUG    | generate_dataset:simulated_annealing_graph:295 -   SA converged at iter 108: q=4.9848 (target=5.0000)
+2026-03-04 03:06:25.330 | INFO     | generate_dataset:simulated_annealing_graph:356 -   SA result (target_q=5.0000, seed=1): achieved q=4.9848, error=0.0152
+2026-03-04 03:06:25.393 | INFO     | generate_dataset:plant_signal:490 -   Signal: source=table_4 → target=table_5, path=['table_4', 'table_5']
+2026-03-04 03:06:25.394 | INFO     | generate_dataset:plant_signal:542 -   FK coverage: 1382/2043 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:06:25.462 | INFO     | generate_dataset:verify_signal_quality:695 -   Accuracy: single-table=0.535, cross-table=0.781, gap=0.246
+2026-03-04 03:06:25.463 | INFO     | generate_dataset:generate_one_database:767 - Database complete: q=4.9848 (target=5.0000), single_acc=0.535, cross_acc=0.781
+2026-03-04 03:06:52.090 | INFO     | generate_dataset:<module>:65 - Hardware: 4 CPUs, 32.0 GB RAM
+2026-03-04 03:06:52.092 | INFO     | generate_dataset:generate_one_database:711 - Generating database: target_q=0.0000, seed=1, bucket=0
+2026-03-04 03:06:52.094 | INFO     | generate_dataset:generate_layered_dag:239 -   Layered DAG (seed=1): q=0.000000, edges=11
+2026-03-04 03:06:52.173 | INFO     | generate_dataset:plant_signal:490 -   Signal: source=table_5 → target=table_7, path=['table_5', 'table_7']
+2026-03-04 03:06:52.175 | INFO     | generate_dataset:plant_signal:542 -   FK coverage: 1175/1685 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:06:52.236 | INFO     | generate_dataset:verify_signal_quality:695 -   Accuracy: single-table=0.559, cross-table=0.800, gap=0.241
+2026-03-04 03:06:52.238 | INFO     | generate_dataset:generate_one_database:767 - Database complete: q=0.0000 (target=0.0000), single_acc=0.559, cross_acc=0.800
+2026-03-04 03:06:52.239 | INFO     | generate_dataset:generate_one_database:711 - Generating database: target_q=2.0000, seed=1, bucket=0
+2026-03-04 03:06:52.274 | DEBUG    | generate_dataset:simulated_annealing_graph:295 -   SA converged at iter 120: q=2.0063 (target=2.0000)
+2026-03-04 03:06:52.275 | INFO     | generate_dataset:simulated_annealing_graph:356 -   SA result (target_q=2.0000, seed=1): achieved q=2.0063, error=0.0063
+2026-03-04 03:06:52.342 | INFO     | generate_dataset:plant_signal:490 -   Signal: source=table_5 → target=table_7, path=['table_5', 'table_7']
+2026-03-04 03:06:52.344 | INFO     | generate_dataset:plant_signal:542 -   FK coverage: 1174/1685 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:06:52.403 | INFO     | generate_dataset:verify_signal_quality:695 -   Accuracy: single-table=0.573, cross-table=0.792, gap=0.218
+2026-03-04 03:06:52.409 | INFO     | generate_dataset:generate_one_database:767 - Database complete: q=2.0063 (target=2.0000), single_acc=0.573, cross_acc=0.792
+2026-03-04 03:06:52.413 | INFO     | generate_dataset:generate_one_database:711 - Generating database: target_q=5.0000, seed=1, bucket=0
+2026-03-04 03:06:52.456 | DEBUG    | generate_dataset:simulated_annealing_graph:295 -   SA converged at iter 108: q=4.9848 (target=5.0000)
+2026-03-04 03:06:52.457 | INFO     | generate_dataset:simulated_annealing_graph:356 -   SA result (target_q=5.0000, seed=1): achieved q=4.9848, error=0.0152
+2026-03-04 03:06:52.518 | INFO     | generate_dataset:plant_signal:490 -   Signal: source=table_4 → target=table_5, path=['table_4', 'table_5']
+2026-03-04 03:06:52.520 | INFO     | generate_dataset:plant_signal:542 -   FK coverage: 1382/2043 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:06:52.585 | INFO     | generate_dataset:verify_signal_quality:695 -   Accuracy: single-table=0.554, cross-table=0.794, gap=0.241
+2026-03-04 03:06:52.587 | INFO     | generate_dataset:generate_one_database:767 - Database complete: q=4.9848 (target=5.0000), single_acc=0.554, cross_acc=0.794
+2026-03-04 03:07:30.250 | INFO     | __main__:<module>:65 - Hardware: 4 CPUs, 32.0 GB RAM
+2026-03-04 03:07:30.252 | INFO     | __main__:calibrate_q_range:156 - Calibrating q range with 50000 random graphs...
+2026-03-04 03:07:32.234 | INFO     | __main__:calibrate_q_range:173 -   Calibration progress: 10000/50000, valid q values: 10000
+2026-03-04 03:07:34.195 | INFO     | __main__:calibrate_q_range:173 -   Calibration progress: 20000/50000, valid q values: 20000
+2026-03-04 03:07:36.163 | INFO     | __main__:calibrate_q_range:173 -   Calibration progress: 30000/50000, valid q values: 30000
+2026-03-04 03:07:38.144 | INFO     | __main__:calibrate_q_range:173 -   Calibration progress: 40000/50000, valid q values: 40000
+2026-03-04 03:07:40.111 | INFO     | __main__:calibrate_q_range:173 -   Calibration progress: 50000/50000, valid q values: 50000
+2026-03-04 03:07:40.113 | INFO     | __main__:calibrate_q_range:181 - Calibration complete: 50000 valid graphs out of 50000
+2026-03-04 03:07:40.114 | INFO     | __main__:calibrate_q_range:182 -   q range: [0.3371, 18.9689]
+2026-03-04 03:07:40.116 | INFO     | __main__:calibrate_q_range:183 -   q median: 2.1213, mean: 2.7770
+2026-03-04 03:07:40.119 | INFO     | __main__:calibrate_q_range:184 -   q percentiles: 5%=0.9061, 25%=1.4564, 75%=3.2693, 95%=7.1478
+2026-03-04 03:07:40.120 | INFO     | __main__:calibrate_q_range:197 - Target q values: ['0.0000', '2.0199', '4.0398', '6.0597', '8.0796', '10.0995']
+2026-03-04 03:07:40.121 | INFO     | __main__:main:832 - Calibration took 9.9s
+2026-03-04 03:07:40.122 | INFO     | __main__:main:842 - Generating 18 database instances...
+2026-03-04 03:07:40.124 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=0.0000, seed=1, bucket=0
+2026-03-04 03:07:40.125 | INFO     | __main__:generate_layered_dag:239 -   Layered DAG (seed=1): q=0.000000, edges=11
+2026-03-04 03:07:40.174 | INFO     | __main__:plant_signal:490 -   Signal: source=table_5 → target=table_7, path=['table_5', 'table_7']
+2026-03-04 03:07:40.176 | INFO     | __main__:plant_signal:542 -   FK coverage: 1175/1685 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:07:40.238 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.559, cross-table=0.800, gap=0.241
+2026-03-04 03:07:40.239 | INFO     | __main__:generate_one_database:767 - Database complete: q=0.0000 (target=0.0000), single_acc=0.559, cross_acc=0.800
+2026-03-04 03:07:40.279 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=0.0000, seed=2, bucket=0
+2026-03-04 03:07:40.282 | INFO     | __main__:generate_layered_dag:239 -   Layered DAG (seed=2): q=0.000000, edges=11
+2026-03-04 03:07:40.347 | INFO     | __main__:plant_signal:490 -   Signal: source=table_5 → target=table_7, path=['table_5', 'table_7']
+2026-03-04 03:07:40.349 | INFO     | __main__:plant_signal:542 -   FK coverage: 1157/1427 target rows have source rows, avg=1.9 source/target
+2026-03-04 03:07:40.407 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.558, cross-table=0.822, gap=0.264
+2026-03-04 03:07:40.409 | INFO     | __main__:generate_one_database:767 - Database complete: q=0.0000 (target=0.0000), single_acc=0.558, cross_acc=0.822
+2026-03-04 03:07:40.443 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=0.0000, seed=3, bucket=0
+2026-03-04 03:07:40.445 | INFO     | __main__:generate_layered_dag:239 -   Layered DAG (seed=3): q=0.348155, edges=11
+2026-03-04 03:07:40.513 | INFO     | __main__:plant_signal:490 -   Signal: source=table_5 → target=table_7, path=['table_5', 'table_7']
+2026-03-04 03:07:40.514 | INFO     | __main__:plant_signal:542 -   FK coverage: 1193/1575 target rows have source rows, avg=1.9 source/target
+2026-03-04 03:07:40.570 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.545, cross-table=0.797, gap=0.252
+2026-03-04 03:07:40.572 | INFO     | __main__:generate_one_database:767 - Database complete: q=0.3482 (target=0.0000), single_acc=0.545, cross_acc=0.797
+2026-03-04 03:07:40.602 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=2.0199, seed=101, bucket=1
+2026-03-04 03:07:40.628 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 65: q=2.0485 (target=2.0199)
+2026-03-04 03:07:40.630 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=2.0199, seed=101): achieved q=2.0485, error=0.0286
+2026-03-04 03:07:40.690 | INFO     | __main__:plant_signal:490 -   Signal: source=table_4 → target=table_5, path=['table_4', 'table_5']
+2026-03-04 03:07:40.692 | INFO     | __main__:plant_signal:542 -   FK coverage: 1419/2236 target rows have source rows, avg=1.6 source/target
+2026-03-04 03:07:40.758 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.562, cross-table=0.780, gap=0.218
+2026-03-04 03:07:40.759 | INFO     | __main__:generate_one_database:767 - Database complete: q=2.0485 (target=2.0199), single_acc=0.562, cross_acc=0.780
+2026-03-04 03:07:40.790 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=2.0199, seed=102, bucket=1
+2026-03-04 03:07:40.800 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 30: q=2.0000 (target=2.0199)
+2026-03-04 03:07:40.809 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=2.0199, seed=102): achieved q=2.0000, error=0.0199
+2026-03-04 03:07:40.872 | INFO     | __main__:plant_signal:490 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:07:40.874 | INFO     | __main__:plant_signal:542 -   FK coverage: 1045/1489 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:07:40.930 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.568, cross-table=0.786, gap=0.219
+2026-03-04 03:07:40.932 | INFO     | __main__:generate_one_database:767 - Database complete: q=2.0000 (target=2.0199), single_acc=0.568, cross_acc=0.786
+2026-03-04 03:07:40.963 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=2.0199, seed=103, bucket=1
+2026-03-04 03:07:40.978 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 42: q=2.0101 (target=2.0199)
+2026-03-04 03:07:40.980 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=2.0199, seed=103): achieved q=2.0101, error=0.0098
+2026-03-04 03:07:41.045 | INFO     | __main__:plant_signal:490 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:07:41.046 | INFO     | __main__:plant_signal:542 -   FK coverage: 1116/1658 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:07:41.103 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.595, cross-table=0.794, gap=0.199
+2026-03-04 03:07:41.108 | INFO     | __main__:generate_one_database:767 - Database complete: q=2.0101 (target=2.0199), single_acc=0.595, cross_acc=0.794
+2026-03-04 03:07:41.141 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=4.0398, seed=201, bucket=2
+2026-03-04 03:07:41.196 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 150: q=4.0577 (target=4.0398)
+2026-03-04 03:07:41.198 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=4.0398, seed=201): achieved q=4.0577, error=0.0179
+2026-03-04 03:07:41.247 | INFO     | __main__:plant_signal:490 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:07:41.249 | INFO     | __main__:plant_signal:542 -   FK coverage: 1118/1578 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:07:41.304 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.568, cross-table=0.797, gap=0.229
+2026-03-04 03:07:41.309 | INFO     | __main__:generate_one_database:767 - Database complete: q=4.0577 (target=4.0398), single_acc=0.568, cross_acc=0.797
+2026-03-04 03:07:41.342 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=4.0398, seed=202, bucket=2
+2026-03-04 03:07:41.379 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 124: q=4.0452 (target=4.0398)
+2026-03-04 03:07:41.380 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=4.0398, seed=202): achieved q=4.0452, error=0.0054
+2026-03-04 03:07:41.435 | INFO     | __main__:plant_signal:490 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:07:41.437 | INFO     | __main__:plant_signal:542 -   FK coverage: 1075/1606 target rows have source rows, avg=1.6 source/target
+2026-03-04 03:07:41.492 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.550, cross-table=0.780, gap=0.230
+2026-03-04 03:07:41.493 | INFO     | __main__:generate_one_database:767 - Database complete: q=4.0452 (target=4.0398), single_acc=0.550, cross_acc=0.780
+2026-03-04 03:07:41.527 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=4.0398, seed=203, bucket=2
+2026-03-04 03:07:41.549 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 67: q=4.0676 (target=4.0398)
+2026-03-04 03:07:41.551 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=4.0398, seed=203): achieved q=4.0676, error=0.0278
+2026-03-04 03:07:41.611 | INFO     | __main__:plant_signal:490 -   Signal: source=table_5 → target=table_7, path=['table_5', 'table_7']
+2026-03-04 03:07:41.613 | INFO     | __main__:plant_signal:542 -   FK coverage: 1082/1469 target rows have source rows, avg=1.9 source/target
+2026-03-04 03:07:41.670 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.577, cross-table=0.816, gap=0.240
+2026-03-04 03:07:41.671 | INFO     | __main__:generate_one_database:767 - Database complete: q=4.0676 (target=4.0398), single_acc=0.577, cross_acc=0.816
+2026-03-04 03:07:41.706 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=6.0597, seed=301, bucket=3
+2026-03-04 03:07:41.752 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 110: q=6.0790 (target=6.0597)
+2026-03-04 03:07:41.753 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=6.0597, seed=301): achieved q=6.0790, error=0.0193
+2026-03-04 03:07:41.806 | INFO     | __main__:plant_signal:490 -   Signal: source=table_4 → target=table_5, path=['table_4', 'table_5']
+2026-03-04 03:07:41.809 | INFO     | __main__:plant_signal:542 -   FK coverage: 1445/2104 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:07:41.880 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.572, cross-table=0.787, gap=0.214
+2026-03-04 03:07:41.885 | INFO     | __main__:generate_one_database:767 - Database complete: q=6.0790 (target=6.0597), single_acc=0.572, cross_acc=0.787
+2026-03-04 03:07:41.928 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=6.0597, seed=302, bucket=3
+2026-03-04 03:07:41.977 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 106: q=6.0790 (target=6.0597)
+2026-03-04 03:07:41.979 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=6.0597, seed=302): achieved q=6.0790, error=0.0193
+2026-03-04 03:07:42.029 | INFO     | __main__:plant_signal:490 -   Signal: source=table_5 → target=table_7, path=['table_5', 'table_7']
+2026-03-04 03:07:42.031 | INFO     | __main__:plant_signal:542 -   FK coverage: 1210/1567 target rows have source rows, avg=1.9 source/target
+2026-03-04 03:07:42.092 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.546, cross-table=0.819, gap=0.274
+2026-03-04 03:07:42.093 | INFO     | __main__:generate_one_database:767 - Database complete: q=6.0790 (target=6.0597), single_acc=0.546, cross_acc=0.819
+2026-03-04 03:07:42.134 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=6.0597, seed=303, bucket=3
+2026-03-04 03:07:42.178 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 114: q=6.0753 (target=6.0597)
+2026-03-04 03:07:42.179 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=6.0597, seed=303): achieved q=6.0753, error=0.0156
+2026-03-04 03:07:42.231 | INFO     | __main__:plant_signal:490 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:07:42.233 | INFO     | __main__:plant_signal:542 -   FK coverage: 1044/1482 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:07:42.286 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.553, cross-table=0.781, gap=0.227
+2026-03-04 03:07:42.287 | INFO     | __main__:generate_one_database:767 - Database complete: q=6.0753 (target=6.0597), single_acc=0.553, cross_acc=0.781
+2026-03-04 03:07:42.329 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=8.0796, seed=401, bucket=4
+2026-03-04 03:07:42.373 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 68: q=8.0566 (target=8.0796)
+2026-03-04 03:07:42.375 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=8.0796, seed=401): achieved q=8.0566, error=0.0230
+2026-03-04 03:07:42.428 | INFO     | __main__:plant_signal:490 -   Signal: source=table_5 → target=table_6, path=['table_5', 'table_6']
+2026-03-04 03:07:42.430 | INFO     | __main__:plant_signal:542 -   FK coverage: 1253/1909 target rows have source rows, avg=1.6 source/target
+2026-03-04 03:07:42.493 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.555, cross-table=0.784, gap=0.229
+2026-03-04 03:07:42.495 | INFO     | __main__:generate_one_database:767 - Database complete: q=8.0566 (target=8.0796), single_acc=0.555, cross_acc=0.784
+2026-03-04 03:07:42.537 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=8.0796, seed=402, bucket=4
+2026-03-04 03:07:42.836 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 675: q=8.0679 (target=8.0796)
+2026-03-04 03:07:42.837 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=8.0796, seed=402): achieved q=8.0679, error=0.0117
+2026-03-04 03:07:42.885 | INFO     | __main__:plant_signal:490 -   Signal: source=table_4 → target=table_5, path=['table_4', 'table_5']
+2026-03-04 03:07:42.887 | INFO     | __main__:plant_signal:542 -   FK coverage: 1478/2072 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:07:42.954 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.567, cross-table=0.807, gap=0.240
+2026-03-04 03:07:42.955 | INFO     | __main__:generate_one_database:767 - Database complete: q=8.0679 (target=8.0796), single_acc=0.567, cross_acc=0.807
+2026-03-04 03:07:43.004 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=8.0796, seed=403, bucket=4
+2026-03-04 03:07:43.203 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 355: q=8.0566 (target=8.0796)
+2026-03-04 03:07:43.209 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=8.0796, seed=403): achieved q=8.0566, error=0.0230
+2026-03-04 03:07:43.257 | INFO     | __main__:plant_signal:490 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:07:43.259 | INFO     | __main__:plant_signal:542 -   FK coverage: 1144/1669 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:07:43.317 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.574, cross-table=0.788, gap=0.214
+2026-03-04 03:07:43.318 | INFO     | __main__:generate_one_database:767 - Database complete: q=8.0566 (target=8.0796), single_acc=0.574, cross_acc=0.788
+2026-03-04 03:07:43.364 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=10.0995, seed=501, bucket=5
+2026-03-04 03:07:43.368 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 4: q=10.0905 (target=10.0995)
+2026-03-04 03:07:43.370 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=10.0995, seed=501): achieved q=10.0905, error=0.0090
+2026-03-04 03:07:43.432 | INFO     | __main__:plant_signal:490 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:07:43.434 | INFO     | __main__:plant_signal:542 -   FK coverage: 1039/1568 target rows have source rows, avg=1.6 source/target
+2026-03-04 03:07:43.490 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.537, cross-table=0.774, gap=0.237
+2026-03-04 03:07:43.493 | INFO     | __main__:generate_one_database:767 - Database complete: q=10.0905 (target=10.0995), single_acc=0.537, cross_acc=0.774
+2026-03-04 03:07:43.532 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=10.0995, seed=502, bucket=5
+2026-03-04 03:07:43.642 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 166: q=10.1040 (target=10.0995)
+2026-03-04 03:07:43.644 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=10.0995, seed=502): achieved q=10.1040, error=0.0045
+2026-03-04 03:07:43.691 | INFO     | __main__:plant_signal:490 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:07:43.693 | INFO     | __main__:plant_signal:542 -   FK coverage: 1090/1540 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:07:43.764 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.570, cross-table=0.795, gap=0.225
+2026-03-04 03:07:43.766 | INFO     | __main__:generate_one_database:767 - Database complete: q=10.1040 (target=10.0995), single_acc=0.570, cross_acc=0.795
+2026-03-04 03:07:43.809 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=10.0995, seed=503, bucket=5
+2026-03-04 03:07:43.859 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 67: q=10.0815 (target=10.0995)
+2026-03-04 03:07:43.861 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=10.0995, seed=503): achieved q=10.0815, error=0.0180
+2026-03-04 03:07:43.910 | INFO     | __main__:plant_signal:490 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:07:43.912 | INFO     | __main__:plant_signal:542 -   FK coverage: 1111/1554 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:07:43.974 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.564, cross-table=0.801, gap=0.237
+2026-03-04 03:07:43.979 | INFO     | __main__:generate_one_database:767 - Database complete: q=10.0815 (target=10.0995), single_acc=0.564, cross_acc=0.800
+2026-03-04 03:07:44.033 | INFO     | __main__:main:851 - Generation took 3.9s total
+2026-03-04 03:07:44.034 | INFO     | __main__:main:854 - Assembling output files...
+2026-03-04 03:07:44.036 | ERROR    | __main__:<module>:904 - An error has been caught in function '<module>', process 'MainProcess' (1621), thread 'MainThread' (140120718904192):
+Traceback (most recent call last):
+
+> File "/workspace/runs/run__20260304_021914/3_invention_loop/iter_1/gen_art/data_id3_it1__opus/generate_dataset.py", line 904, in <module>
+    main()
+    └ <function main at 0x7f70392f49d0>
+
+  File "/workspace/runs/run__20260304_021914/3_invention_loop/iter_1/gen_art/data_id3_it1__opus/generate_dataset.py", line 857, in main
+    save_json(all_examples, OUTPUT_DIR / "data_out.json", "full dataset")
+    │         │             └ PosixPath('.')
+    │         └ [{'input': {'schema': {'num_tables': 8, 'num_edges': 11, 'tables': {'table_0': {'num_rows': np.int64(3642), 'columns': ['id',...
+    └ <function save_json at 0x7f70392f4c10>
+
+  File "/workspace/runs/run__20260304_021914/3_invention_loop/iter_1/gen_art/data_id3_it1__opus/generate_dataset.py", line 806, in save_json
+    "input": json.dumps(ex["input"]),
+             │    │     └ {'input': {'schema': {'num_tables': 8, 'num_edges': 11, 'tables': {'table_0': {'num_rows': np.int64(3642), 'columns': ['id', ...
+             │    └ <function dumps at 0x7f7065753f40>
+             └ <module 'json' from '/usr/local/lib/python3.10/json/__init__.py'>
+
+  File "/usr/local/lib/python3.10/json/__init__.py", line 231, in dumps
+    return _default_encoder.encode(obj)
+           │                │      └ {'schema': {'num_tables': 8, 'num_edges': 11, 'tables': {'table_0': {'num_rows': np.int64(3642), 'columns': ['id', 'feat_0', ...
+           │                └ <function JSONEncoder.encode at 0x7f7065753490>
+           └ <json.encoder.JSONEncoder object at 0x7f706576d6c0>
+  File "/usr/local/lib/python3.10/json/encoder.py", line 199, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             │    │          └ {'schema': {'num_tables': 8, 'num_edges': 11, 'tables': {'table_0': {'num_rows': np.int64(3642), 'columns': ['id', 'feat_0', ...
+             │    └ <function JSONEncoder.iterencode at 0x7f7065753520>
+             └ <json.encoder.JSONEncoder object at 0x7f706576d6c0>
+  File "/usr/local/lib/python3.10/json/encoder.py", line 257, in iterencode
+    return _iterencode(o, 0)
+           │           └ {'schema': {'num_tables': 8, 'num_edges': 11, 'tables': {'table_0': {'num_rows': np.int64(3642), 'columns': ['id', 'feat_0', ...
+           └ <_json.Encoder object at 0x7f70392d64a0>
+  File "/usr/local/lib/python3.10/json/encoder.py", line 179, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+
+TypeError: Object of type int64 is not JSON serializable
+2026-03-04 03:08:31.824 | INFO     | __main__:<module>:65 - Hardware: 4 CPUs, 32.0 GB RAM
+2026-03-04 03:08:31.826 | INFO     | __main__:calibrate_q_range:156 - Calibrating q range with 50000 random graphs...
+2026-03-04 03:08:33.814 | INFO     | __main__:calibrate_q_range:173 -   Calibration progress: 10000/50000, valid q values: 10000
+2026-03-04 03:08:35.771 | INFO     | __main__:calibrate_q_range:173 -   Calibration progress: 20000/50000, valid q values: 20000
+2026-03-04 03:08:37.702 | INFO     | __main__:calibrate_q_range:173 -   Calibration progress: 30000/50000, valid q values: 30000
+2026-03-04 03:08:39.684 | INFO     | __main__:calibrate_q_range:173 -   Calibration progress: 40000/50000, valid q values: 40000
+2026-03-04 03:08:41.631 | INFO     | __main__:calibrate_q_range:173 -   Calibration progress: 50000/50000, valid q values: 50000
+2026-03-04 03:08:41.634 | INFO     | __main__:calibrate_q_range:181 - Calibration complete: 50000 valid graphs out of 50000
+2026-03-04 03:08:41.635 | INFO     | __main__:calibrate_q_range:182 -   q range: [0.3371, 18.9689]
+2026-03-04 03:08:41.636 | INFO     | __main__:calibrate_q_range:183 -   q median: 2.1213, mean: 2.7770
+2026-03-04 03:08:41.639 | INFO     | __main__:calibrate_q_range:184 -   q percentiles: 5%=0.9061, 25%=1.4564, 75%=3.2693, 95%=7.1478
+2026-03-04 03:08:41.641 | INFO     | __main__:calibrate_q_range:197 - Target q values: ['0.0000', '2.0199', '4.0398', '6.0597', '8.0796', '10.0995']
+2026-03-04 03:08:41.642 | INFO     | __main__:main:849 - Calibration took 9.8s
+2026-03-04 03:08:41.643 | INFO     | __main__:main:859 - Generating 18 database instances...
+2026-03-04 03:08:41.644 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=0.0000, seed=1, bucket=0
+2026-03-04 03:08:41.646 | INFO     | __main__:generate_layered_dag:239 -   Layered DAG (seed=1): q=0.000000, edges=11
+2026-03-04 03:08:41.694 | INFO     | __main__:plant_signal:490 -   Signal: source=table_5 → target=table_7, path=['table_5', 'table_7']
+2026-03-04 03:08:41.696 | INFO     | __main__:plant_signal:542 -   FK coverage: 1175/1685 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:08:41.757 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.559, cross-table=0.800, gap=0.241
+2026-03-04 03:08:41.759 | INFO     | __main__:generate_one_database:767 - Database complete: q=0.0000 (target=0.0000), single_acc=0.559, cross_acc=0.800
+2026-03-04 03:08:41.796 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=0.0000, seed=2, bucket=0
+2026-03-04 03:08:41.800 | INFO     | __main__:generate_layered_dag:239 -   Layered DAG (seed=2): q=0.000000, edges=11
+2026-03-04 03:08:41.870 | INFO     | __main__:plant_signal:490 -   Signal: source=table_5 → target=table_7, path=['table_5', 'table_7']
+2026-03-04 03:08:41.873 | INFO     | __main__:plant_signal:542 -   FK coverage: 1157/1427 target rows have source rows, avg=1.9 source/target
+2026-03-04 03:08:41.930 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.558, cross-table=0.822, gap=0.264
+2026-03-04 03:08:41.932 | INFO     | __main__:generate_one_database:767 - Database complete: q=0.0000 (target=0.0000), single_acc=0.558, cross_acc=0.822
+2026-03-04 03:08:41.962 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=0.0000, seed=3, bucket=0
+2026-03-04 03:08:41.964 | INFO     | __main__:generate_layered_dag:239 -   Layered DAG (seed=3): q=0.348155, edges=11
+2026-03-04 03:08:42.032 | INFO     | __main__:plant_signal:490 -   Signal: source=table_5 → target=table_7, path=['table_5', 'table_7']
+2026-03-04 03:08:42.034 | INFO     | __main__:plant_signal:542 -   FK coverage: 1193/1575 target rows have source rows, avg=1.9 source/target
+2026-03-04 03:08:42.091 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.545, cross-table=0.797, gap=0.252
+2026-03-04 03:08:42.092 | INFO     | __main__:generate_one_database:767 - Database complete: q=0.3482 (target=0.0000), single_acc=0.545, cross_acc=0.797
+2026-03-04 03:08:42.120 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=2.0199, seed=101, bucket=1
+2026-03-04 03:08:42.142 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 65: q=2.0485 (target=2.0199)
+2026-03-04 03:08:42.144 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=2.0199, seed=101): achieved q=2.0485, error=0.0286
+2026-03-04 03:08:42.206 | INFO     | __main__:plant_signal:490 -   Signal: source=table_4 → target=table_5, path=['table_4', 'table_5']
+2026-03-04 03:08:42.209 | INFO     | __main__:plant_signal:542 -   FK coverage: 1419/2236 target rows have source rows, avg=1.6 source/target
+2026-03-04 03:08:42.278 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.562, cross-table=0.780, gap=0.218
+2026-03-04 03:08:42.279 | INFO     | __main__:generate_one_database:767 - Database complete: q=2.0485 (target=2.0199), single_acc=0.562, cross_acc=0.780
+2026-03-04 03:08:42.313 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=2.0199, seed=102, bucket=1
+2026-03-04 03:08:42.323 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 30: q=2.0000 (target=2.0199)
+2026-03-04 03:08:42.325 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=2.0199, seed=102): achieved q=2.0000, error=0.0199
+2026-03-04 03:08:42.388 | INFO     | __main__:plant_signal:490 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:08:42.390 | INFO     | __main__:plant_signal:542 -   FK coverage: 1045/1489 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:08:42.445 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.568, cross-table=0.786, gap=0.219
+2026-03-04 03:08:42.447 | INFO     | __main__:generate_one_database:767 - Database complete: q=2.0000 (target=2.0199), single_acc=0.568, cross_acc=0.786
+2026-03-04 03:08:42.482 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=2.0199, seed=103, bucket=1
+2026-03-04 03:08:42.498 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 42: q=2.0101 (target=2.0199)
+2026-03-04 03:08:42.500 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=2.0199, seed=103): achieved q=2.0101, error=0.0098
+2026-03-04 03:08:42.566 | INFO     | __main__:plant_signal:490 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:08:42.567 | INFO     | __main__:plant_signal:542 -   FK coverage: 1116/1658 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:08:42.623 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.595, cross-table=0.794, gap=0.199
+2026-03-04 03:08:42.625 | INFO     | __main__:generate_one_database:767 - Database complete: q=2.0101 (target=2.0199), single_acc=0.595, cross_acc=0.794
+2026-03-04 03:08:42.660 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=4.0398, seed=201, bucket=2
+2026-03-04 03:08:42.716 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 150: q=4.0577 (target=4.0398)
+2026-03-04 03:08:42.718 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=4.0398, seed=201): achieved q=4.0577, error=0.0179
+2026-03-04 03:08:42.766 | INFO     | __main__:plant_signal:490 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:08:42.768 | INFO     | __main__:plant_signal:542 -   FK coverage: 1118/1578 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:08:42.823 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.568, cross-table=0.797, gap=0.229
+2026-03-04 03:08:42.825 | INFO     | __main__:generate_one_database:767 - Database complete: q=4.0577 (target=4.0398), single_acc=0.568, cross_acc=0.797
+2026-03-04 03:08:42.859 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=4.0398, seed=202, bucket=2
+2026-03-04 03:08:42.896 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 124: q=4.0452 (target=4.0398)
+2026-03-04 03:08:42.898 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=4.0398, seed=202): achieved q=4.0452, error=0.0054
+2026-03-04 03:08:42.952 | INFO     | __main__:plant_signal:490 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:08:42.954 | INFO     | __main__:plant_signal:542 -   FK coverage: 1075/1606 target rows have source rows, avg=1.6 source/target
+2026-03-04 03:08:43.010 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.550, cross-table=0.780, gap=0.230
+2026-03-04 03:08:43.012 | INFO     | __main__:generate_one_database:767 - Database complete: q=4.0452 (target=4.0398), single_acc=0.550, cross_acc=0.780
+2026-03-04 03:08:43.048 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=4.0398, seed=203, bucket=2
+2026-03-04 03:08:43.070 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 67: q=4.0676 (target=4.0398)
+2026-03-04 03:08:43.072 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=4.0398, seed=203): achieved q=4.0676, error=0.0278
+2026-03-04 03:08:43.131 | INFO     | __main__:plant_signal:490 -   Signal: source=table_5 → target=table_7, path=['table_5', 'table_7']
+2026-03-04 03:08:43.133 | INFO     | __main__:plant_signal:542 -   FK coverage: 1082/1469 target rows have source rows, avg=1.9 source/target
+2026-03-04 03:08:43.189 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.577, cross-table=0.816, gap=0.240
+2026-03-04 03:08:43.192 | INFO     | __main__:generate_one_database:767 - Database complete: q=4.0676 (target=4.0398), single_acc=0.577, cross_acc=0.816
+2026-03-04 03:08:43.231 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=6.0597, seed=301, bucket=3
+2026-03-04 03:08:43.276 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 110: q=6.0790 (target=6.0597)
+2026-03-04 03:08:43.278 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=6.0597, seed=301): achieved q=6.0790, error=0.0193
+2026-03-04 03:08:43.328 | INFO     | __main__:plant_signal:490 -   Signal: source=table_4 → target=table_5, path=['table_4', 'table_5']
+2026-03-04 03:08:43.330 | INFO     | __main__:plant_signal:542 -   FK coverage: 1445/2104 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:08:43.399 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.572, cross-table=0.787, gap=0.214
+2026-03-04 03:08:43.408 | INFO     | __main__:generate_one_database:767 - Database complete: q=6.0790 (target=6.0597), single_acc=0.572, cross_acc=0.787
+2026-03-04 03:08:43.446 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=6.0597, seed=302, bucket=3
+2026-03-04 03:08:43.495 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 106: q=6.0790 (target=6.0597)
+2026-03-04 03:08:43.497 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=6.0597, seed=302): achieved q=6.0790, error=0.0193
+2026-03-04 03:08:43.546 | INFO     | __main__:plant_signal:490 -   Signal: source=table_5 → target=table_7, path=['table_5', 'table_7']
+2026-03-04 03:08:43.548 | INFO     | __main__:plant_signal:542 -   FK coverage: 1210/1567 target rows have source rows, avg=1.9 source/target
+2026-03-04 03:08:43.607 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.546, cross-table=0.819, gap=0.274
+2026-03-04 03:08:43.608 | INFO     | __main__:generate_one_database:767 - Database complete: q=6.0790 (target=6.0597), single_acc=0.546, cross_acc=0.819
+2026-03-04 03:08:43.642 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=6.0597, seed=303, bucket=3
+2026-03-04 03:08:43.685 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 114: q=6.0753 (target=6.0597)
+2026-03-04 03:08:43.687 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=6.0597, seed=303): achieved q=6.0753, error=0.0156
+2026-03-04 03:08:43.739 | INFO     | __main__:plant_signal:490 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:08:43.741 | INFO     | __main__:plant_signal:542 -   FK coverage: 1044/1482 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:08:43.794 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.553, cross-table=0.781, gap=0.227
+2026-03-04 03:08:43.796 | INFO     | __main__:generate_one_database:767 - Database complete: q=6.0753 (target=6.0597), single_acc=0.553, cross_acc=0.781
+2026-03-04 03:08:43.829 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=8.0796, seed=401, bucket=4
+2026-03-04 03:08:43.871 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 68: q=8.0566 (target=8.0796)
+2026-03-04 03:08:43.873 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=8.0796, seed=401): achieved q=8.0566, error=0.0230
+2026-03-04 03:08:43.927 | INFO     | __main__:plant_signal:490 -   Signal: source=table_5 → target=table_6, path=['table_5', 'table_6']
+2026-03-04 03:08:43.930 | INFO     | __main__:plant_signal:542 -   FK coverage: 1253/1909 target rows have source rows, avg=1.6 source/target
+2026-03-04 03:08:43.994 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.555, cross-table=0.784, gap=0.229
+2026-03-04 03:08:43.995 | INFO     | __main__:generate_one_database:767 - Database complete: q=8.0566 (target=8.0796), single_acc=0.555, cross_acc=0.784
+2026-03-04 03:08:44.033 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=8.0796, seed=402, bucket=4
+2026-03-04 03:08:44.332 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 675: q=8.0679 (target=8.0796)
+2026-03-04 03:08:44.334 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=8.0796, seed=402): achieved q=8.0679, error=0.0117
+2026-03-04 03:08:44.384 | INFO     | __main__:plant_signal:490 -   Signal: source=table_4 → target=table_5, path=['table_4', 'table_5']
+2026-03-04 03:08:44.387 | INFO     | __main__:plant_signal:542 -   FK coverage: 1478/2072 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:08:44.453 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.567, cross-table=0.807, gap=0.240
+2026-03-04 03:08:44.455 | INFO     | __main__:generate_one_database:767 - Database complete: q=8.0679 (target=8.0796), single_acc=0.567, cross_acc=0.807
+2026-03-04 03:08:44.496 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=8.0796, seed=403, bucket=4
+2026-03-04 03:08:44.687 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 355: q=8.0566 (target=8.0796)
+2026-03-04 03:08:44.692 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=8.0796, seed=403): achieved q=8.0566, error=0.0230
+2026-03-04 03:08:44.739 | INFO     | __main__:plant_signal:490 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:08:44.741 | INFO     | __main__:plant_signal:542 -   FK coverage: 1144/1669 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:08:44.798 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.574, cross-table=0.788, gap=0.214
+2026-03-04 03:08:44.800 | INFO     | __main__:generate_one_database:767 - Database complete: q=8.0566 (target=8.0796), single_acc=0.574, cross_acc=0.788
+2026-03-04 03:08:44.845 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=10.0995, seed=501, bucket=5
+2026-03-04 03:08:44.849 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 4: q=10.0905 (target=10.0995)
+2026-03-04 03:08:44.851 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=10.0995, seed=501): achieved q=10.0905, error=0.0090
+2026-03-04 03:08:44.914 | INFO     | __main__:plant_signal:490 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:08:44.915 | INFO     | __main__:plant_signal:542 -   FK coverage: 1039/1568 target rows have source rows, avg=1.6 source/target
+2026-03-04 03:08:44.972 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.537, cross-table=0.774, gap=0.237
+2026-03-04 03:08:44.973 | INFO     | __main__:generate_one_database:767 - Database complete: q=10.0905 (target=10.0995), single_acc=0.537, cross_acc=0.774
+2026-03-04 03:08:45.007 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=10.0995, seed=502, bucket=5
+2026-03-04 03:08:45.119 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 166: q=10.1040 (target=10.0995)
+2026-03-04 03:08:45.121 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=10.0995, seed=502): achieved q=10.1040, error=0.0045
+2026-03-04 03:08:45.167 | INFO     | __main__:plant_signal:490 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:08:45.170 | INFO     | __main__:plant_signal:542 -   FK coverage: 1090/1540 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:08:45.224 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.570, cross-table=0.795, gap=0.225
+2026-03-04 03:08:45.226 | INFO     | __main__:generate_one_database:767 - Database complete: q=10.1040 (target=10.0995), single_acc=0.570, cross_acc=0.795
+2026-03-04 03:08:45.267 | INFO     | __main__:generate_one_database:711 - Generating database: target_q=10.0995, seed=503, bucket=5
+2026-03-04 03:08:45.316 | DEBUG    | __main__:simulated_annealing_graph:295 -   SA converged at iter 67: q=10.0815 (target=10.0995)
+2026-03-04 03:08:45.318 | INFO     | __main__:simulated_annealing_graph:356 -   SA result (target_q=10.0995, seed=503): achieved q=10.0815, error=0.0180
+2026-03-04 03:08:45.367 | INFO     | __main__:plant_signal:490 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:08:45.369 | INFO     | __main__:plant_signal:542 -   FK coverage: 1111/1554 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:08:45.425 | INFO     | __main__:verify_signal_quality:695 -   Accuracy: single-table=0.564, cross-table=0.801, gap=0.237
+2026-03-04 03:08:45.430 | INFO     | __main__:generate_one_database:767 - Database complete: q=10.0815 (target=10.0995), single_acc=0.564, cross_acc=0.800
+2026-03-04 03:08:45.470 | INFO     | __main__:main:868 - Generation took 3.8s total
+2026-03-04 03:08:45.472 | INFO     | __main__:main:871 - Assembling output files...
+2026-03-04 03:08:46.395 | INFO     | __main__:save_json:834 - Saved full dataset: data_out.json (65.3 MB, 18 examples)
+2026-03-04 03:08:46.832 | INFO     | __main__:save_json:834 - Saved mini dataset: data_out_mini.json (1.7 MB, 6 examples)
+2026-03-04 03:08:46.979 | INFO     | __main__:save_json:834 - Saved preview dataset: data_out_preview.json (0.1 MB, 2 examples)
+2026-03-04 03:08:46.981 | INFO     | __main__:main:903 - Total time: 15.2s
+2026-03-04 03:08:46.982 | INFO     | __main__:main:906 - === SUMMARY ===
+2026-03-04 03:08:46.983 | INFO     | __main__:main:908 -   q_bucket=0, seed=1, target_q=0.0000, actual_q=0.0000, error=0.0000, single=0.559, cross=0.800, gap=0.241
+2026-03-04 03:08:46.984 | INFO     | __main__:main:908 -   q_bucket=0, seed=2, target_q=0.0000, actual_q=0.0000, error=0.0000, single=0.558, cross=0.822, gap=0.264
+2026-03-04 03:08:46.986 | INFO     | __main__:main:908 -   q_bucket=0, seed=3, target_q=0.0000, actual_q=0.3482, error=0.3482, single=0.545, cross=0.797, gap=0.252
+2026-03-04 03:08:46.987 | INFO     | __main__:main:908 -   q_bucket=1, seed=101, target_q=2.0199, actual_q=2.0485, error=0.0286, single=0.562, cross=0.780, gap=0.218
+2026-03-04 03:08:46.988 | INFO     | __main__:main:908 -   q_bucket=1, seed=102, target_q=2.0199, actual_q=2.0000, error=0.0199, single=0.568, cross=0.786, gap=0.219
+2026-03-04 03:08:46.989 | INFO     | __main__:main:908 -   q_bucket=1, seed=103, target_q=2.0199, actual_q=2.0101, error=0.0098, single=0.595, cross=0.794, gap=0.199
+2026-03-04 03:08:46.989 | INFO     | __main__:main:908 -   q_bucket=2, seed=201, target_q=4.0398, actual_q=4.0577, error=0.0179, single=0.568, cross=0.797, gap=0.229
+2026-03-04 03:08:46.991 | INFO     | __main__:main:908 -   q_bucket=2, seed=202, target_q=4.0398, actual_q=4.0452, error=0.0054, single=0.550, cross=0.780, gap=0.230
+2026-03-04 03:08:46.992 | INFO     | __main__:main:908 -   q_bucket=2, seed=203, target_q=4.0398, actual_q=4.0676, error=0.0278, single=0.577, cross=0.816, gap=0.240
+2026-03-04 03:08:46.993 | INFO     | __main__:main:908 -   q_bucket=3, seed=301, target_q=6.0597, actual_q=6.0790, error=0.0193, single=0.572, cross=0.787, gap=0.214
+2026-03-04 03:08:46.994 | INFO     | __main__:main:908 -   q_bucket=3, seed=302, target_q=6.0597, actual_q=6.0790, error=0.0193, single=0.546, cross=0.819, gap=0.274
+2026-03-04 03:08:46.995 | INFO     | __main__:main:908 -   q_bucket=3, seed=303, target_q=6.0597, actual_q=6.0753, error=0.0156, single=0.553, cross=0.781, gap=0.227
+2026-03-04 03:08:46.996 | INFO     | __main__:main:908 -   q_bucket=4, seed=401, target_q=8.0796, actual_q=8.0566, error=0.0230, single=0.555, cross=0.784, gap=0.229
+2026-03-04 03:08:46.997 | INFO     | __main__:main:908 -   q_bucket=4, seed=402, target_q=8.0796, actual_q=8.0679, error=0.0117, single=0.567, cross=0.807, gap=0.240
+2026-03-04 03:08:46.998 | INFO     | __main__:main:908 -   q_bucket=4, seed=403, target_q=8.0796, actual_q=8.0566, error=0.0230, single=0.574, cross=0.788, gap=0.214
+2026-03-04 03:08:46.998 | INFO     | __main__:main:908 -   q_bucket=5, seed=501, target_q=10.0995, actual_q=10.0905, error=0.0090, single=0.537, cross=0.774, gap=0.237
+2026-03-04 03:08:46.999 | INFO     | __main__:main:908 -   q_bucket=5, seed=502, target_q=10.0995, actual_q=10.1040, error=0.0045, single=0.570, cross=0.795, gap=0.225
+2026-03-04 03:08:47.000 | INFO     | __main__:main:908 -   q_bucket=5, seed=503, target_q=10.0995, actual_q=10.0815, error=0.0180, single=0.564, cross=0.800, gap=0.237
+2026-03-04 03:10:23.370 | INFO     | __main__:<module>:65 - Hardware: 4 CPUs, 32.0 GB RAM
+2026-03-04 03:10:23.372 | INFO     | __main__:calibrate_q_range:156 - Calibrating q range with 50000 random graphs...
+2026-03-04 03:10:25.353 | INFO     | __main__:calibrate_q_range:173 -   Calibration progress: 10000/50000, valid q values: 10000
+2026-03-04 03:10:27.364 | INFO     | __main__:calibrate_q_range:173 -   Calibration progress: 20000/50000, valid q values: 20000
+2026-03-04 03:10:30.056 | INFO     | __main__:calibrate_q_range:173 -   Calibration progress: 30000/50000, valid q values: 30000
+2026-03-04 03:10:32.035 | INFO     | __main__:calibrate_q_range:173 -   Calibration progress: 40000/50000, valid q values: 40000
+2026-03-04 03:10:33.983 | INFO     | __main__:calibrate_q_range:173 -   Calibration progress: 50000/50000, valid q values: 50000
+2026-03-04 03:10:33.987 | INFO     | __main__:calibrate_q_range:181 - Calibration complete: 50000 valid graphs out of 50000
+2026-03-04 03:10:33.988 | INFO     | __main__:calibrate_q_range:182 -   q range: [0.3371, 18.9689]
+2026-03-04 03:10:33.994 | INFO     | __main__:calibrate_q_range:183 -   q median: 2.1213, mean: 2.7770
+2026-03-04 03:10:33.999 | INFO     | __main__:calibrate_q_range:184 -   q percentiles: 5%=0.9061, 25%=1.4564, 75%=3.2693, 95%=7.1478
+2026-03-04 03:10:34.000 | INFO     | __main__:calibrate_q_range:197 - Target q values: ['0.0000', '2.0199', '4.0398', '6.0597', '8.0796', '10.0995']
+2026-03-04 03:10:34.010 | INFO     | __main__:main:863 - Calibration took 10.6s
+2026-03-04 03:10:34.016 | INFO     | __main__:main:873 - Generating 18 database instances...
+2026-03-04 03:10:34.018 | INFO     | __main__:generate_one_database:725 - Generating database: target_q=0.0000, seed=1, bucket=0
+2026-03-04 03:10:34.019 | INFO     | __main__:generate_layered_dag:253 -   Layered DAG (seed=1): q=0.000000, edges=11
+2026-03-04 03:10:34.066 | INFO     | __main__:plant_signal:504 -   Signal: source=table_5 → target=table_7, path=['table_5', 'table_7']
+2026-03-04 03:10:34.069 | INFO     | __main__:plant_signal:556 -   FK coverage: 1175/1685 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:10:34.129 | INFO     | __main__:verify_signal_quality:709 -   Accuracy: single-table=0.559, cross-table=0.800, gap=0.241
+2026-03-04 03:10:34.131 | INFO     | __main__:generate_one_database:781 - Database complete: q=0.0000 (target=0.0000), single_acc=0.559, cross_acc=0.800
+2026-03-04 03:10:34.172 | INFO     | __main__:generate_one_database:725 - Generating database: target_q=0.0000, seed=2, bucket=0
+2026-03-04 03:10:34.174 | INFO     | __main__:generate_layered_dag:253 -   Layered DAG (seed=2): q=0.000000, edges=11
+2026-03-04 03:10:34.239 | INFO     | __main__:plant_signal:504 -   Signal: source=table_5 → target=table_7, path=['table_5', 'table_7']
+2026-03-04 03:10:34.241 | INFO     | __main__:plant_signal:556 -   FK coverage: 1157/1427 target rows have source rows, avg=1.9 source/target
+2026-03-04 03:10:34.299 | INFO     | __main__:verify_signal_quality:709 -   Accuracy: single-table=0.558, cross-table=0.822, gap=0.264
+2026-03-04 03:10:34.300 | INFO     | __main__:generate_one_database:781 - Database complete: q=0.0000 (target=0.0000), single_acc=0.558, cross_acc=0.822
+2026-03-04 03:10:34.343 | INFO     | __main__:generate_one_database:725 - Generating database: target_q=0.0000, seed=3, bucket=0
+2026-03-04 03:10:34.345 | INFO     | __main__:generate_layered_dag:253 -   Layered DAG (seed=3): q=0.000000, edges=11
+2026-03-04 03:10:34.411 | INFO     | __main__:plant_signal:504 -   Signal: source=table_5 → target=table_7, path=['table_5', 'table_7']
+2026-03-04 03:10:34.413 | INFO     | __main__:plant_signal:556 -   FK coverage: 1184/1575 target rows have source rows, avg=1.9 source/target
+2026-03-04 03:10:34.473 | INFO     | __main__:verify_signal_quality:709 -   Accuracy: single-table=0.563, cross-table=0.796, gap=0.233
+2026-03-04 03:10:34.474 | INFO     | __main__:generate_one_database:781 - Database complete: q=0.0000 (target=0.0000), single_acc=0.562, cross_acc=0.796
+2026-03-04 03:10:34.510 | INFO     | __main__:generate_one_database:725 - Generating database: target_q=2.0199, seed=101, bucket=1
+2026-03-04 03:10:34.532 | DEBUG    | __main__:simulated_annealing_graph:309 -   SA converged at iter 65: q=2.0485 (target=2.0199)
+2026-03-04 03:10:34.534 | INFO     | __main__:simulated_annealing_graph:370 -   SA result (target_q=2.0199, seed=101): achieved q=2.0485, error=0.0286
+2026-03-04 03:10:34.595 | INFO     | __main__:plant_signal:504 -   Signal: source=table_4 → target=table_5, path=['table_4', 'table_5']
+2026-03-04 03:10:34.597 | INFO     | __main__:plant_signal:556 -   FK coverage: 1419/2236 target rows have source rows, avg=1.6 source/target
+2026-03-04 03:10:34.663 | INFO     | __main__:verify_signal_quality:709 -   Accuracy: single-table=0.562, cross-table=0.780, gap=0.218
+2026-03-04 03:10:34.664 | INFO     | __main__:generate_one_database:781 - Database complete: q=2.0485 (target=2.0199), single_acc=0.562, cross_acc=0.780
+2026-03-04 03:10:34.697 | INFO     | __main__:generate_one_database:725 - Generating database: target_q=2.0199, seed=102, bucket=1
+2026-03-04 03:10:34.707 | DEBUG    | __main__:simulated_annealing_graph:309 -   SA converged at iter 30: q=2.0000 (target=2.0199)
+2026-03-04 03:10:34.709 | INFO     | __main__:simulated_annealing_graph:370 -   SA result (target_q=2.0199, seed=102): achieved q=2.0000, error=0.0199
+2026-03-04 03:10:34.773 | INFO     | __main__:plant_signal:504 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:10:34.775 | INFO     | __main__:plant_signal:556 -   FK coverage: 1045/1489 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:10:34.830 | INFO     | __main__:verify_signal_quality:709 -   Accuracy: single-table=0.568, cross-table=0.786, gap=0.219
+2026-03-04 03:10:34.831 | INFO     | __main__:generate_one_database:781 - Database complete: q=2.0000 (target=2.0199), single_acc=0.568, cross_acc=0.786
+2026-03-04 03:10:34.869 | INFO     | __main__:generate_one_database:725 - Generating database: target_q=2.0199, seed=103, bucket=1
+2026-03-04 03:10:34.885 | DEBUG    | __main__:simulated_annealing_graph:309 -   SA converged at iter 42: q=2.0101 (target=2.0199)
+2026-03-04 03:10:34.887 | INFO     | __main__:simulated_annealing_graph:370 -   SA result (target_q=2.0199, seed=103): achieved q=2.0101, error=0.0098
+2026-03-04 03:10:34.947 | INFO     | __main__:plant_signal:504 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:10:34.975 | INFO     | __main__:plant_signal:556 -   FK coverage: 1116/1658 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:10:35.036 | INFO     | __main__:verify_signal_quality:709 -   Accuracy: single-table=0.595, cross-table=0.794, gap=0.199
+2026-03-04 03:10:35.037 | INFO     | __main__:generate_one_database:781 - Database complete: q=2.0101 (target=2.0199), single_acc=0.595, cross_acc=0.794
+2026-03-04 03:10:35.077 | INFO     | __main__:generate_one_database:725 - Generating database: target_q=4.0398, seed=201, bucket=2
+2026-03-04 03:10:35.133 | DEBUG    | __main__:simulated_annealing_graph:309 -   SA converged at iter 150: q=4.0577 (target=4.0398)
+2026-03-04 03:10:35.135 | INFO     | __main__:simulated_annealing_graph:370 -   SA result (target_q=4.0398, seed=201): achieved q=4.0577, error=0.0179
+2026-03-04 03:10:35.184 | INFO     | __main__:plant_signal:504 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:10:35.185 | INFO     | __main__:plant_signal:556 -   FK coverage: 1118/1578 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:10:35.240 | INFO     | __main__:verify_signal_quality:709 -   Accuracy: single-table=0.568, cross-table=0.797, gap=0.229
+2026-03-04 03:10:35.241 | INFO     | __main__:generate_one_database:781 - Database complete: q=4.0577 (target=4.0398), single_acc=0.568, cross_acc=0.797
+2026-03-04 03:10:35.280 | INFO     | __main__:generate_one_database:725 - Generating database: target_q=4.0398, seed=202, bucket=2
+2026-03-04 03:10:35.318 | DEBUG    | __main__:simulated_annealing_graph:309 -   SA converged at iter 124: q=4.0452 (target=4.0398)
+2026-03-04 03:10:35.319 | INFO     | __main__:simulated_annealing_graph:370 -   SA result (target_q=4.0398, seed=202): achieved q=4.0452, error=0.0054
+2026-03-04 03:10:35.373 | INFO     | __main__:plant_signal:504 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:10:35.375 | INFO     | __main__:plant_signal:556 -   FK coverage: 1075/1606 target rows have source rows, avg=1.6 source/target
+2026-03-04 03:10:35.430 | INFO     | __main__:verify_signal_quality:709 -   Accuracy: single-table=0.550, cross-table=0.780, gap=0.230
+2026-03-04 03:10:35.431 | INFO     | __main__:generate_one_database:781 - Database complete: q=4.0452 (target=4.0398), single_acc=0.550, cross_acc=0.780
+2026-03-04 03:10:35.470 | INFO     | __main__:generate_one_database:725 - Generating database: target_q=4.0398, seed=203, bucket=2
+2026-03-04 03:10:35.493 | DEBUG    | __main__:simulated_annealing_graph:309 -   SA converged at iter 67: q=4.0676 (target=4.0398)
+2026-03-04 03:10:35.494 | INFO     | __main__:simulated_annealing_graph:370 -   SA result (target_q=4.0398, seed=203): achieved q=4.0676, error=0.0278
+2026-03-04 03:10:35.554 | INFO     | __main__:plant_signal:504 -   Signal: source=table_5 → target=table_7, path=['table_5', 'table_7']
+2026-03-04 03:10:35.555 | INFO     | __main__:plant_signal:556 -   FK coverage: 1082/1469 target rows have source rows, avg=1.9 source/target
+2026-03-04 03:10:35.610 | INFO     | __main__:verify_signal_quality:709 -   Accuracy: single-table=0.577, cross-table=0.816, gap=0.240
+2026-03-04 03:10:35.612 | INFO     | __main__:generate_one_database:781 - Database complete: q=4.0676 (target=4.0398), single_acc=0.577, cross_acc=0.816
+2026-03-04 03:10:35.651 | INFO     | __main__:generate_one_database:725 - Generating database: target_q=6.0597, seed=301, bucket=3
+2026-03-04 03:10:35.696 | DEBUG    | __main__:simulated_annealing_graph:309 -   SA converged at iter 110: q=6.0790 (target=6.0597)
+2026-03-04 03:10:35.698 | INFO     | __main__:simulated_annealing_graph:370 -   SA result (target_q=6.0597, seed=301): achieved q=6.0790, error=0.0193
+2026-03-04 03:10:35.749 | INFO     | __main__:plant_signal:504 -   Signal: source=table_4 → target=table_5, path=['table_4', 'table_5']
+2026-03-04 03:10:35.751 | INFO     | __main__:plant_signal:556 -   FK coverage: 1445/2104 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:10:35.821 | INFO     | __main__:verify_signal_quality:709 -   Accuracy: single-table=0.572, cross-table=0.787, gap=0.214
+2026-03-04 03:10:35.825 | INFO     | __main__:generate_one_database:781 - Database complete: q=6.0790 (target=6.0597), single_acc=0.572, cross_acc=0.787
+2026-03-04 03:10:35.865 | INFO     | __main__:generate_one_database:725 - Generating database: target_q=6.0597, seed=302, bucket=3
+2026-03-04 03:10:35.917 | DEBUG    | __main__:simulated_annealing_graph:309 -   SA converged at iter 106: q=6.0790 (target=6.0597)
+2026-03-04 03:10:35.923 | INFO     | __main__:simulated_annealing_graph:370 -   SA result (target_q=6.0597, seed=302): achieved q=6.0790, error=0.0193
+2026-03-04 03:10:35.971 | INFO     | __main__:plant_signal:504 -   Signal: source=table_5 → target=table_7, path=['table_5', 'table_7']
+2026-03-04 03:10:35.972 | INFO     | __main__:plant_signal:556 -   FK coverage: 1210/1567 target rows have source rows, avg=1.9 source/target
+2026-03-04 03:10:36.033 | INFO     | __main__:verify_signal_quality:709 -   Accuracy: single-table=0.546, cross-table=0.819, gap=0.274
+2026-03-04 03:10:36.034 | INFO     | __main__:generate_one_database:781 - Database complete: q=6.0790 (target=6.0597), single_acc=0.546, cross_acc=0.819
+2026-03-04 03:10:36.077 | INFO     | __main__:generate_one_database:725 - Generating database: target_q=6.0597, seed=303, bucket=3
+2026-03-04 03:10:36.121 | DEBUG    | __main__:simulated_annealing_graph:309 -   SA converged at iter 114: q=6.0753 (target=6.0597)
+2026-03-04 03:10:36.122 | INFO     | __main__:simulated_annealing_graph:370 -   SA result (target_q=6.0597, seed=303): achieved q=6.0753, error=0.0156
+2026-03-04 03:10:36.173 | INFO     | __main__:plant_signal:504 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:10:36.175 | INFO     | __main__:plant_signal:556 -   FK coverage: 1044/1482 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:10:36.234 | INFO     | __main__:verify_signal_quality:709 -   Accuracy: single-table=0.553, cross-table=0.781, gap=0.227
+2026-03-04 03:10:36.235 | INFO     | __main__:generate_one_database:781 - Database complete: q=6.0753 (target=6.0597), single_acc=0.553, cross_acc=0.781
+2026-03-04 03:10:36.277 | INFO     | __main__:generate_one_database:725 - Generating database: target_q=8.0796, seed=401, bucket=4
+2026-03-04 03:10:36.319 | DEBUG    | __main__:simulated_annealing_graph:309 -   SA converged at iter 68: q=8.0566 (target=8.0796)
+2026-03-04 03:10:36.321 | INFO     | __main__:simulated_annealing_graph:370 -   SA result (target_q=8.0796, seed=401): achieved q=8.0566, error=0.0230
+2026-03-04 03:10:36.373 | INFO     | __main__:plant_signal:504 -   Signal: source=table_5 → target=table_6, path=['table_5', 'table_6']
+2026-03-04 03:10:36.375 | INFO     | __main__:plant_signal:556 -   FK coverage: 1253/1909 target rows have source rows, avg=1.6 source/target
+2026-03-04 03:10:36.439 | INFO     | __main__:verify_signal_quality:709 -   Accuracy: single-table=0.555, cross-table=0.784, gap=0.229
+2026-03-04 03:10:36.448 | INFO     | __main__:generate_one_database:781 - Database complete: q=8.0566 (target=8.0796), single_acc=0.555, cross_acc=0.784
+2026-03-04 03:10:36.489 | INFO     | __main__:generate_one_database:725 - Generating database: target_q=8.0796, seed=402, bucket=4
+2026-03-04 03:10:36.789 | DEBUG    | __main__:simulated_annealing_graph:309 -   SA converged at iter 675: q=8.0679 (target=8.0796)
+2026-03-04 03:10:36.790 | INFO     | __main__:simulated_annealing_graph:370 -   SA result (target_q=8.0796, seed=402): achieved q=8.0679, error=0.0117
+2026-03-04 03:10:36.838 | INFO     | __main__:plant_signal:504 -   Signal: source=table_4 → target=table_5, path=['table_4', 'table_5']
+2026-03-04 03:10:36.840 | INFO     | __main__:plant_signal:556 -   FK coverage: 1478/2072 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:10:36.907 | INFO     | __main__:verify_signal_quality:709 -   Accuracy: single-table=0.567, cross-table=0.807, gap=0.240
+2026-03-04 03:10:36.909 | INFO     | __main__:generate_one_database:781 - Database complete: q=8.0679 (target=8.0796), single_acc=0.567, cross_acc=0.807
+2026-03-04 03:10:36.958 | INFO     | __main__:generate_one_database:725 - Generating database: target_q=8.0796, seed=403, bucket=4
+2026-03-04 03:10:37.149 | DEBUG    | __main__:simulated_annealing_graph:309 -   SA converged at iter 355: q=8.0566 (target=8.0796)
+2026-03-04 03:10:37.151 | INFO     | __main__:simulated_annealing_graph:370 -   SA result (target_q=8.0796, seed=403): achieved q=8.0566, error=0.0230
+2026-03-04 03:10:37.199 | INFO     | __main__:plant_signal:504 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:10:37.200 | INFO     | __main__:plant_signal:556 -   FK coverage: 1144/1669 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:10:37.267 | INFO     | __main__:verify_signal_quality:709 -   Accuracy: single-table=0.574, cross-table=0.788, gap=0.214
+2026-03-04 03:10:37.268 | INFO     | __main__:generate_one_database:781 - Database complete: q=8.0566 (target=8.0796), single_acc=0.574, cross_acc=0.788
+2026-03-04 03:10:37.311 | INFO     | __main__:generate_one_database:725 - Generating database: target_q=10.0995, seed=501, bucket=5
+2026-03-04 03:10:37.315 | DEBUG    | __main__:simulated_annealing_graph:309 -   SA converged at iter 4: q=10.0905 (target=10.0995)
+2026-03-04 03:10:37.317 | INFO     | __main__:simulated_annealing_graph:370 -   SA result (target_q=10.0995, seed=501): achieved q=10.0905, error=0.0090
+2026-03-04 03:10:37.380 | INFO     | __main__:plant_signal:504 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:10:37.382 | INFO     | __main__:plant_signal:556 -   FK coverage: 1039/1568 target rows have source rows, avg=1.6 source/target
+2026-03-04 03:10:37.437 | INFO     | __main__:verify_signal_quality:709 -   Accuracy: single-table=0.537, cross-table=0.774, gap=0.237
+2026-03-04 03:10:37.439 | INFO     | __main__:generate_one_database:781 - Database complete: q=10.0905 (target=10.0995), single_acc=0.537, cross_acc=0.774
+2026-03-04 03:10:37.480 | INFO     | __main__:generate_one_database:725 - Generating database: target_q=10.0995, seed=502, bucket=5
+2026-03-04 03:10:37.593 | DEBUG    | __main__:simulated_annealing_graph:309 -   SA converged at iter 166: q=10.1040 (target=10.0995)
+2026-03-04 03:10:37.594 | INFO     | __main__:simulated_annealing_graph:370 -   SA result (target_q=10.0995, seed=502): achieved q=10.1040, error=0.0045
+2026-03-04 03:10:37.641 | INFO     | __main__:plant_signal:504 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:10:37.643 | INFO     | __main__:plant_signal:556 -   FK coverage: 1090/1540 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:10:37.697 | INFO     | __main__:verify_signal_quality:709 -   Accuracy: single-table=0.570, cross-table=0.795, gap=0.225
+2026-03-04 03:10:37.698 | INFO     | __main__:generate_one_database:781 - Database complete: q=10.1040 (target=10.0995), single_acc=0.570, cross_acc=0.795
+2026-03-04 03:10:37.744 | INFO     | __main__:generate_one_database:725 - Generating database: target_q=10.0995, seed=503, bucket=5
+2026-03-04 03:10:37.793 | DEBUG    | __main__:simulated_annealing_graph:309 -   SA converged at iter 67: q=10.0815 (target=10.0995)
+2026-03-04 03:10:37.794 | INFO     | __main__:simulated_annealing_graph:370 -   SA result (target_q=10.0995, seed=503): achieved q=10.0815, error=0.0180
+2026-03-04 03:10:37.843 | INFO     | __main__:plant_signal:504 -   Signal: source=table_6 → target=table_7, path=['table_6', 'table_7']
+2026-03-04 03:10:37.844 | INFO     | __main__:plant_signal:556 -   FK coverage: 1111/1554 target rows have source rows, avg=1.7 source/target
+2026-03-04 03:10:37.903 | INFO     | __main__:verify_signal_quality:709 -   Accuracy: single-table=0.564, cross-table=0.801, gap=0.237
+2026-03-04 03:10:37.909 | INFO     | __main__:generate_one_database:781 - Database complete: q=10.0815 (target=10.0995), single_acc=0.564, cross_acc=0.800
+2026-03-04 03:10:37.954 | INFO     | __main__:main:882 - Generation took 3.9s total
+2026-03-04 03:10:37.955 | INFO     | __main__:main:885 - Assembling output files...
+2026-03-04 03:10:38.840 | INFO     | __main__:save_json:848 - Saved full dataset: data_out.json (65.3 MB, 18 examples)
+2026-03-04 03:10:39.293 | INFO     | __main__:save_json:848 - Saved mini dataset: data_out_mini.json (1.7 MB, 6 examples)
+2026-03-04 03:10:39.513 | INFO     | __main__:save_json:848 - Saved preview dataset: data_out_preview.json (0.1 MB, 2 examples)
+2026-03-04 03:10:39.516 | INFO     | __main__:main:917 - Total time: 16.1s
+2026-03-04 03:10:39.517 | INFO     | __main__:main:920 - === SUMMARY ===
+2026-03-04 03:10:39.519 | INFO     | __main__:main:922 -   q_bucket=0, seed=1, target_q=0.0000, actual_q=0.0000, error=0.0000, single=0.559, cross=0.800, gap=0.241
+2026-03-04 03:10:39.520 | INFO     | __main__:main:922 -   q_bucket=0, seed=2, target_q=0.0000, actual_q=0.0000, error=0.0000, single=0.558, cross=0.822, gap=0.264
+2026-03-04 03:10:39.521 | INFO     | __main__:main:922 -   q_bucket=0, seed=3, target_q=0.0000, actual_q=0.0000, error=0.0000, single=0.562, cross=0.796, gap=0.233
+2026-03-04 03:10:39.522 | INFO     | __main__:main:922 -   q_bucket=1, seed=101, target_q=2.0199, actual_q=2.0485, error=0.0286, single=0.562, cross=0.780, gap=0.218
+2026-03-04 03:10:39.523 | INFO     | __main__:main:922 -   q_bucket=1, seed=102, target_q=2.0199, actual_q=2.0000, error=0.0199, single=0.568, cross=0.786, gap=0.219
+2026-03-04 03:10:39.525 | INFO     | __main__:main:922 -   q_bucket=1, seed=103, target_q=2.0199, actual_q=2.0101, error=0.0098, single=0.595, cross=0.794, gap=0.199
+2026-03-04 03:10:39.526 | INFO     | __main__:main:922 -   q_bucket=2, seed=201, target_q=4.0398, actual_q=4.0577, error=0.0179, single=0.568, cross=0.797, gap=0.229
+2026-03-04 03:10:39.527 | INFO     | __main__:main:922 -   q_bucket=2, seed=202, target_q=4.0398, actual_q=4.0452, error=0.0054, single=0.550, cross=0.780, gap=0.230
+2026-03-04 03:10:39.528 | INFO     | __main__:main:922 -   q_bucket=2, seed=203, target_q=4.0398, actual_q=4.0676, error=0.0278, single=0.577, cross=0.816, gap=0.240
+2026-03-04 03:10:39.529 | INFO     | __main__:main:922 -   q_bucket=3, seed=301, target_q=6.0597, actual_q=6.0790, error=0.0193, single=0.572, cross=0.787, gap=0.214
+2026-03-04 03:10:39.530 | INFO     | __main__:main:922 -   q_bucket=3, seed=302, target_q=6.0597, actual_q=6.0790, error=0.0193, single=0.546, cross=0.819, gap=0.274
+2026-03-04 03:10:39.532 | INFO     | __main__:main:922 -   q_bucket=3, seed=303, target_q=6.0597, actual_q=6.0753, error=0.0156, single=0.553, cross=0.781, gap=0.227
+2026-03-04 03:10:39.532 | INFO     | __main__:main:922 -   q_bucket=4, seed=401, target_q=8.0796, actual_q=8.0566, error=0.0230, single=0.555, cross=0.784, gap=0.229
+2026-03-04 03:10:39.533 | INFO     | __main__:main:922 -   q_bucket=4, seed=402, target_q=8.0796, actual_q=8.0679, error=0.0117, single=0.567, cross=0.807, gap=0.240
+2026-03-04 03:10:39.534 | INFO     | __main__:main:922 -   q_bucket=4, seed=403, target_q=8.0796, actual_q=8.0566, error=0.0230, single=0.574, cross=0.788, gap=0.214
+2026-03-04 03:10:39.535 | INFO     | __main__:main:922 -   q_bucket=5, seed=501, target_q=10.0995, actual_q=10.0905, error=0.0090, single=0.537, cross=0.774, gap=0.237
+2026-03-04 03:10:39.536 | INFO     | __main__:main:922 -   q_bucket=5, seed=502, target_q=10.0995, actual_q=10.1040, error=0.0045, single=0.570, cross=0.795, gap=0.225
+2026-03-04 03:10:39.537 | INFO     | __main__:main:922 -   q_bucket=5, seed=503, target_q=10.0995, actual_q=10.0815, error=0.0180, single=0.564, cross=0.800, gap=0.237

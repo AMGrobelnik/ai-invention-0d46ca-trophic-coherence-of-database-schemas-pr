@@ -1,0 +1,13 @@
+{
+  "id": "data_id3_it2__opus",
+  "type": "code",
+  "title": "30 Synthetic Relational Databases with Controlled Trophic Incoherence (q \u2208 [0, 0.5])",
+  "summary": "Interactive Jupyter notebook demonstrating 10 synthetic relational databases with controlled trophic incoherence (q \u2208 [0, 0.5]). Features comprehensive data exploration including 30 curated examples (3 per dataset), metadata analysis, label distribution checks, feature structure inspection, trophic incoherence metrics, and a 4-panel matplotlib visualization dashboard. Includes GitHub URL + local fallback data loading pattern for Colab compatibility. All 13 code cells execute in ~6.6 seconds with tunable configuration parameters. Covers oracle accuracy comparisons (single-table vs cross-table), schema topology analysis, and convergence quality metrics across 6 q-levels.",
+  "original_path": "/workspace/runs/run__20260304_021914/3_invention_loop/iter_2/gen_art/data_id3_it2__opus",
+  "demo_path": "/workspace/runs/run__20260304_130505/4_gen_paper_repo/data_id3_it2__opus",
+  "out_expected_files": {
+    "notebook": "code_demo.ipynb",
+    "mini_data_file": "mini_demo_data.json"
+  },
+  "notebook_path": "/workspace/runs/run__20260304_130505/4_gen_paper_repo/data_id3_it2__opus/data_code_demo.ipynb"
+}
